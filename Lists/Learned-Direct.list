@@ -1,6 +1,6 @@
 # Surge 自学习规则（direct），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 144 条
-# 更新于 2026-12-07 04:30:05
+# 141 条
+# 更新于 2026-12-08 22:06:53
 DOMAIN,20027303w4s.my-imcloud.com
 DOMAIN,image.api.np.km.playstation.net
 DOMAIN,moonshot.cn
@@ -9,7 +9,6 @@ DOMAIN,www.qualcomm.cn
 DOMAIN,xfangfang.cn
 DOMAIN-SUFFIX,3gppnetwork.org
 DOMAIN-SUFFIX,4pyun.com
-DOMAIN-SUFFIX,508sys.com
 DOMAIN-SUFFIX,5165161.xyz
 DOMAIN-SUFFIX,5165163.xyz
 DOMAIN-SUFFIX,51fapiao.cn
@@ -22,7 +21,6 @@ DOMAIN-SUFFIX,ankltoken.com
 DOMAIN-SUFFIX,aorankj.com
 DOMAIN-SUFFIX,appinn.com
 DOMAIN-SUFFIX,bdcgslb.com
-DOMAIN-SUFFIX,better365.cn
 DOMAIN-SUFFIX,bigmodel.cn
 DOMAIN-SUFFIX,bmw-emall.cn
 DOMAIN-SUFFIX,bonjour.bio
@@ -36,13 +34,13 @@ DOMAIN-SUFFIX,caiyunai.com
 DOMAIN-SUFFIX,cdntips.net
 DOMAIN-SUFFIX,cloudflare-cn.com
 DOMAIN-SUFFIX,cmecloud.cn
-DOMAIN-SUFFIX,co99.net
 DOMAIN-SUFFIX,comfylink.com
 DOMAIN-SUFFIX,convection.cn
 DOMAIN-SUFFIX,ctlcdn.net
 DOMAIN-SUFFIX,ctydoh.cn
 DOMAIN-SUFFIX,cubox.pro
 DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,dibgrt.com
 DOMAIN-SUFFIX,drivemby.com
 DOMAIN-SUFFIX,ecombdapi.com
 DOMAIN-SUFFIX,ecombdvod.com
@@ -94,6 +92,7 @@ DOMAIN-SUFFIX,rumt-zh.com
 DOMAIN-SUFFIX,samsung.cn
 DOMAIN-SUFFIX,saodu6.wang
 DOMAIN-SUFFIX,servicewechat.com
+DOMAIN-SUFFIX,shenzhentong.com
 DOMAIN-SUFFIX,shouqianba.com
 DOMAIN-SUFFIX,shujupie.com
 DOMAIN-SUFFIX,shuzilm.cn
@@ -112,13 +111,13 @@ DOMAIN-SUFFIX,tlivesource.com
 DOMAIN-SUFFIX,tongdun.net
 DOMAIN-SUFFIX,trustdecision.com
 DOMAIN-SUFFIX,tsarvgh.com
+DOMAIN-SUFFIX,tuhu.cn
 DOMAIN-SUFFIX,ubox.cn
 DOMAIN-SUFFIX,uboxol.com
 DOMAIN-SUFFIX,ucweb.com
 DOMAIN-SUFFIX,umeng.com
 DOMAIN-SUFFIX,umengcloud.com
 DOMAIN-SUFFIX,unifycarbon.com
-DOMAIN-SUFFIX,vlinkx.cn
 DOMAIN-SUFFIX,voiceads.cn
 DOMAIN-SUFFIX,volceapplog.com
 DOMAIN-SUFFIX,vsyux.cn
@@ -134,8 +133,6 @@ DOMAIN-SUFFIX,xfyun.cn
 DOMAIN-SUFFIX,xiaoheiribao.com
 DOMAIN-SUFFIX,xiaopeng.com
 DOMAIN-SUFFIX,xiaoshouyi.com
-DOMAIN-SUFFIX,xingchenzhineng.cn
-DOMAIN-SUFFIX,xingyunka.com
 DOMAIN-SUFFIX,xinqiucc.com
 DOMAIN-SUFFIX,ydycdn.cn
 DOMAIN-SUFFIX,ydycdn.com
