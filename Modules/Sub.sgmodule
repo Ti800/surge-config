@@ -1,0 +1,14 @@
+#!name=Sub
+#!desc=订阅和规则转为 Surge。
+
+[General]
+force-http-engine-hosts = %APPEND% sub.invalid, 127.0.0.1:6152
+
+[Host]
+sub.invalid = 127.0.0.1
+
+[Rule]
+DOMAIN,sub.invalid,REJECT
+
+[Script]
+sub = type=http-request,pattern=^http://(?:sub\.invalid|127\.0\.0\.1:6152)/\?,script-path=https://raw.githubusercontent.com/Ti800/surge-config/main/Modules/sub.d9b278ba.js,timeout=45,engine=jsc

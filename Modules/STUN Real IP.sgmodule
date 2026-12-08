@@ -1,0 +1,6 @@
+#!name=STUN Real IP
+#!desc=Return real IPs for common STUN domains so UDP keeps one NAT mapping (Full Cone) under Enhanced Mode.
+#!system=mac
+
+[General]
+always-real-ip = %APPEND% stun*.*, *.stun.*
