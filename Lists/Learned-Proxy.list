@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 623 条
-# 更新于 2026-12-08 22:22:01
+# 625 条
+# 更新于 2026-12-09 01:23:58
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,qualcomm.cn
@@ -10,12 +10,14 @@ DOMAIN-SUFFIX,101play.cc
 DOMAIN-SUFFIX,111666.best
 DOMAIN-SUFFIX,22112211.xyz
 DOMAIN-SUFFIX,28.al
+DOMAIN-SUFFIX,2checkout.com
 DOMAIN-SUFFIX,33across.com
 DOMAIN-SUFFIX,3lift.com
 DOMAIN-SUFFIX,4sqi.net
 DOMAIN-SUFFIX,778477.xyz
 DOMAIN-SUFFIX,ad-nex.com
 DOMAIN-SUFFIX,ad-stir.com
+DOMAIN-SUFFIX,addthis.com
 DOMAIN-SUFFIX,adjust.com
 DOMAIN-SUFFIX,adjust.world
 DOMAIN-SUFFIX,adobedc.net
@@ -171,7 +173,6 @@ DOMAIN-SUFFIX,egoist.dev
 DOMAIN-SUFFIX,elarisbrowser.com
 DOMAIN-SUFFIX,emexlabs.org
 DOMAIN-SUFFIX,empryo.com
-DOMAIN-SUFFIX,emsign.com
 DOMAIN-SUFFIX,entrust.net
 DOMAIN-SUFFIX,er-api.com
 DOMAIN-SUFFIX,esignreborn.com
@@ -395,6 +396,7 @@ DOMAIN-SUFFIX,onelink.me
 DOMAIN-SUFFIX,oneoh.cloud
 DOMAIN-SUFFIX,onesignal.com
 DOMAIN-SUFFIX,onetrust.com
+DOMAIN-SUFFIX,onfastspring.com
 DOMAIN-SUFFIX,online-metrix.net
 DOMAIN-SUFFIX,openhunts.com
 DOMAIN-SUFFIX,openuptime.app
