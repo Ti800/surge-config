@@ -1,8 +1,9 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 625 条
-# 更新于 2026-12-09 01:23:58
+# 627 条
+# 更新于 2026-12-09 10:24:59
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
+DOMAIN,mzstatic.com
 DOMAIN,qualcomm.cn
 DOMAIN,status.moonshot.cn
 DOMAIN,www.xfangfang.cn
@@ -621,6 +622,7 @@ DOMAIN-SUFFIX,yosei.app
 DOMAIN-SUFFIX,yunxii.org
 DOMAIN-SUFFIX,yyyue.xyz
 DOMAIN-SUFFIX,zagstore.app
+DOMAIN-SUFFIX,zellij.dev
 DOMAIN-SUFFIX,zen-browser.app
 DOMAIN-SUFFIX,zephium.app
 DOMAIN-SUFFIX,zhaohe.org
