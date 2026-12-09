@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 626 条
-# 更新于 2026-12-09 16:25:30
+# 648 条
+# 更新于 2026-12-09 21:27:15
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -56,6 +56,7 @@ DOMAIN-SUFFIX,applech2.com
 DOMAIN-SUFFIX,appmakes.io
 DOMAIN-SUFFIX,appnexus.app
 DOMAIN-SUFFIX,apptesters.org
+DOMAIN-SUFFIX,arclikes.com
 DOMAIN-SUFFIX,ardia.dev
 DOMAIN-SUFFIX,armsx2.net
 DOMAIN-SUFFIX,arweave.net
@@ -87,6 +88,7 @@ DOMAIN-SUFFIX,boxes.dev
 DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,brandfast.dev
 DOMAIN-SUFFIX,brandfetch.io
+DOMAIN-SUFFIX,browsa.app
 DOMAIN-SUFFIX,browser-intake-datadoghq.com
 DOMAIN-SUFFIX,browsewithnook.com
 DOMAIN-SUFFIX,bsbsb.top
@@ -116,11 +118,11 @@ DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cnlang.org
 DOMAIN-SUFFIX,cnouyi.pizza
 DOMAIN-SUFFIX,cobalt.tools
-DOMAIN-SUFFIX,codingnow.com
 DOMAIN-SUFFIX,coinepay.net
 DOMAIN-SUFFIX,colossus.com
 DOMAIN-SUFFIX,com.cdn.cloudflare.net
 DOMAIN-SUFFIX,comodoca.com
+DOMAIN-SUFFIX,compassbrowser.org
 DOMAIN-SUFFIX,confiant-integrations.net
 DOMAIN-SUFFIX,cookiebot.com
 DOMAIN-SUFFIX,cookielaw.org
@@ -162,6 +164,7 @@ DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,doubleverify.com
 DOMAIN-SUFFIX,dpdns.org
 DOMAIN-SUFFIX,drooop.app
+DOMAIN-SUFFIX,dudu.wtf
 DOMAIN-SUFFIX,dusk.bot
 DOMAIN-SUFFIX,dv.tech
 DOMAIN-SUFFIX,easydofollow.dev
@@ -212,6 +215,7 @@ DOMAIN-SUFFIX,getframecho.com
 DOMAIN-SUFFIX,gethandle.fun
 DOMAIN-SUFFIX,gethoy.app
 DOMAIN-SUFFIX,geticonjar.com
+DOMAIN-SUFFIX,getleads.io
 DOMAIN-SUFFIX,getmailboat.app
 DOMAIN-SUFFIX,getoffgridai.co
 DOMAIN-SUFFIX,getopen.so
@@ -221,6 +225,7 @@ DOMAIN-SUFFIX,gettapmac.com
 DOMAIN-SUFFIX,getutm.app
 DOMAIN-SUFFIX,getwarmly.com
 DOMAIN-SUFFIX,getzeus.app
+DOMAIN-SUFFIX,geysera.com
 DOMAIN-SUFFIX,gh-proxy.com
 DOMAIN-SUFFIX,ghostty.org
 DOMAIN-SUFFIX,gifyu.com
@@ -266,6 +271,7 @@ DOMAIN-SUFFIX,imput.net
 DOMAIN-SUFFIX,incident.io
 DOMAIN-SUFFIX,insanearts.io
 DOMAIN-SUFFIX,insforge.dev
+DOMAIN-SUFFIX,intrapixel.com
 DOMAIN-SUFFIX,introdb.app
 DOMAIN-SUFFIX,iosoi.cn
 DOMAIN-SUFFIX,ip-api.com
@@ -300,6 +306,7 @@ DOMAIN-SUFFIX,klclick.com
 DOMAIN-SUFFIX,labadena.com
 DOMAIN-SUFFIX,ladybird.org
 DOMAIN-SUFFIX,landian.news
+DOMAIN-SUFFIX,launchit.fast
 DOMAIN-SUFFIX,launchpanda.dev
 DOMAIN-SUFFIX,layers-r2.com
 DOMAIN-SUFFIX,lcsignx.com
@@ -325,13 +332,16 @@ DOMAIN-SUFFIX,linkcube.dev
 DOMAIN-SUFFIX,linkcube.org
 DOMAIN-SUFFIX,linuxcontainers.org
 DOMAIN-SUFFIX,lithium.com
+DOMAIN-SUFFIX,lmsqueezy.com
 DOMAIN-SUFFIX,logcg.com
 DOMAIN-SUFFIX,logoinspo.com
 DOMAIN-SUFFIX,lovingflag.com
 DOMAIN-SUFFIX,ltrbxd.com
 DOMAIN-SUFFIX,lty02.com
+DOMAIN-SUFFIX,lumabrowser.dev
 DOMAIN-SUFFIX,lumen-tv.app
 DOMAIN-SUFFIX,lumen.ax
+DOMAIN-SUFFIX,lxapp3.shop
 DOMAIN-SUFFIX,m-team.io
 DOMAIN-SUFFIX,m-w.com
 DOMAIN-SUFFIX,mac-native-games.com
@@ -374,9 +384,11 @@ DOMAIN-SUFFIX,myunidays.com
 DOMAIN-SUFFIX,mzxya.com
 DOMAIN-SUFFIX,n2ray.dev
 DOMAIN-SUFFIX,nabzclan.vip
+DOMAIN-SUFFIX,namepros.com
 DOMAIN-SUFFIX,natchecker.com
 DOMAIN-SUFFIX,neeed.directory
 DOMAIN-SUFFIX,net.coffee
+DOMAIN-SUFFIX,newtool.site
 DOMAIN-SUFFIX,nickav.co
 DOMAIN-SUFFIX,nicklaunches.com
 DOMAIN-SUFFIX,nintendo.com
@@ -391,6 +403,7 @@ DOMAIN-SUFFIX,nxbrew.net
 DOMAIN-SUFFIX,nyaterm.app
 DOMAIN-SUFFIX,oatmealdome.me
 DOMAIN-SUFFIX,officecommun.com
+DOMAIN-SUFFIX,okta.com
 DOMAIN-SUFFIX,omnidev.org
 DOMAIN-SUFFIX,onelink.me
 DOMAIN-SUFFIX,oneoh.cloud
@@ -400,6 +413,7 @@ DOMAIN-SUFFIX,onfastspring.com
 DOMAIN-SUFFIX,online-metrix.net
 DOMAIN-SUFFIX,openhunts.com
 DOMAIN-SUFFIX,openuptime.app
+DOMAIN-SUFFIX,orabrowser.com
 DOMAIN-SUFFIX,orble.tech
 DOMAIN-SUFFIX,orcid.org
 DOMAIN-SUFFIX,organiccity.org
@@ -410,6 +424,7 @@ DOMAIN-SUFFIX,ouo.io
 DOMAIN-SUFFIX,ourlegacy.com
 DOMAIN-SUFFIX,outlinediabase.com
 DOMAIN-SUFFIX,owngoal.dev
+DOMAIN-SUFFIX,oxyism.com
 DOMAIN-SUFFIX,paddle.com
 DOMAIN-SUFFIX,paddleapi.com
 DOMAIN-SUFFIX,panevue.com
@@ -420,6 +435,7 @@ DOMAIN-SUFFIX,pathofexile2tr.com
 DOMAIN-SUFFIX,peek.zone
 DOMAIN-SUFFIX,pequalnp.com
 DOMAIN-SUFFIX,phibrowser.com
+DOMAIN-SUFFIX,photon.codes
 DOMAIN-SUFFIX,pi-gpui.dev
 DOMAIN-SUFFIX,picgo.net
 DOMAIN-SUFFIX,pilotmoon.com
@@ -435,6 +451,7 @@ DOMAIN-SUFFIX,poki.bot
 DOMAIN-SUFFIX,polarbyte.com
 DOMAIN-SUFFIX,pomo.mom
 DOMAIN-SUFFIX,popclip.app
+DOMAIN-SUFFIX,portal.so
 DOMAIN-SUFFIX,postrelease.com
 DOMAIN-SUFFIX,privacymanager.io
 DOMAIN-SUFFIX,privy.io
@@ -451,6 +468,7 @@ DOMAIN-SUFFIX,quaily.com
 DOMAIN-SUFFIX,quailymail.com
 DOMAIN-SUFFIX,quarkdown.com
 DOMAIN-SUFFIX,quikk.com
+DOMAIN-SUFFIX,quobrowser.com
 DOMAIN-SUFFIX,racknerd.com
 DOMAIN-SUFFIX,raidforums.com
 DOMAIN-SUFFIX,rakazo.com
@@ -461,6 +479,7 @@ DOMAIN-SUFFIX,raptivecdn.com
 DOMAIN-SUFFIX,rasmic.xyz
 DOMAIN-SUFFIX,ray.so
 DOMAIN-SUFFIX,raycast.com
+DOMAIN-SUFFIX,razegrowth.com
 DOMAIN-SUFFIX,realmme.org
 DOMAIN-SUFFIX,rectangleapp.com
 DOMAIN-SUFFIX,redact.dev
@@ -479,13 +498,13 @@ DOMAIN-SUFFIX,rootmy.tv
 DOMAIN-SUFFIX,ryuksign.com
 DOMAIN-SUFFIX,s2arm.com
 DOMAIN-SUFFIX,saasbison.com
+DOMAIN-SUFFIX,saasfame.com
 DOMAIN-SUFFIX,saasgrow.app
 DOMAIN-SUFFIX,safepal.com
 DOMAIN-SUFFIX,safepal.guide
 DOMAIN-SUFFIX,safepal.io
 DOMAIN-SUFFIX,sailmode.app
 DOMAIN-SUFFIX,sanity.io
-DOMAIN-SUFFIX,screenflare.app
 DOMAIN-SUFFIX,scrolllaunch.com
 DOMAIN-SUFFIX,sdcdns.com
 DOMAIN-SUFFIX,searchbrowser.app
@@ -551,6 +570,7 @@ DOMAIN-SUFFIX,talivia.com
 DOMAIN-SUFFIX,taurine.app
 DOMAIN-SUFFIX,tbrand.co
 DOMAIN-SUFFIX,tddworks.com
+DOMAIN-SUFFIX,telemetrydeck.com
 DOMAIN-SUFFIX,temu3code.com
 DOMAIN-SUFFIX,terax.app
 DOMAIN-SUFFIX,terminus.build
@@ -595,6 +615,7 @@ DOMAIN-SUFFIX,usemono.dev
 DOMAIN-SUFFIX,v2core.com
 DOMAIN-SUFFIX,v2ex.pro
 DOMAIN-SUFFIX,v2x2map.com
+DOMAIN-SUFFIX,vane.so
 DOMAIN-SUFFIX,vecteezy.com
 DOMAIN-SUFFIX,verc.download
 DOMAIN-SUFFIX,verifieddr.com
@@ -621,6 +642,7 @@ DOMAIN-SUFFIX,yosei.app
 DOMAIN-SUFFIX,yunxii.org
 DOMAIN-SUFFIX,yyyue.xyz
 DOMAIN-SUFFIX,zagstore.app
+DOMAIN-SUFFIX,zdz.best
 DOMAIN-SUFFIX,zellij.dev
 DOMAIN-SUFFIX,zen-browser.app
 DOMAIN-SUFFIX,zephium.app
