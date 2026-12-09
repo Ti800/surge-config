@@ -1,9 +1,10 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 648 条
-# 更新于 2026-12-09 21:27:15
+# 642 条
+# 更新于 2026-12-10 00:27:28
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
+DOMAIN,px-intl.ucweb.com
 DOMAIN,qualcomm.cn
 DOMAIN,status.moonshot.cn
 DOMAIN,www.xfangfang.cn
@@ -60,6 +61,7 @@ DOMAIN-SUFFIX,arclikes.com
 DOMAIN-SUFFIX,ardia.dev
 DOMAIN-SUFFIX,armsx2.net
 DOMAIN-SUFFIX,arweave.net
+DOMAIN-SUFFIX,aside.com
 DOMAIN-SUFFIX,asus.com
 DOMAIN-SUFFIX,avangate.net
 DOMAIN-SUFFIX,awswaf.com
@@ -189,7 +191,6 @@ DOMAIN-SUFFIX,fazier.com
 DOMAIN-SUFFIX,fehey.com
 DOMAIN-SUFFIX,ferrochart.com
 DOMAIN-SUFFIX,fitbit.com
-DOMAIN-SUFFIX,flekstore.com
 DOMAIN-SUFFIX,fluidvoice.com
 DOMAIN-SUFFIX,fmnobar.com
 DOMAIN-SUFFIX,forter.com
@@ -255,7 +256,6 @@ DOMAIN-SUFFIX,hooosberg.com
 DOMAIN-SUFFIX,html-load.cc
 DOMAIN-SUFFIX,html-load.com
 DOMAIN-SUFFIX,humanbehavior.co
-DOMAIN-SUFFIX,huzzler.so
 DOMAIN-SUFFIX,hypercritical.co
 DOMAIN-SUFFIX,hyundai.com
 DOMAIN-SUFFIX,ichitaso.com
@@ -273,10 +273,10 @@ DOMAIN-SUFFIX,insanearts.io
 DOMAIN-SUFFIX,insforge.dev
 DOMAIN-SUFFIX,intrapixel.com
 DOMAIN-SUFFIX,introdb.app
+DOMAIN-SUFFIX,invisibleaff.com
 DOMAIN-SUFFIX,iosoi.cn
 DOMAIN-SUFFIX,ip-api.com
 DOMAIN-SUFFIX,ipify.org
-DOMAIN-SUFFIX,ipsw.me
 DOMAIN-SUFFIX,isafepal.com
 DOMAIN-SUFFIX,ish.app
 DOMAIN-SUFFIX,iterable.com
@@ -307,9 +307,7 @@ DOMAIN-SUFFIX,labadena.com
 DOMAIN-SUFFIX,ladybird.org
 DOMAIN-SUFFIX,landian.news
 DOMAIN-SUFFIX,launchit.fast
-DOMAIN-SUFFIX,launchpanda.dev
 DOMAIN-SUFFIX,layers-r2.com
-DOMAIN-SUFFIX,lcsignx.com
 DOMAIN-SUFFIX,lemonlaunch.dev
 DOMAIN-SUFFIX,lemonsqueezy-mail.com
 DOMAIN-SUFFIX,lemonsqueezy.com
@@ -330,6 +328,7 @@ DOMAIN-SUFFIX,link.com
 DOMAIN-SUFFIX,link.me
 DOMAIN-SUFFIX,linkcube.dev
 DOMAIN-SUFFIX,linkcube.org
+DOMAIN-SUFFIX,linkcubejc.shop
 DOMAIN-SUFFIX,linuxcontainers.org
 DOMAIN-SUFFIX,lithium.com
 DOMAIN-SUFFIX,lmsqueezy.com
@@ -473,7 +472,6 @@ DOMAIN-SUFFIX,racknerd.com
 DOMAIN-SUFFIX,raidforums.com
 DOMAIN-SUFFIX,rakazo.com
 DOMAIN-SUFFIX,ralt.com
-DOMAIN-SUFFIX,randynamic.org
 DOMAIN-SUFFIX,raptive.com
 DOMAIN-SUFFIX,raptivecdn.com
 DOMAIN-SUFFIX,rasmic.xyz
@@ -499,7 +497,6 @@ DOMAIN-SUFFIX,ryuksign.com
 DOMAIN-SUFFIX,s2arm.com
 DOMAIN-SUFFIX,saasbison.com
 DOMAIN-SUFFIX,saasfame.com
-DOMAIN-SUFFIX,saasgrow.app
 DOMAIN-SUFFIX,safepal.com
 DOMAIN-SUFFIX,safepal.guide
 DOMAIN-SUFFIX,safepal.io
@@ -512,9 +509,9 @@ DOMAIN-SUFFIX,sectigo.com
 DOMAIN-SUFFIX,see.you
 DOMAIN-SUFFIX,seedmux.com
 DOMAIN-SUFFIX,seenlio.app
+DOMAIN-SUFFIX,sellvpn.net
 DOMAIN-SUFFIX,sgupd.com
 DOMAIN-SUFFIX,shazam.com
-DOMAIN-SUFFIX,sheepesports.com
 DOMAIN-SUFFIX,sheprd.org
 DOMAIN-SUFFIX,shiinayane.com
 DOMAIN-SUFFIX,shipboost.io
@@ -524,7 +521,6 @@ DOMAIN-SUFFIX,sideinstaller.net
 DOMAIN-SUFFIX,sidelix.vip
 DOMAIN-SUFFIX,sidestore.io
 DOMAIN-SUFFIX,siftscience.com
-DOMAIN-SUFFIX,sign.lc
 DOMAIN-SUFFIX,silike.app
 DOMAIN-SUFFIX,simocards.com
 DOMAIN-SUFFIX,simpleanalyticscdn.com
@@ -573,7 +569,6 @@ DOMAIN-SUFFIX,tddworks.com
 DOMAIN-SUFFIX,telemetrydeck.com
 DOMAIN-SUFFIX,temu3code.com
 DOMAIN-SUFFIX,terax.app
-DOMAIN-SUFFIX,terminus.build
 DOMAIN-SUFFIX,tetherlessios.com
 DOMAIN-SUFFIX,thatstel.la
 DOMAIN-SUFFIX,theaffs.com
@@ -618,7 +613,6 @@ DOMAIN-SUFFIX,v2x2map.com
 DOMAIN-SUFFIX,vane.so
 DOMAIN-SUFFIX,vecteezy.com
 DOMAIN-SUFFIX,verc.download
-DOMAIN-SUFFIX,verifieddr.com
 DOMAIN-SUFFIX,vmpal.com
 DOMAIN-SUFFIX,vocabulary.com
 DOMAIN-SUFFIX,voidlinux.org
