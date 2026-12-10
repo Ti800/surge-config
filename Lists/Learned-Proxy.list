@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 644 条
-# 更新于 2026-12-10 12:28:08
+# 646 条
+# 更新于 2026-12-10 15:28:16
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -268,6 +268,7 @@ DOMAIN-SUFFIX,igent.cc
 DOMAIN-SUFFIX,ign.com
 DOMAIN-SUFFIX,iherb.com
 DOMAIN-SUFFIX,im-apps.net
+DOMAIN-SUFFIX,imetyou.top
 DOMAIN-SUFFIX,imput.net
 DOMAIN-SUFFIX,incident.io
 DOMAIN-SUFFIX,insanearts.io
@@ -413,6 +414,7 @@ DOMAIN-SUFFIX,onetrust.com
 DOMAIN-SUFFIX,onfastspring.com
 DOMAIN-SUFFIX,online-metrix.net
 DOMAIN-SUFFIX,openhunts.com
+DOMAIN-SUFFIX,openminis.app
 DOMAIN-SUFFIX,openuptime.app
 DOMAIN-SUFFIX,orabrowser.com
 DOMAIN-SUFFIX,orble.tech
