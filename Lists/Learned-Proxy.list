@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 646 条
-# 更新于 2026-12-10 15:28:16
+# 644 条
+# 更新于 2026-12-10 21:28:30
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -255,7 +255,6 @@ DOMAIN-SUFFIX,himetrica.com
 DOMAIN-SUFFIX,holdmylid.app
 DOMAIN-SUFFIX,hooosberg.com
 DOMAIN-SUFFIX,html-load.cc
-DOMAIN-SUFFIX,html-load.com
 DOMAIN-SUFFIX,humanbehavior.co
 DOMAIN-SUFFIX,hypercritical.co
 DOMAIN-SUFFIX,hyundai.com
@@ -469,7 +468,6 @@ DOMAIN-SUFFIX,qt.io
 DOMAIN-SUFFIX,quail.ink
 DOMAIN-SUFFIX,quaily.com
 DOMAIN-SUFFIX,quailymail.com
-DOMAIN-SUFFIX,quarkdown.com
 DOMAIN-SUFFIX,quikk.com
 DOMAIN-SUFFIX,quobrowser.com
 DOMAIN-SUFFIX,racknerd.com
@@ -608,7 +606,6 @@ DOMAIN-SUFFIX,unpeel.com
 DOMAIN-SUFFIX,untitledcharts.com
 DOMAIN-SUFFIX,up.computer
 DOMAIN-SUFFIX,upnexttv.app
-DOMAIN-SUFFIX,urbandictionary.com
 DOMAIN-SUFFIX,uscardforum.com
 DOMAIN-SUFFIX,usemono.dev
 DOMAIN-SUFFIX,v2core.com
@@ -634,6 +631,7 @@ DOMAIN-SUFFIX,wonder.design
 DOMAIN-SUFFIX,wonder.so
 DOMAIN-SUFFIX,xcvpn.com
 DOMAIN-SUFFIX,xxxjmp.com
+DOMAIN-SUFFIX,yado.house
 DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,yetanotherbrowser.com
 DOMAIN-SUFFIX,yosei.app
