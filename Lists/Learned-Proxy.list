@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 642 条
-# 更新于 2026-12-10 00:27:28
+# 645 条
+# 更新于 2026-12-10 09:27:59
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,agentkey.app
 DOMAIN-SUFFIX,aidoku.app
 DOMAIN-SUFFIX,aihubmix.com
 DOMAIN-SUFFIX,airpackapp.com
+DOMAIN-SUFFIX,akalan.dev
 DOMAIN-SUFFIX,alfred.app
 DOMAIN-SUFFIX,alfredapp.com
 DOMAIN-SUFFIX,algolia.com
@@ -176,6 +177,7 @@ DOMAIN-SUFFIX,edovia.com
 DOMAIN-SUFFIX,ego.app
 DOMAIN-SUFFIX,egoist.dev
 DOMAIN-SUFFIX,elarisbrowser.com
+DOMAIN-SUFFIX,electricui.com
 DOMAIN-SUFFIX,emexlabs.org
 DOMAIN-SUFFIX,empryo.com
 DOMAIN-SUFFIX,entrust.net
@@ -405,6 +407,7 @@ DOMAIN-SUFFIX,officecommun.com
 DOMAIN-SUFFIX,okta.com
 DOMAIN-SUFFIX,omnidev.org
 DOMAIN-SUFFIX,onelink.me
+DOMAIN-SUFFIX,onemorethink.dev
 DOMAIN-SUFFIX,oneoh.cloud
 DOMAIN-SUFFIX,onesignal.com
 DOMAIN-SUFFIX,onetrust.com
