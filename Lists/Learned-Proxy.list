@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 653 条
-# 更新于 2026-12-11 00:28:39
+# 656 条
+# 更新于 2026-12-11 09:29:09
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -84,6 +84,7 @@ DOMAIN-SUFFIX,biliplus.com
 DOMAIN-SUFFIX,binance.click
 DOMAIN-SUFFIX,binance.info
 DOMAIN-SUFFIX,bkcdn.net
+DOMAIN-SUFFIX,blood-lang.org
 DOMAIN-SUFFIX,bloop.email
 DOMAIN-SUFFIX,bodybuilding.com
 DOMAIN-SUFFIX,boringbar.app
@@ -294,6 +295,8 @@ DOMAIN-SUFFIX,jio.com
 DOMAIN-SUFFIX,jivosite.com
 DOMAIN-SUFFIX,jkcoxson.com
 DOMAIN-SUFFIX,joshpuckett.me
+DOMAIN-SUFFIX,joybook.com
+DOMAIN-SUFFIX,joycezhang.io
 DOMAIN-SUFFIX,kalshi.com
 DOMAIN-SUFFIX,kapeli.com
 DOMAIN-SUFFIX,kargo.com
