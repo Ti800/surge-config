@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 656 条
-# 更新于 2026-12-11 18:29:33
+# 649 条
+# 更新于 2026-12-12 00:29:46
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -27,7 +27,6 @@ DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,adsafeprotected.com
 DOMAIN-SUFFIX,adthrive.com
 DOMAIN-SUFFIX,adxadserv.com
-DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,agentes.chat
 DOMAIN-SUFFIX,agentkey.app
 DOMAIN-SUFFIX,aidoku.app
@@ -43,6 +42,7 @@ DOMAIN-SUFFIX,alpo.ge
 DOMAIN-SUFFIX,altstore.io
 DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,amkaltech.com
+DOMAIN-SUFFIX,ampaeservices.com
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,angelakismax.com
@@ -104,6 +104,7 @@ DOMAIN-SUFFIX,casement.win
 DOMAIN-SUFFIX,casino.org
 DOMAIN-SUFFIX,ccporg.org
 DOMAIN-SUFFIX,ccrouter.best
+DOMAIN-SUFFIX,cdn-fc.com
 DOMAIN-SUFFIX,cdn-mw.com
 DOMAIN-SUFFIX,centra.com
 DOMAIN-SUFFIX,centracdn.net
@@ -180,7 +181,6 @@ DOMAIN-SUFFIX,ego.app
 DOMAIN-SUFFIX,egoist.dev
 DOMAIN-SUFFIX,elarisbrowser.com
 DOMAIN-SUFFIX,electricui.com
-DOMAIN-SUFFIX,emexlabs.org
 DOMAIN-SUFFIX,empryo.com
 DOMAIN-SUFFIX,entrust.net
 DOMAIN-SUFFIX,er-api.com
@@ -204,7 +204,6 @@ DOMAIN-SUFFIX,fpjs.io
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,framextv.pro
 DOMAIN-SUFFIX,framextv.tech
-DOMAIN-SUFFIX,freebuff.com
 DOMAIN-SUFFIX,freshmarkethome.com
 DOMAIN-SUFFIX,frontierharness.org
 DOMAIN-SUFFIX,furaffinity.app
@@ -260,7 +259,6 @@ DOMAIN-SUFFIX,hooosberg.com
 DOMAIN-SUFFIX,html-load.cc
 DOMAIN-SUFFIX,hypercritical.co
 DOMAIN-SUFFIX,hyundai.com
-DOMAIN-SUFFIX,ichitaso.com
 DOMAIN-SUFFIX,iconify.design
 DOMAIN-SUFFIX,icube-emu.com
 DOMAIN-SUFFIX,idyoma.com
@@ -278,7 +276,6 @@ DOMAIN-SUFFIX,intrapixel.com
 DOMAIN-SUFFIX,introdb.app
 DOMAIN-SUFFIX,invisibleaff.com
 DOMAIN-SUFFIX,iosoi.cn
-DOMAIN-SUFFIX,ip-api.com
 DOMAIN-SUFFIX,ipify.org
 DOMAIN-SUFFIX,isafepal.com
 DOMAIN-SUFFIX,ish.app
@@ -318,8 +315,6 @@ DOMAIN-SUFFIX,lemonlaunch.dev
 DOMAIN-SUFFIX,lemonsqueezy-mail.com
 DOMAIN-SUFFIX,lemonsqueezy.com
 DOMAIN-SUFFIX,lenovo.com
-DOMAIN-SUFFIX,letterstory.com
-DOMAIN-SUFFIX,lettervisit.com
 DOMAIN-SUFFIX,levelinfinite.com
 DOMAIN-SUFFIX,leyifan.com
 DOMAIN-SUFFIX,lg.com
@@ -365,7 +360,6 @@ DOMAIN-SUFFIX,marzaent.com
 DOMAIN-SUFFIX,mastercard.com
 DOMAIN-SUFFIX,mathpix.com
 DOMAIN-SUFFIX,mathworks.com
-DOMAIN-SUFFIX,maverickintelligence.co
 DOMAIN-SUFFIX,maximos.work
 DOMAIN-SUFFIX,melt-interface.com
 DOMAIN-SUFFIX,merriam-webster.com
@@ -488,7 +482,6 @@ DOMAIN-SUFFIX,raycast.com
 DOMAIN-SUFFIX,razegrowth.com
 DOMAIN-SUFFIX,realmme.org
 DOMAIN-SUFFIX,rectangleapp.com
-DOMAIN-SUFFIX,redact.dev
 DOMAIN-SUFFIX,reddithelp.com
 DOMAIN-SUFFIX,replaypoker.com
 DOMAIN-SUFFIX,researchrabbitapp.com
@@ -516,7 +509,6 @@ DOMAIN-SUFFIX,sdcdns.com
 DOMAIN-SUFFIX,searchbrowser.app
 DOMAIN-SUFFIX,sectigo.com
 DOMAIN-SUFFIX,see.you
-DOMAIN-SUFFIX,seedmux.com
 DOMAIN-SUFFIX,seenlio.app
 DOMAIN-SUFFIX,sellvpn.net
 DOMAIN-SUFFIX,sgupd.com
@@ -651,6 +643,7 @@ DOMAIN-SUFFIX,yunxii.org
 DOMAIN-SUFFIX,yyyue.xyz
 DOMAIN-SUFFIX,zagstore.app
 DOMAIN-SUFFIX,zdz.best
+DOMAIN-SUFFIX,zeejb.com
 DOMAIN-SUFFIX,zellij.dev
 DOMAIN-SUFFIX,zen-browser.app
 DOMAIN-SUFFIX,zephium.app
