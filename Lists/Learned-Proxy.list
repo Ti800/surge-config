@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 657 条
-# 更新于 2026-12-11 15:29:25
+# 656 条
+# 更新于 2026-12-11 18:29:33
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -242,7 +242,6 @@ DOMAIN-SUFFIX,goatty.xyz
 DOMAIN-SUFFIX,gog.com
 DOMAIN-SUFFIX,gpteng.co
 DOMAIN-SUFFIX,greentrafsa.com
-DOMAIN-SUFFIX,gridea.dev
 DOMAIN-SUFFIX,grizzlysms.com
 DOMAIN-SUFFIX,gvqi.top
 DOMAIN-SUFFIX,hareime.com
