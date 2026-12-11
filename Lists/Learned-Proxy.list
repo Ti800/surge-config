@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 656 条
-# 更新于 2026-12-11 09:29:09
+# 655 条
+# 更新于 2026-12-11 12:29:17
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -42,7 +42,6 @@ DOMAIN-SUFFIX,alma.now
 DOMAIN-SUFFIX,alpo.ge
 DOMAIN-SUFFIX,altstore.io
 DOMAIN-SUFFIX,amazon-adsystem.com
-DOMAIN-SUFFIX,amazontrust.com
 DOMAIN-SUFFIX,amkaltech.com
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,amplitude.com
