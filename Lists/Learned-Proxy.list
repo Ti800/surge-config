@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 655 条
-# 更新于 2026-12-11 12:29:17
+# 657 条
+# 更新于 2026-12-11 15:29:25
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -114,6 +114,7 @@ DOMAIN-SUFFIX,checkmynat.com
 DOMAIN-SUFFIX,checktrustworthiness.com
 DOMAIN-SUFFIX,cirenic.com
 DOMAIN-SUFFIX,claration.dev
+DOMAIN-SUFFIX,claudeasy.com
 DOMAIN-SUFFIX,claudecowork.im
 DOMAIN-SUFFIX,clerk.com
 DOMAIN-SUFFIX,cloudflare-ech.com
@@ -312,6 +313,7 @@ DOMAIN-SUFFIX,labadena.com
 DOMAIN-SUFFIX,ladybird.org
 DOMAIN-SUFFIX,landian.news
 DOMAIN-SUFFIX,launchit.fast
+DOMAIN-SUFFIX,launchosapp.com
 DOMAIN-SUFFIX,layers-r2.com
 DOMAIN-SUFFIX,lemonlaunch.dev
 DOMAIN-SUFFIX,lemonsqueezy-mail.com
