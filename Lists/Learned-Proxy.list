@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 649 条
-# 更新于 2026-12-12 00:29:46
+# 646 条
+# 更新于 2026-12-12 12:30:11
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -27,7 +27,6 @@ DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,adsafeprotected.com
 DOMAIN-SUFFIX,adthrive.com
 DOMAIN-SUFFIX,adxadserv.com
-DOMAIN-SUFFIX,agentes.chat
 DOMAIN-SUFFIX,agentkey.app
 DOMAIN-SUFFIX,aidoku.app
 DOMAIN-SUFFIX,aihubmix.com
@@ -253,7 +252,6 @@ DOMAIN-SUFFIX,hellokaton.me
 DOMAIN-SUFFIX,herdr.dev
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,hifrqtlxje.com
-DOMAIN-SUFFIX,himetrica.com
 DOMAIN-SUFFIX,holdmylid.app
 DOMAIN-SUFFIX,hooosberg.com
 DOMAIN-SUFFIX,html-load.cc
@@ -535,7 +533,6 @@ DOMAIN-SUFFIX,sony.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 DOMAIN-SUFFIX,soon.day
 DOMAIN-SUFFIX,sp-trk.com
-DOMAIN-SUFFIX,spawn.co
 DOMAIN-SUFFIX,spottedinprod.com
 DOMAIN-SUFFIX,springermedicine.com
 DOMAIN-SUFFIX,springernature.app
