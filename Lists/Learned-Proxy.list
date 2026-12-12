@@ -1,6 +1,8 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 648 条
-# 更新于 2026-12-12 20:58:54
+# 638 条
+# 更新于 2026-12-12 23:59:03
+DOMAIN,commerce.api.np.km.playstation.net
+DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -138,6 +140,7 @@ DOMAIN-SUFFIX,crestbrowser.com
 DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,crystall1ne.dev
 DOMAIN-SUFFIX,cutefish.org
+DOMAIN-SUFFIX,cuvee.io
 DOMAIN-SUFFIX,cypwn.xyz
 DOMAIN-SUFFIX,czzyplay.com
 DOMAIN-SUFFIX,dailypings.com
@@ -200,10 +203,7 @@ DOMAIN-SUFFIX,fmnobar.com
 DOMAIN-SUFFIX,fozekikikiminu.com
 DOMAIN-SUFFIX,fpjs.io
 DOMAIN-SUFFIX,fragment.com
-DOMAIN-SUFFIX,framextv.pro
-DOMAIN-SUFFIX,framextv.tech
 DOMAIN-SUFFIX,freshmarkethome.com
-DOMAIN-SUFFIX,frontierharness.org
 DOMAIN-SUFFIX,furaffinity.app
 DOMAIN-SUFFIX,fwd.ccwu.cc
 DOMAIN-SUFFIX,gamsgo.com
@@ -267,7 +267,6 @@ DOMAIN-SUFFIX,imetyou.top
 DOMAIN-SUFFIX,imput.net
 DOMAIN-SUFFIX,incident.io
 DOMAIN-SUFFIX,insanearts.io
-DOMAIN-SUFFIX,insforge.dev
 DOMAIN-SUFFIX,intrapixel.com
 DOMAIN-SUFFIX,introdb.app
 DOMAIN-SUFFIX,invisibleaff.com
@@ -303,7 +302,6 @@ DOMAIN-SUFFIX,klaviyomail.com
 DOMAIN-SUFFIX,klclick.com
 DOMAIN-SUFFIX,labadena.com
 DOMAIN-SUFFIX,ladybird.org
-DOMAIN-SUFFIX,landian.news
 DOMAIN-SUFFIX,launchit.fast
 DOMAIN-SUFFIX,launchosapp.com
 DOMAIN-SUFFIX,layers-r2.com
@@ -327,7 +325,6 @@ DOMAIN-SUFFIX,linkcube.dev
 DOMAIN-SUFFIX,linkcube.org
 DOMAIN-SUFFIX,linkcubejc.shop
 DOMAIN-SUFFIX,linuxcontainers.org
-DOMAIN-SUFFIX,lithium.com
 DOMAIN-SUFFIX,lmsqueezy.com
 DOMAIN-SUFFIX,logcg.com
 DOMAIN-SUFFIX,logoinspo.com
@@ -367,9 +364,7 @@ DOMAIN-SUFFIX,mjsj.top
 DOMAIN-SUFFIX,mnaspm.com
 DOMAIN-SUFFIX,models.dev
 DOMAIN-SUFFIX,mole.fit
-DOMAIN-SUFFIX,monoflake.com
 DOMAIN-SUFFIX,montahd.com
-DOMAIN-SUFFIX,moonframe.dev
 DOMAIN-SUFFIX,multitouch.app
 DOMAIN-SUFFIX,multiup.io
 DOMAIN-SUFFIX,mushroomtrack.com
@@ -397,7 +392,6 @@ DOMAIN-SUFFIX,nor.ma
 DOMAIN-SUFFIX,nsh.dev
 DOMAIN-SUFFIX,nswpure.com
 DOMAIN-SUFFIX,nswtl.info
-DOMAIN-SUFFIX,nvidia.com
 DOMAIN-SUFFIX,nxbrew.net
 DOMAIN-SUFFIX,nyaterm.app
 DOMAIN-SUFFIX,oatmealdome.me
@@ -415,7 +409,6 @@ DOMAIN-SUFFIX,openhunts.com
 DOMAIN-SUFFIX,openminis.app
 DOMAIN-SUFFIX,openuptime.app
 DOMAIN-SUFFIX,orabrowser.com
-DOMAIN-SUFFIX,orble.tech
 DOMAIN-SUFFIX,orcid.org
 DOMAIN-SUFFIX,organiccity.org
 DOMAIN-SUFFIX,oromac.app
@@ -433,11 +426,11 @@ DOMAIN-SUFFIX,parallelbutler.app
 DOMAIN-SUFFIX,pardot.com
 DOMAIN-SUFFIX,parkweb.co
 DOMAIN-SUFFIX,passtheima.ge
+DOMAIN-SUFFIX,pathofexile.com
 DOMAIN-SUFFIX,pathofexile2.com
 DOMAIN-SUFFIX,pathofexile2tr.com
 DOMAIN-SUFFIX,pequalnp.com
 DOMAIN-SUFFIX,pharosbrowser.com
-DOMAIN-SUFFIX,phibrowser.com
 DOMAIN-SUFFIX,photon.codes
 DOMAIN-SUFFIX,pi-gpui.dev
 DOMAIN-SUFFIX,picgo.net
@@ -445,6 +438,7 @@ DOMAIN-SUFFIX,pilotmoon.com
 DOMAIN-SUFFIX,pixhost.cc
 DOMAIN-SUFFIX,pixpix.com
 DOMAIN-SUFFIX,playstation.com
+DOMAIN-SUFFIX,playstationemail.com
 DOMAIN-SUFFIX,pledgely.app
 DOMAIN-SUFFIX,plyr.io
 DOMAIN-SUFFIX,poecdn.com
@@ -476,7 +470,6 @@ DOMAIN-SUFFIX,rakazo.com
 DOMAIN-SUFFIX,ralt.com
 DOMAIN-SUFFIX,raptive.com
 DOMAIN-SUFFIX,raptivecdn.com
-DOMAIN-SUFFIX,rasmic.xyz
 DOMAIN-SUFFIX,ray.so
 DOMAIN-SUFFIX,raycast.com
 DOMAIN-SUFFIX,razegrowth.com
@@ -542,7 +535,7 @@ DOMAIN-SUFFIX,square-enix.com
 DOMAIN-SUFFIX,startupfa.me
 DOMAIN-SUFFIX,startway.io
 DOMAIN-SUFFIX,staticimgs.com
-DOMAIN-SUFFIX,stencil.so
+DOMAIN-SUFFIX,steampowered.com
 DOMAIN-SUFFIX,stikdebug.xyz
 DOMAIN-SUFFIX,stikstore.app
 DOMAIN-SUFFIX,storagexhd.com
@@ -569,8 +562,6 @@ DOMAIN-SUFFIX,tbrand.co
 DOMAIN-SUFFIX,tddworks.com
 DOMAIN-SUFFIX,telemetrydeck.com
 DOMAIN-SUFFIX,temu3code.com
-DOMAIN-SUFFIX,terax.app
-DOMAIN-SUFFIX,tetherlessios.com
 DOMAIN-SUFFIX,thatstel.la
 DOMAIN-SUFFIX,theaffs.com
 DOMAIN-SUFFIX,theintrodb.org
@@ -580,7 +571,6 @@ DOMAIN-SUFFIX,thop.ng
 DOMAIN-SUFFIX,tomastruben.com
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,trackwilltrk.com
-DOMAIN-SUFFIX,trendshift.io
 DOMAIN-SUFFIX,tripadvisor.com
 DOMAIN-SUFFIX,tryalcove.com
 DOMAIN-SUFFIX,trycanape.com
