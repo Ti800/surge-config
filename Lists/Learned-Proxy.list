@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 645 条
-# 更新于 2026-12-12 15:30:19
+# 648 条
+# 更新于 2026-12-12 20:58:54
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
@@ -248,7 +248,6 @@ DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,hdcmct.org
 DOMAIN-SUFFIX,hellofovea.com
 DOMAIN-SUFFIX,hellokaton.me
-DOMAIN-SUFFIX,herdr.dev
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,hifrqtlxje.com
 DOMAIN-SUFFIX,holdmylid.app
@@ -335,6 +334,7 @@ DOMAIN-SUFFIX,logoinspo.com
 DOMAIN-SUFFIX,lovingflag.com
 DOMAIN-SUFFIX,ltrbxd.com
 DOMAIN-SUFFIX,lty02.com
+DOMAIN-SUFFIX,luckystar.chat
 DOMAIN-SUFFIX,lumabrowser.dev
 DOMAIN-SUFFIX,lumen-tv.app
 DOMAIN-SUFFIX,lumen.ax
@@ -389,6 +389,8 @@ DOMAIN-SUFFIX,newtool.site
 DOMAIN-SUFFIX,nickav.co
 DOMAIN-SUFFIX,nicklaunches.com
 DOMAIN-SUFFIX,nintendo.com
+DOMAIN-SUFFIX,nmnm.fun
+DOMAIN-SUFFIX,nmteam.top
 DOMAIN-SUFFIX,nodeseek.org
 DOMAIN-SUFFIX,noembed.com
 DOMAIN-SUFFIX,nor.ma
@@ -427,6 +429,7 @@ DOMAIN-SUFFIX,oxyism.com
 DOMAIN-SUFFIX,paddle.com
 DOMAIN-SUFFIX,paddleapi.com
 DOMAIN-SUFFIX,panevue.com
+DOMAIN-SUFFIX,parallelbutler.app
 DOMAIN-SUFFIX,pardot.com
 DOMAIN-SUFFIX,parkweb.co
 DOMAIN-SUFFIX,passtheima.ge
