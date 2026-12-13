@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 630 条
-# 更新于 2026-12-13 18:00:36
+# 621 条
+# 更新于 2026-12-13 21:00:45
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -68,7 +68,6 @@ DOMAIN-SUFFIX,avangate.net
 DOMAIN-SUFFIX,awswaf.com
 DOMAIN-SUFFIX,axe-cli.com
 DOMAIN-SUFFIX,axept.io
-DOMAIN-SUFFIX,ay.delivery
 DOMAIN-SUFFIX,ballotpedia.org
 DOMAIN-SUFFIX,banner-ad-nex.com
 DOMAIN-SUFFIX,baroncapitalgroup.com
@@ -135,7 +134,6 @@ DOMAIN-SUFFIX,cookieyes.com
 DOMAIN-SUFFIX,cosmos.so
 DOMAIN-SUFFIX,cquotient.com
 DOMAIN-SUFFIX,crabrowser.app
-DOMAIN-SUFFIX,crestbrowser.com
 DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,crystall1ne.dev
 DOMAIN-SUFFIX,cutefish.org
@@ -231,7 +229,6 @@ DOMAIN-SUFFIX,gifyu.com
 DOMAIN-SUFFIX,gnmobile1.com
 DOMAIN-SUFFIX,gnmobile2.com
 DOMAIN-SUFFIX,goatty.xyz
-DOMAIN-SUFFIX,gog.com
 DOMAIN-SUFFIX,gpteng.co
 DOMAIN-SUFFIX,greentrafsa.com
 DOMAIN-SUFFIX,grizzlysms.com
@@ -284,7 +281,6 @@ DOMAIN-SUFFIX,joybook.com
 DOMAIN-SUFFIX,joycezhang.io
 DOMAIN-SUFFIX,kalshi.com
 DOMAIN-SUFFIX,kapeli.com
-DOMAIN-SUFFIX,kargo.com
 DOMAIN-SUFFIX,kaylees.site
 DOMAIN-SUFFIX,keepresso.com
 DOMAIN-SUFFIX,keka.io
@@ -350,7 +346,6 @@ DOMAIN-SUFFIX,mathworks.com
 DOMAIN-SUFFIX,maximos.work
 DOMAIN-SUFFIX,melt-interface.com
 DOMAIN-SUFFIX,merriam-webster.com
-DOMAIN-SUFFIX,metrix.bar
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,minttr.com
 DOMAIN-SUFFIX,mjsj.top
@@ -442,7 +437,6 @@ DOMAIN-SUFFIX,polarbyte.com
 DOMAIN-SUFFIX,pomo.mom
 DOMAIN-SUFFIX,popclip.app
 DOMAIN-SUFFIX,portal.so
-DOMAIN-SUFFIX,postrelease.com
 DOMAIN-SUFFIX,privacymanager.io
 DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,prodregistryv2.org
@@ -511,7 +505,6 @@ DOMAIN-SUFFIX,siftscience.com
 DOMAIN-SUFFIX,silike.app
 DOMAIN-SUFFIX,simocards.com
 DOMAIN-SUFFIX,simpleanalyticscdn.com
-DOMAIN-SUFFIX,siteinspire.com
 DOMAIN-SUFFIX,slow.pics
 DOMAIN-SUFFIX,smartappnet.net
 DOMAIN-SUFFIX,sms971.com
@@ -580,7 +573,6 @@ DOMAIN-SUFFIX,twelve.tools
 DOMAIN-SUFFIX,twoyi.app
 DOMAIN-SUFFIX,ufind.best
 DOMAIN-SUFFIX,uhdnow.com
-DOMAIN-SUFFIX,undertone.com
 DOMAIN-SUFFIX,unfair.so
 DOMAIN-SUFFIX,uniclipboard.app
 DOMAIN-SUFFIX,unkernel.dev
@@ -627,7 +619,6 @@ DOMAIN-SUFFIX,zdz.best
 DOMAIN-SUFFIX,zeejb.com
 DOMAIN-SUFFIX,zellij.dev
 DOMAIN-SUFFIX,zen-browser.app
-DOMAIN-SUFFIX,zephium.app
 DOMAIN-SUFFIX,zhaohe.org
 DOMAIN-SUFFIX,zhosix.com
 DOMAIN-SUFFIX,zigzagbrowser.com
