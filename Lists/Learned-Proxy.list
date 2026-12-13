@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 633 条
-# 更新于 2026-12-13 12:00:20
+# 632 条
+# 更新于 2026-12-13 15:00:28
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -542,7 +542,6 @@ DOMAIN-SUFFIX,supadr.com
 DOMAIN-SUFFIX,supaterm.com
 DOMAIN-SUFFIX,superlogical.com
 DOMAIN-SUFFIX,swiftcord.app
-DOMAIN-SUFFIX,swiftgram.app
 DOMAIN-SUFFIX,swipt.io
 DOMAIN-SUFFIX,switch-roms.io
 DOMAIN-SUFFIX,systembionic.com
