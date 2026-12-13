@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 632 条
-# 更新于 2026-12-13 15:00:28
+# 630 条
+# 更新于 2026-12-13 18:00:36
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -88,7 +88,6 @@ DOMAIN-SUFFIX,blood-lang.org
 DOMAIN-SUFFIX,bloop.email
 DOMAIN-SUFFIX,bodybuilding.com
 DOMAIN-SUFFIX,boringbar.app
-DOMAIN-SUFFIX,boxes.dev
 DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,brandfast.dev
 DOMAIN-SUFFIX,brandfetch.io
@@ -274,7 +273,6 @@ DOMAIN-SUFFIX,iterable.com
 DOMAIN-SUFFIX,jameltipoazul.study
 DOMAIN-SUFFIX,janlay.com
 DOMAIN-SUFFIX,jarin.me
-DOMAIN-SUFFIX,jbjflab.top
 DOMAIN-SUFFIX,jchpro.com
 DOMAIN-SUFFIX,jep-asset.akamaized.net
 DOMAIN-SUFFIX,jiegan.xyz
