@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 637 条
-# 更新于 2026-12-13 05:59:17
+# 631 条
+# 更新于 2026-12-13 09:00:11
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -98,7 +98,6 @@ DOMAIN-SUFFIX,bsbsb.top
 DOMAIN-SUFFIX,btloader.com
 DOMAIN-SUFFIX,buymeacoffee.com
 DOMAIN-SUFFIX,byearc.com
-DOMAIN-SUFFIX,cadmore.media
 DOMAIN-SUFFIX,caffeine-app.net
 DOMAIN-SUFFIX,casement.win
 DOMAIN-SUFFIX,casino.org
@@ -141,7 +140,6 @@ DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,crystall1ne.dev
 DOMAIN-SUFFIX,cutefish.org
 DOMAIN-SUFFIX,cuvee.io
-DOMAIN-SUFFIX,cypwn.xyz
 DOMAIN-SUFFIX,czzyplay.com
 DOMAIN-SUFFIX,dailypings.com
 DOMAIN-SUFFIX,danielren.tz
@@ -157,7 +155,6 @@ DOMAIN-SUFFIX,demiao.cc
 DOMAIN-SUFFIX,descriptive-fly-968.convex.cloud
 DOMAIN-SUFFIX,detourbrowser.com
 DOMAIN-SUFFIX,dex.group
-DOMAIN-SUFFIX,diabrowser.com
 DOMAIN-SUFFIX,diffs.com
 DOMAIN-SUFFIX,digicert.com
 DOMAIN-SUFFIX,dipxsy.app
@@ -231,7 +228,6 @@ DOMAIN-SUFFIX,geysera.com
 DOMAIN-SUFFIX,gh-proxy.com
 DOMAIN-SUFFIX,ghostty.org
 DOMAIN-SUFFIX,gifyu.com
-DOMAIN-SUFFIX,glassapp.dev
 DOMAIN-SUFFIX,gnmobile1.com
 DOMAIN-SUFFIX,gnmobile2.com
 DOMAIN-SUFFIX,goatty.xyz
@@ -329,7 +325,6 @@ DOMAIN-SUFFIX,logcg.com
 DOMAIN-SUFFIX,logoinspo.com
 DOMAIN-SUFFIX,lovingflag.com
 DOMAIN-SUFFIX,ltrbxd.com
-DOMAIN-SUFFIX,lty02.com
 DOMAIN-SUFFIX,luckystar.chat
 DOMAIN-SUFFIX,lumabrowser.dev
 DOMAIN-SUFFIX,lumen-tv.app
@@ -604,7 +599,6 @@ DOMAIN-SUFFIX,v2core.com
 DOMAIN-SUFFIX,v2ex.pro
 DOMAIN-SUFFIX,v2x2map.com
 DOMAIN-SUFFIX,vane.so
-DOMAIN-SUFFIX,vecteezy.com
 DOMAIN-SUFFIX,verc.download
 DOMAIN-SUFFIX,vmpal.com
 DOMAIN-SUFFIX,vocabulary.com
