@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 581 条
-# 更新于 2026-12-14 15:01:59
+# 582 条
+# 更新于 2026-12-14 21:02:18
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -111,6 +111,7 @@ DOMAIN-SUFFIX,cnlang.org
 DOMAIN-SUFFIX,cnouyi.pizza
 DOMAIN-SUFFIX,cobalt.tools
 DOMAIN-SUFFIX,coinepay.net
+DOMAIN-SUFFIX,colliepwa.dev
 DOMAIN-SUFFIX,colossus.com
 DOMAIN-SUFFIX,com.cdn.cloudflare.net
 DOMAIN-SUFFIX,comodoca.com
@@ -221,6 +222,7 @@ DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,hdcmct.org
 DOMAIN-SUFFIX,hellofovea.com
 DOMAIN-SUFFIX,hellokaton.me
+DOMAIN-SUFFIX,heyiris.io
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,hifrqtlxje.com
 DOMAIN-SUFFIX,holdmylid.app
@@ -397,7 +399,6 @@ DOMAIN-SUFFIX,pixhost.cc
 DOMAIN-SUFFIX,pixpix.com
 DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,playstationemail.com
-DOMAIN-SUFFIX,pledgely.app
 DOMAIN-SUFFIX,plyr.io
 DOMAIN-SUFFIX,poecdn.com
 DOMAIN-SUFFIX,pokebonk.com
