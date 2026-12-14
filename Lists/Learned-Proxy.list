@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 578 条
-# 更新于 2026-12-14 12:01:50
+# 581 条
+# 更新于 2026-12-14 15:01:59
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -438,6 +438,7 @@ DOMAIN-SUFFIX,romheaven.com
 DOMAIN-SUFFIX,romsns.com
 DOMAIN-SUFFIX,roostmail.app
 DOMAIN-SUFFIX,rootmy.tv
+DOMAIN-SUFFIX,rscode.app
 DOMAIN-SUFFIX,ryuksign.com
 DOMAIN-SUFFIX,s2arm.com
 DOMAIN-SUFFIX,saasbison.com
@@ -525,6 +526,7 @@ DOMAIN-SUFFIX,trymacapps.com
 DOMAIN-SUFFIX,tryportal.app
 DOMAIN-SUFFIX,trypowermove.com
 DOMAIN-SUFFIX,trysynara.com
+DOMAIN-SUFFIX,tty7.io
 DOMAIN-SUFFIX,turbo0.com
 DOMAIN-SUFFIX,tvmaze.com
 DOMAIN-SUFFIX,tw93.fun
@@ -550,6 +552,7 @@ DOMAIN-SUFFIX,v2ex.pro
 DOMAIN-SUFFIX,v2x2map.com
 DOMAIN-SUFFIX,vane.so
 DOMAIN-SUFFIX,verc.download
+DOMAIN-SUFFIX,vibe.gives
 DOMAIN-SUFFIX,vmpal.com
 DOMAIN-SUFFIX,voidlinux.org
 DOMAIN-SUFFIX,wake-ly.app
