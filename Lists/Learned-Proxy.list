@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 582 条
-# 更新于 2026-12-14 21:02:18
+# 588 条
+# 更新于 2026-12-15 00:02:27
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -15,7 +15,6 @@ DOMAIN-SUFFIX,111666.best
 DOMAIN-SUFFIX,22112211.xyz
 DOMAIN-SUFFIX,28.al
 DOMAIN-SUFFIX,2checkout.com
-DOMAIN-SUFFIX,33across.com
 DOMAIN-SUFFIX,4sqi.net
 DOMAIN-SUFFIX,778477.xyz
 DOMAIN-SUFFIX,ad-nex.com
@@ -57,6 +56,7 @@ DOMAIN-SUFFIX,apptesters.org
 DOMAIN-SUFFIX,arclikes.com
 DOMAIN-SUFFIX,ardia.dev
 DOMAIN-SUFFIX,armsx2.net
+DOMAIN-SUFFIX,artemisbrowser.app
 DOMAIN-SUFFIX,arweave.net
 DOMAIN-SUFFIX,aside.com
 DOMAIN-SUFFIX,asus.com
@@ -67,6 +67,7 @@ DOMAIN-SUFFIX,axept.io
 DOMAIN-SUFFIX,banner-ad-nex.com
 DOMAIN-SUFFIX,baroncapitalgroup.com
 DOMAIN-SUFFIX,bartender-api-proxy-frli4.ondigitalocean.app
+DOMAIN-SUFFIX,basecamp.com
 DOMAIN-SUFFIX,basicappleguy.com
 DOMAIN-SUFFIX,beeg.com
 DOMAIN-SUFFIX,bellnewyork.org
@@ -169,7 +170,6 @@ DOMAIN-SUFFIX,ethena.fi
 DOMAIN-SUFFIX,ethsign.fyi
 DOMAIN-SUFFIX,example.com
 DOMAIN-SUFFIX,exe.dev
-DOMAIN-SUFFIX,facet.surf
 DOMAIN-SUFFIX,favicon.ico
 DOMAIN-SUFFIX,fazier.com
 DOMAIN-SUFFIX,feeling.company
@@ -212,6 +212,7 @@ DOMAIN-SUFFIX,gnmobile1.com
 DOMAIN-SUFFIX,gnmobile2.com
 DOMAIN-SUFFIX,goatty.xyz
 DOMAIN-SUFFIX,gpteng.co
+DOMAIN-SUFFIX,gpui-kit.com
 DOMAIN-SUFFIX,greentrafsa.com
 DOMAIN-SUFFIX,grizzlysms.com
 DOMAIN-SUFFIX,gvqi.top
@@ -260,6 +261,7 @@ DOMAIN-SUFFIX,jkcoxson.com
 DOMAIN-SUFFIX,joshpuckett.me
 DOMAIN-SUFFIX,joybook.com
 DOMAIN-SUFFIX,joycezhang.io
+DOMAIN-SUFFIX,kalosbrowser.com
 DOMAIN-SUFFIX,kapeli.com
 DOMAIN-SUFFIX,kaylees.site
 DOMAIN-SUFFIX,keepresso.com
@@ -404,6 +406,7 @@ DOMAIN-SUFFIX,poecdn.com
 DOMAIN-SUFFIX,pokebonk.com
 DOMAIN-SUFFIX,pokemmo.com
 DOMAIN-SUFFIX,poki.bot
+DOMAIN-SUFFIX,polymarket.com
 DOMAIN-SUFFIX,pomo.mom
 DOMAIN-SUFFIX,popclip.app
 DOMAIN-SUFFIX,portal.so
@@ -506,13 +509,16 @@ DOMAIN-SUFFIX,tablepro.app
 DOMAIN-SUFFIX,tailremote.com
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,talivia.com
+DOMAIN-SUFFIX,talos-browser.app
 DOMAIN-SUFFIX,taurine.app
 DOMAIN-SUFFIX,tbrand.co
 DOMAIN-SUFFIX,tddworks.com
 DOMAIN-SUFFIX,telemetrydeck.com
 DOMAIN-SUFFIX,temu3code.com
+DOMAIN-SUFFIX,ternbrowser.com
 DOMAIN-SUFFIX,thatstel.la
 DOMAIN-SUFFIX,theaffs.com
+DOMAIN-SUFFIX,thebrowser.app
 DOMAIN-SUFFIX,theintrodb.org
 DOMAIN-SUFFIX,thesungod.xyz
 DOMAIN-SUFFIX,thisisask.com
