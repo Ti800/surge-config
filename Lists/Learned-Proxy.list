@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
 # 576 条
-# 更新于 2026-12-15 18:03:14
+# 更新于 2026-12-15 21:03:24
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -30,6 +30,7 @@ DOMAIN-SUFFIX,aidoku.app
 DOMAIN-SUFFIX,aihubmix.com
 DOMAIN-SUFFIX,airpackapp.com
 DOMAIN-SUFFIX,akalan.dev
+DOMAIN-SUFFIX,alcovenotch.com
 DOMAIN-SUFFIX,alfred.app
 DOMAIN-SUFFIX,alfredapp.com
 DOMAIN-SUFFIX,algolia.com
@@ -133,7 +134,6 @@ DOMAIN-SUFFIX,databuddy.cc
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,daxivo.com
 DOMAIN-SUFFIX,daytona.com
-DOMAIN-SUFFIX,db-ip.com
 DOMAIN-SUFFIX,dco.org
 DOMAIN-SUFFIX,decrypt.day
 DOMAIN-SUFFIX,demiao.cc
@@ -190,6 +190,7 @@ DOMAIN-SUFFIX,geticonjar.com
 DOMAIN-SUFFIX,getleads.io
 DOMAIN-SUFFIX,getlilo.app
 DOMAIN-SUFFIX,getmailboat.app
+DOMAIN-SUFFIX,getmatter.com
 DOMAIN-SUFFIX,getoffgridai.co
 DOMAIN-SUFFIX,getrocketapp.io
 DOMAIN-SUFFIX,getsill.app
@@ -337,6 +338,7 @@ DOMAIN-SUFFIX,net.coffee
 DOMAIN-SUFFIX,newtool.site
 DOMAIN-SUFFIX,nickav.co
 DOMAIN-SUFFIX,nicklaunches.com
+DOMAIN-SUFFIX,nimbra.me
 DOMAIN-SUFFIX,nintendo.com
 DOMAIN-SUFFIX,nmnm.fun
 DOMAIN-SUFFIX,nmteam.top
@@ -473,7 +475,6 @@ DOMAIN-SUFFIX,sp-trk.com
 DOMAIN-SUFFIX,spottedinprod.com
 DOMAIN-SUFFIX,springermedicine.com
 DOMAIN-SUFFIX,springernature.app
-DOMAIN-SUFFIX,square-enix.com
 DOMAIN-SUFFIX,startupfa.me
 DOMAIN-SUFFIX,startway.io
 DOMAIN-SUFFIX,staticimgs.com
@@ -532,7 +533,6 @@ DOMAIN-SUFFIX,uhdnow.com
 DOMAIN-SUFFIX,unfair.so
 DOMAIN-SUFFIX,uniclipboard.app
 DOMAIN-SUFFIX,unkernel.dev
-DOMAIN-SUFFIX,unleash-hosted.com
 DOMAIN-SUFFIX,uno.directory
 DOMAIN-SUFFIX,unpeel.com
 DOMAIN-SUFFIX,untitledcharts.com
