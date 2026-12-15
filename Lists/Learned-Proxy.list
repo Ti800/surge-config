@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 589 条
-# 更新于 2026-12-15 03:02:36
+# 588 条
+# 更新于 2026-12-15 09:02:50
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -107,7 +107,6 @@ DOMAIN-SUFFIX,cirenic.com
 DOMAIN-SUFFIX,claration.dev
 DOMAIN-SUFFIX,claudeasy.com
 DOMAIN-SUFFIX,clerk.com
-DOMAIN-SUFFIX,cloudflare-ech.com
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cnlang.org
 DOMAIN-SUFFIX,cnouyi.pizza
