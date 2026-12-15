@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 588 条
-# 更新于 2026-12-15 09:02:50
+# 579 条
+# 更新于 2026-12-15 12:02:58
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -33,7 +33,6 @@ DOMAIN-SUFFIX,akalan.dev
 DOMAIN-SUFFIX,alfred.app
 DOMAIN-SUFFIX,alfredapp.com
 DOMAIN-SUFFIX,algolia.com
-DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,alma.now
 DOMAIN-SUFFIX,alpinelinux.org
 DOMAIN-SUFFIX,alpo.ge
@@ -111,7 +110,6 @@ DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cnlang.org
 DOMAIN-SUFFIX,cnouyi.pizza
 DOMAIN-SUFFIX,cobalt.tools
-DOMAIN-SUFFIX,coinepay.net
 DOMAIN-SUFFIX,colliepwa.dev
 DOMAIN-SUFFIX,colossus.com
 DOMAIN-SUFFIX,com.cdn.cloudflare.net
@@ -152,7 +150,6 @@ DOMAIN-SUFFIX,dodopayments.com
 DOMAIN-SUFFIX,dominicrodemer.com
 DOMAIN-SUFFIX,doorzo.com
 DOMAIN-SUFFIX,doubleclick.net
-DOMAIN-SUFFIX,dpdns.org
 DOMAIN-SUFFIX,drooop.app
 DOMAIN-SUFFIX,dudu.wtf
 DOMAIN-SUFFIX,dusk.bot
@@ -184,8 +181,6 @@ DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,freshmarkethome.com
 DOMAIN-SUFFIX,furaffinity.app
 DOMAIN-SUFFIX,fwd.ccwu.cc
-DOMAIN-SUFFIX,gamsgo.com
-DOMAIN-SUFFIX,gamsgo2.com
 DOMAIN-SUFFIX,gate.com
 DOMAIN-SUFFIX,gatedata.org
 DOMAIN-SUFFIX,geode-sdk.org
@@ -256,7 +251,6 @@ DOMAIN-SUFFIX,jchpro.com
 DOMAIN-SUFFIX,jep-asset.akamaized.net
 DOMAIN-SUFFIX,jiegan.xyz
 DOMAIN-SUFFIX,jio.com
-DOMAIN-SUFFIX,jivosite.com
 DOMAIN-SUFFIX,jkcoxson.com
 DOMAIN-SUFFIX,joshpuckett.me
 DOMAIN-SUFFIX,joybook.com
@@ -396,7 +390,6 @@ DOMAIN-SUFFIX,pharosbrowser.com
 DOMAIN-SUFFIX,photon.codes
 DOMAIN-SUFFIX,pi-gpui.dev
 DOMAIN-SUFFIX,picgo.net
-DOMAIN-SUFFIX,pilotmoon.com
 DOMAIN-SUFFIX,pixhost.cc
 DOMAIN-SUFFIX,pixpix.com
 DOMAIN-SUFFIX,playstation.com
@@ -408,7 +401,6 @@ DOMAIN-SUFFIX,pokemmo.com
 DOMAIN-SUFFIX,poki.bot
 DOMAIN-SUFFIX,polymarket.com
 DOMAIN-SUFFIX,pomo.mom
-DOMAIN-SUFFIX,popclip.app
 DOMAIN-SUFFIX,portal.so
 DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,prodregistryv2.org
@@ -473,9 +465,9 @@ DOMAIN-SUFFIX,siftscience.com
 DOMAIN-SUFFIX,silike.app
 DOMAIN-SUFFIX,simocards.com
 DOMAIN-SUFFIX,simpleanalyticscdn.com
+DOMAIN-SUFFIX,sky.app
 DOMAIN-SUFFIX,slow.pics
 DOMAIN-SUFFIX,smartappnet.net
-DOMAIN-SUFFIX,sms971.com
 DOMAIN-SUFFIX,socure.io
 DOMAIN-SUFFIX,solvedexile.com
 DOMAIN-SUFFIX,sony.com
@@ -553,6 +545,7 @@ DOMAIN-SUFFIX,upnexttv.app
 DOMAIN-SUFFIX,uscardforum.com
 DOMAIN-SUFFIX,use.surf
 DOMAIN-SUFFIX,usemono.dev
+DOMAIN-SUFFIX,usescarlet.com
 DOMAIN-SUFFIX,useyuri.top
 DOMAIN-SUFFIX,v2core.com
 DOMAIN-SUFFIX,v2ex.pro
@@ -571,12 +564,10 @@ DOMAIN-SUFFIX,winklingo.com
 DOMAIN-SUFFIX,wired.business
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,wish.com
-DOMAIN-SUFFIX,withpersona.com
 DOMAIN-SUFFIX,wonder.design
 DOMAIN-SUFFIX,wonder.so
 DOMAIN-SUFFIX,xcvpn.com
 DOMAIN-SUFFIX,yado.house
-DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,yetanotherbrowser.com
 DOMAIN-SUFFIX,yosei.app
 DOMAIN-SUFFIX,yunxii.org
