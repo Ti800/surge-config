@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 603 条
-# 更新于 2026-12-16 10:49:29
+# 602 条
+# 更新于 2026-12-16 13:49:37
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -100,7 +100,6 @@ DOMAIN-SUFFIX,chapanda.site
 DOMAIN-SUFFIX,charliemonroe.net
 DOMAIN-SUFFIX,checkmynat.com
 DOMAIN-SUFFIX,checktrustworthiness.com
-DOMAIN-SUFFIX,cirenic.com
 DOMAIN-SUFFIX,claration.dev
 DOMAIN-SUFFIX,claudeasy.com
 DOMAIN-SUFFIX,clerk.com
@@ -202,7 +201,6 @@ DOMAIN-SUFFIX,getwarmly.com
 DOMAIN-SUFFIX,getzeus.app
 DOMAIN-SUFFIX,geysera.com
 DOMAIN-SUFFIX,gh-proxy.com
-DOMAIN-SUFFIX,ghostty.org
 DOMAIN-SUFFIX,gifyu.com
 DOMAIN-SUFFIX,gnmobile1.com
 DOMAIN-SUFFIX,gnmobile2.com
@@ -213,6 +211,7 @@ DOMAIN-SUFFIX,gpui-kit.com
 DOMAIN-SUFFIX,greentrafsa.com
 DOMAIN-SUFFIX,grizzlysms.com
 DOMAIN-SUFFIX,gvqi.top
+DOMAIN-SUFFIX,haipo.me
 DOMAIN-SUFFIX,hareime.com
 DOMAIN-SUFFIX,hark.fyi
 DOMAIN-SUFFIX,hashicorp.com
@@ -244,7 +243,6 @@ DOMAIN-SUFFIX,iosoi.cn
 DOMAIN-SUFFIX,ipify.org
 DOMAIN-SUFFIX,isafepal.com
 DOMAIN-SUFFIX,ish.app
-DOMAIN-SUFFIX,iterable.com
 DOMAIN-SUFFIX,janlay.com
 DOMAIN-SUFFIX,jarin.me
 DOMAIN-SUFFIX,jchpro.com
@@ -389,6 +387,7 @@ DOMAIN-SUFFIX,owngoal.dev
 DOMAIN-SUFFIX,oxyism.com
 DOMAIN-SUFFIX,paddle.com
 DOMAIN-SUFFIX,paddleapi.com
+DOMAIN-SUFFIX,pandada.app
 DOMAIN-SUFFIX,panevue.com
 DOMAIN-SUFFIX,parallelbutler.app
 DOMAIN-SUFFIX,parcse.com
