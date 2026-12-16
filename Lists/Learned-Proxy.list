@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 602 条
-# 更新于 2026-12-16 13:49:37
+# 603 条
+# 更新于 2026-12-16 16:49:40
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -377,6 +377,7 @@ DOMAIN-SUFFIX,online-metrix.net
 DOMAIN-SUFFIX,openhunts.com
 DOMAIN-SUFFIX,openminis.app
 DOMAIN-SUFFIX,openuptime.app
+DOMAIN-SUFFIX,operit.app
 DOMAIN-SUFFIX,orabrowser.com
 DOMAIN-SUFFIX,orcid.org
 DOMAIN-SUFFIX,organiccity.org
