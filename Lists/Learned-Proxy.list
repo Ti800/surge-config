@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 592 条
-# 更新于 2026-12-16 07:48:53
+# 603 条
+# 更新于 2026-12-16 10:49:29
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -174,6 +174,7 @@ DOMAIN-SUFFIX,firnbrowser.com
 DOMAIN-SUFFIX,fitbit.com
 DOMAIN-SUFFIX,fluidvoice.com
 DOMAIN-SUFFIX,fmnobar.com
+DOMAIN-SUFFIX,forgejo.org
 DOMAIN-SUFFIX,fpjs.io
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,freshmarkethome.com
@@ -206,6 +207,7 @@ DOMAIN-SUFFIX,gifyu.com
 DOMAIN-SUFFIX,gnmobile1.com
 DOMAIN-SUFFIX,gnmobile2.com
 DOMAIN-SUFFIX,goatty.xyz
+DOMAIN-SUFFIX,gost.run
 DOMAIN-SUFFIX,gpteng.co
 DOMAIN-SUFFIX,gpui-kit.com
 DOMAIN-SUFFIX,greentrafsa.com
@@ -259,6 +261,7 @@ DOMAIN-SUFFIX,kaylees.site
 DOMAIN-SUFFIX,keepresso.com
 DOMAIN-SUFFIX,keka.io
 DOMAIN-SUFFIX,kepigame.com
+DOMAIN-SUFFIX,kernelkeepers.com
 DOMAIN-SUFFIX,khronos.org
 DOMAIN-SUFFIX,khua.app
 DOMAIN-SUFFIX,kiiku.io
@@ -284,6 +287,7 @@ DOMAIN-SUFFIX,licdn.com
 DOMAIN-SUFFIX,lilyemby.app
 DOMAIN-SUFFIX,lilyemby.com
 DOMAIN-SUFFIX,lilyemby.xyz
+DOMAIN-SUFFIX,limare.app
 DOMAIN-SUFFIX,link.com
 DOMAIN-SUFFIX,link.me
 DOMAIN-SUFFIX,linkcube.dev
@@ -316,12 +320,14 @@ DOMAIN-SUFFIX,macupto.com
 DOMAIN-SUFFIX,maisonmargiela.com
 DOMAIN-SUFFIX,manicemu.site
 DOMAIN-SUFFIX,mapgenie.io
+DOMAIN-SUFFIX,mariadb.com
 DOMAIN-SUFFIX,mastercard.com
 DOMAIN-SUFFIX,mathpix.com
 DOMAIN-SUFFIX,mathworks.com
 DOMAIN-SUFFIX,max.codes
 DOMAIN-SUFFIX,maximos.work
 DOMAIN-SUFFIX,melt-interface.com
+DOMAIN-SUFFIX,mgall.me
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,minttr.com
 DOMAIN-SUFFIX,mjsj.top
@@ -396,6 +402,7 @@ DOMAIN-SUFFIX,pequalnp.com
 DOMAIN-SUFFIX,pharosbrowser.com
 DOMAIN-SUFFIX,photon.codes
 DOMAIN-SUFFIX,pi-gpui.dev
+DOMAIN-SUFFIX,pi-kit.dev
 DOMAIN-SUFFIX,picgo.net
 DOMAIN-SUFFIX,pickmacapps.store
 DOMAIN-SUFFIX,pixhost.cc
@@ -436,6 +443,7 @@ DOMAIN-SUFFIX,replaypoker.com
 DOMAIN-SUFFIX,researchrabbitapp.com
 DOMAIN-SUFFIX,revyl.com
 DOMAIN-SUFFIX,rexnow.app
+DOMAIN-SUFFIX,rexpluginmarketplace.com
 DOMAIN-SUFFIX,rit3zh.dev
 DOMAIN-SUFFIX,rnxsim.com
 DOMAIN-SUFFIX,robbietilton.com
@@ -460,6 +468,7 @@ DOMAIN-SUFFIX,scrolllaunch.com
 DOMAIN-SUFFIX,searchbrowser.app
 DOMAIN-SUFFIX,sectigo.com
 DOMAIN-SUFFIX,see.you
+DOMAIN-SUFFIX,seeklogo.com
 DOMAIN-SUFFIX,seenlio.app
 DOMAIN-SUFFIX,sellvpn.net
 DOMAIN-SUFFIX,sgupd.com
@@ -525,6 +534,7 @@ DOMAIN-SUFFIX,thebrowser.app
 DOMAIN-SUFFIX,theintrodb.org
 DOMAIN-SUFFIX,thesungod.xyz
 DOMAIN-SUFFIX,thisisask.com
+DOMAIN-SUFFIX,tierhive.com
 DOMAIN-SUFFIX,tomastruben.com
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,toolrain.com
@@ -559,8 +569,8 @@ DOMAIN-SUFFIX,usemono.dev
 DOMAIN-SUFFIX,usescarlet.com
 DOMAIN-SUFFIX,useyuri.top
 DOMAIN-SUFFIX,v2core.com
-DOMAIN-SUFFIX,v2ex.pro
 DOMAIN-SUFFIX,v2x2map.com
+DOMAIN-SUFFIX,v6labs.net
 DOMAIN-SUFFIX,vane.so
 DOMAIN-SUFFIX,verc.download
 DOMAIN-SUFFIX,version-tracker.app
@@ -580,6 +590,7 @@ DOMAIN-SUFFIX,wonder.so
 DOMAIN-SUFFIX,workbrew.com
 DOMAIN-SUFFIX,xcvpn.com
 DOMAIN-SUFFIX,yado.house
+DOMAIN-SUFFIX,yardlet.app
 DOMAIN-SUFFIX,yetanotherbrowser.com
 DOMAIN-SUFFIX,yosei.app
 DOMAIN-SUFFIX,yunxii.org
