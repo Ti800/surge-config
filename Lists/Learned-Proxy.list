@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 603 条
-# 更新于 2026-12-16 16:49:40
+# 613 条
+# 更新于 2026-12-16 19:49:44
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -59,6 +59,7 @@ DOMAIN-SUFFIX,ardia.dev
 DOMAIN-SUFFIX,armsx2.net
 DOMAIN-SUFFIX,artemisbrowser.app
 DOMAIN-SUFFIX,arweave.net
+DOMAIN-SUFFIX,ashunar0.dev
 DOMAIN-SUFFIX,aside.com
 DOMAIN-SUFFIX,asus.com
 DOMAIN-SUFFIX,avangate.net
@@ -106,6 +107,7 @@ DOMAIN-SUFFIX,clerk.com
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cnlang.org
 DOMAIN-SUFFIX,cnouyi.pizza
+DOMAIN-SUFFIX,codewithbeto.dev
 DOMAIN-SUFFIX,colliepwa.dev
 DOMAIN-SUFFIX,colossus.com
 DOMAIN-SUFFIX,com.cdn.cloudflare.net
@@ -169,6 +171,7 @@ DOMAIN-SUFFIX,fazier.com
 DOMAIN-SUFFIX,feeling.company
 DOMAIN-SUFFIX,fehey.com
 DOMAIN-SUFFIX,ferrochart.com
+DOMAIN-SUFFIX,fibo.page
 DOMAIN-SUFFIX,firnbrowser.com
 DOMAIN-SUFFIX,fitbit.com
 DOMAIN-SUFFIX,fluidvoice.com
@@ -211,6 +214,7 @@ DOMAIN-SUFFIX,gpui-kit.com
 DOMAIN-SUFFIX,greentrafsa.com
 DOMAIN-SUFFIX,grizzlysms.com
 DOMAIN-SUFFIX,gvqi.top
+DOMAIN-SUFFIX,hachi.im
 DOMAIN-SUFFIX,haipo.me
 DOMAIN-SUFFIX,hareime.com
 DOMAIN-SUFFIX,hark.fyi
@@ -280,6 +284,7 @@ DOMAIN-SUFFIX,levelinfinite.com
 DOMAIN-SUFFIX,leyifan.com
 DOMAIN-SUFFIX,lg.com
 DOMAIN-SUFFIX,lgemembers.com
+DOMAIN-SUFFIX,libimobiledevice.org
 DOMAIN-SUFFIX,libretro.com
 DOMAIN-SUFFIX,licdn.com
 DOMAIN-SUFFIX,lilyemby.app
@@ -315,6 +320,7 @@ DOMAIN-SUFFIX,macshot.io
 DOMAIN-SUFFIX,macstories.net
 DOMAIN-SUFFIX,macupper.app
 DOMAIN-SUFFIX,macupto.com
+DOMAIN-SUFFIX,magnetitebrowser.org
 DOMAIN-SUFFIX,maisonmargiela.com
 DOMAIN-SUFFIX,manicemu.site
 DOMAIN-SUFFIX,mapgenie.io
@@ -352,6 +358,7 @@ DOMAIN-SUFFIX,newtool.site
 DOMAIN-SUFFIX,nickav.co
 DOMAIN-SUFFIX,nicklaunches.com
 DOMAIN-SUFFIX,nimbra.me
+DOMAIN-SUFFIX,ninja-build.org
 DOMAIN-SUFFIX,nmnm.fun
 DOMAIN-SUFFIX,nmteam.top
 DOMAIN-SUFFIX,nodeseek.org
@@ -416,6 +423,7 @@ DOMAIN-SUFFIX,pokemmo.com
 DOMAIN-SUFFIX,poki.bot
 DOMAIN-SUFFIX,polymarket.com
 DOMAIN-SUFFIX,pomo.mom
+DOMAIN-SUFFIX,poppler.freedesktop.org
 DOMAIN-SUFFIX,portal.so
 DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,prodregistryv2.org
@@ -471,6 +479,7 @@ DOMAIN-SUFFIX,see.you
 DOMAIN-SUFFIX,seeklogo.com
 DOMAIN-SUFFIX,seenlio.app
 DOMAIN-SUFFIX,sellvpn.net
+DOMAIN-SUFFIX,senumy.com
 DOMAIN-SUFFIX,sgupd.com
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,sheprd.org
@@ -498,6 +507,7 @@ DOMAIN-SUFFIX,sp-trk.com
 DOMAIN-SUFFIX,spottedinprod.com
 DOMAIN-SUFFIX,springermedicine.com
 DOMAIN-SUFFIX,springernature.app
+DOMAIN-SUFFIX,stack-forge.cloud
 DOMAIN-SUFFIX,startupfa.me
 DOMAIN-SUFFIX,startway.io
 DOMAIN-SUFFIX,staticimgs.com
