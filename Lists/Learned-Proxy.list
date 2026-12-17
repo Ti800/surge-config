@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 591 条
-# 更新于 2026-12-17 22:27:33
+# 595 条
+# 更新于 2026-12-18 01:28:38
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -57,6 +57,7 @@ DOMAIN-SUFFIX,arclikes.com
 DOMAIN-SUFFIX,armsx2.net
 DOMAIN-SUFFIX,artemisbrowser.app
 DOMAIN-SUFFIX,arweave.net
+DOMAIN-SUFFIX,aryan.am
 DOMAIN-SUFFIX,ashunar0.dev
 DOMAIN-SUFFIX,aside.com
 DOMAIN-SUFFIX,asus.com
@@ -170,6 +171,7 @@ DOMAIN-SUFFIX,fmnobar.com
 DOMAIN-SUFFIX,forgejo.org
 DOMAIN-SUFFIX,fpjs.io
 DOMAIN-SUFFIX,fragment.com
+DOMAIN-SUFFIX,freeai.com
 DOMAIN-SUFFIX,freshmarkethome.com
 DOMAIN-SUFFIX,furaffinity.app
 DOMAIN-SUFFIX,fwd.ccwu.cc
@@ -341,7 +343,6 @@ DOMAIN-SUFFIX,namepros.com
 DOMAIN-SUFFIX,neeed.directory
 DOMAIN-SUFFIX,net.coffee
 DOMAIN-SUFFIX,newtool.site
-DOMAIN-SUFFIX,nickav.co
 DOMAIN-SUFFIX,nimbra.me
 DOMAIN-SUFFIX,ninja-build.org
 DOMAIN-SUFFIX,nmnm.fun
@@ -371,6 +372,8 @@ DOMAIN-SUFFIX,openminis.app
 DOMAIN-SUFFIX,openuptime.app
 DOMAIN-SUFFIX,operit.app
 DOMAIN-SUFFIX,orabrowser.com
+DOMAIN-SUFFIX,orbit.co
+DOMAIN-SUFFIX,orbitmy.co
 DOMAIN-SUFFIX,orcid.org
 DOMAIN-SUFFIX,organiccity.org
 DOMAIN-SUFFIX,oromac.app
@@ -581,6 +584,7 @@ DOMAIN-SUFFIX,yado.house
 DOMAIN-SUFFIX,yardlet.app
 DOMAIN-SUFFIX,yetanotherbrowser.com
 DOMAIN-SUFFIX,yosei.app
+DOMAIN-SUFFIX,yoyo.org
 DOMAIN-SUFFIX,yunxii.org
 DOMAIN-SUFFIX,yyyue.xyz
 DOMAIN-SUFFIX,zagstore.app
