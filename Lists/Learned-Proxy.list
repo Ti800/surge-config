@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 610 条
-# 更新于 2026-12-18 21:01:07
+# 617 条
+# 更新于 2026-12-19 00:01:18
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -51,10 +51,10 @@ DOMAIN-SUFFIX,appinn.net
 DOMAIN-SUFFIX,appinternational.net
 DOMAIN-SUFFIX,apple.cn
 DOMAIN-SUFFIX,applech2.com
-DOMAIN-SUFFIX,appmakes.io
 DOMAIN-SUFFIX,appnexus.app
 DOMAIN-SUFFIX,apptesters.org
 DOMAIN-SUFFIX,arclikes.com
+DOMAIN-SUFFIX,argobrowser.com
 DOMAIN-SUFFIX,armsx2.net
 DOMAIN-SUFFIX,artemisbrowser.app
 DOMAIN-SUFFIX,arweave.net
@@ -70,6 +70,7 @@ DOMAIN-SUFFIX,banner-ad-nex.com
 DOMAIN-SUFFIX,baroncapitalgroup.com
 DOMAIN-SUFFIX,basecamp.com
 DOMAIN-SUFFIX,basicappleguy.com
+DOMAIN-SUFFIX,beambrowser.app
 DOMAIN-SUFFIX,beeg.com
 DOMAIN-SUFFIX,beta.limited
 DOMAIN-SUFFIX,beui.dev
@@ -102,8 +103,10 @@ DOMAIN-SUFFIX,cercube.com
 DOMAIN-SUFFIX,chapanda.site
 DOMAIN-SUFFIX,charliemonroe.net
 DOMAIN-SUFFIX,checktrustworthiness.com
+DOMAIN-SUFFIX,ciotto.org
 DOMAIN-SUFFIX,claudeasy.com
 DOMAIN-SUFFIX,clerk.com
+DOMAIN-SUFFIX,clickbrowser.app
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cnlang.org
 DOMAIN-SUFFIX,cnouyi.pizza
@@ -131,7 +134,6 @@ DOMAIN-SUFFIX,danromero.org
 DOMAIN-SUFFIX,databuddy.cc
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,daxivo.com
-DOMAIN-SUFFIX,daytona.com
 DOMAIN-SUFFIX,dco.org
 DOMAIN-SUFFIX,decrypt.day
 DOMAIN-SUFFIX,demiao.cc
@@ -294,7 +296,6 @@ DOMAIN-SUFFIX,linkcube.org
 DOMAIN-SUFFIX,linkcubejc.shop
 DOMAIN-SUFFIX,linuxcontainers.org
 DOMAIN-SUFFIX,lmsqueezy.com
-DOMAIN-SUFFIX,ltrbxd.com
 DOMAIN-SUFFIX,lucasyoung.com
 DOMAIN-SUFFIX,luckystar.chat
 DOMAIN-SUFFIX,lumabrowser.dev
@@ -312,6 +313,7 @@ DOMAIN-SUFFIX,macrumors.com
 DOMAIN-SUFFIX,macserialjunkie.com
 DOMAIN-SUFFIX,macshot.io
 DOMAIN-SUFFIX,macstories.net
+DOMAIN-SUFFIX,macupdater.net
 DOMAIN-SUFFIX,macupper.app
 DOMAIN-SUFFIX,macupto.com
 DOMAIN-SUFFIX,magnetitebrowser.org
@@ -324,6 +326,8 @@ DOMAIN-SUFFIX,mathpix.com
 DOMAIN-SUFFIX,mathworks.com
 DOMAIN-SUFFIX,max.codes
 DOMAIN-SUFFIX,maximos.work
+DOMAIN-SUFFIX,mdpi-res.com
+DOMAIN-SUFFIX,mdpi.com
 DOMAIN-SUFFIX,meiguo.app
 DOMAIN-SUFFIX,melon.surf
 DOMAIN-SUFFIX,melt-interface.com
@@ -488,6 +492,7 @@ DOMAIN-SUFFIX,sideinstaller.net
 DOMAIN-SUFFIX,sidelix.vip
 DOMAIN-SUFFIX,sidestore.io
 DOMAIN-SUFFIX,siftscience.com
+DOMAIN-SUFFIX,sign.lc
 DOMAIN-SUFFIX,silike.app
 DOMAIN-SUFFIX,simocards.com
 DOMAIN-SUFFIX,simpleanalyticscdn.com
@@ -555,6 +560,7 @@ DOMAIN-SUFFIX,tty7.io
 DOMAIN-SUFFIX,turbo0.com
 DOMAIN-SUFFIX,tvmaze.com
 DOMAIN-SUFFIX,tw93.fun
+DOMAIN-SUFFIX,tweedbrowser.com
 DOMAIN-SUFFIX,twelve.tools
 DOMAIN-SUFFIX,twoyi.app
 DOMAIN-SUFFIX,ufind.best
@@ -585,6 +591,7 @@ DOMAIN-SUFFIX,voidlinux.org
 DOMAIN-SUFFIX,wake-ly.app
 DOMAIN-SUFFIX,wakebee.app
 DOMAIN-SUFFIX,walletconnect.com
+DOMAIN-SUFFIX,winklingo.com
 DOMAIN-SUFFIX,wired.business
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,wish.com
