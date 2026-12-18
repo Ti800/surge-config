@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 597 条
-# 更新于 2026-12-18 10:28:58
+# 600 条
+# 更新于 2026-12-18 13:29:04
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -39,6 +39,7 @@ DOMAIN-SUFFIX,alpo.ge
 DOMAIN-SUFFIX,altstore.io
 DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,amkaltech.com
+DOMAIN-SUFFIX,ampaeservices.com
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,angelakismax.com
@@ -83,6 +84,7 @@ DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,brandfast.dev
 DOMAIN-SUFFIX,brandfetch.io
 DOMAIN-SUFFIX,browsa.app
+DOMAIN-SUFFIX,browser-intake-datadoghq.com
 DOMAIN-SUFFIX,browsewithnook.com
 DOMAIN-SUFFIX,bsbsb.top
 DOMAIN-SUFFIX,buymeacoffee.com
@@ -173,6 +175,7 @@ DOMAIN-SUFFIX,fpjs.io
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,freeai.com
 DOMAIN-SUFFIX,freshmarkethome.com
+DOMAIN-SUFFIX,fullstory.com
 DOMAIN-SUFFIX,furaffinity.app
 DOMAIN-SUFFIX,fwd.ccwu.cc
 DOMAIN-SUFFIX,gate.com
@@ -211,7 +214,6 @@ DOMAIN-SUFFIX,hachi.im
 DOMAIN-SUFFIX,haipo.me
 DOMAIN-SUFFIX,hareime.com
 DOMAIN-SUFFIX,hark.fyi
-DOMAIN-SUFFIX,hashicorp.com
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,hdcmct.org
 DOMAIN-SUFFIX,hellofovea.com
@@ -351,6 +353,7 @@ DOMAIN-SUFFIX,nodeseek.org
 DOMAIN-SUFFIX,noembed.com
 DOMAIN-SUFFIX,nor.ma
 DOMAIN-SUFFIX,notchy.dev
+DOMAIN-SUFFIX,nr-data.net
 DOMAIN-SUFFIX,nsh.dev
 DOMAIN-SUFFIX,nswpure.com
 DOMAIN-SUFFIX,nswtl.info
