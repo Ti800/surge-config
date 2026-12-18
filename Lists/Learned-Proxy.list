@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 605 条
-# 更新于 2026-12-18 16:29:07
+# 610 条
+# 更新于 2026-12-18 21:01:07
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -77,6 +77,7 @@ DOMAIN-SUFFIX,bfdeals.here
 DOMAIN-SUFFIX,biliplus.com
 DOMAIN-SUFFIX,binance.click
 DOMAIN-SUFFIX,binance.info
+DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,blood-lang.org
 DOMAIN-SUFFIX,bodybuilding.com
 DOMAIN-SUFFIX,boringbar.app
@@ -323,8 +324,10 @@ DOMAIN-SUFFIX,mathpix.com
 DOMAIN-SUFFIX,mathworks.com
 DOMAIN-SUFFIX,max.codes
 DOMAIN-SUFFIX,maximos.work
+DOMAIN-SUFFIX,meiguo.app
 DOMAIN-SUFFIX,melon.surf
 DOMAIN-SUFFIX,melt-interface.com
+DOMAIN-SUFFIX,mexc.co
 DOMAIN-SUFFIX,mgall.me
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,minttr.com
@@ -397,9 +400,11 @@ DOMAIN-SUFFIX,passtheima.ge
 DOMAIN-SUFFIX,pathofexile.com
 DOMAIN-SUFFIX,pathofexile2.com
 DOMAIN-SUFFIX,pathofexile2tr.com
+DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,peachsim.com
 DOMAIN-SUFFIX,pequalnp.com
 DOMAIN-SUFFIX,pharosbrowser.com
+DOMAIN-SUFFIX,phibrowser.com
 DOMAIN-SUFFIX,photon.codes
 DOMAIN-SUFFIX,pi-gpui.dev
 DOMAIN-SUFFIX,pi-kit.dev
@@ -438,7 +443,6 @@ DOMAIN-SUFFIX,ray.so
 DOMAIN-SUFFIX,raycast.com
 DOMAIN-SUFFIX,razegrowth.com
 DOMAIN-SUFFIX,realmme.org
-DOMAIN-SUFFIX,rectangleapp.com
 DOMAIN-SUFFIX,reddithelp.com
 DOMAIN-SUFFIX,replaypoker.com
 DOMAIN-SUFFIX,researchrabbitapp.com
@@ -476,7 +480,6 @@ DOMAIN-SUFFIX,servo.org
 DOMAIN-SUFFIX,sglang.io
 DOMAIN-SUFFIX,sgupd.com
 DOMAIN-SUFFIX,shazam.com
-DOMAIN-SUFFIX,sheprd.org
 DOMAIN-SUFFIX,shiinayane.com
 DOMAIN-SUFFIX,shipboost.io
 DOMAIN-SUFFIX,shopify.com
@@ -505,6 +508,7 @@ DOMAIN-SUFFIX,startupfa.me
 DOMAIN-SUFFIX,startway.io
 DOMAIN-SUFFIX,staticimgs.com
 DOMAIN-SUFFIX,steampowered.com
+DOMAIN-SUFFIX,stencil.so
 DOMAIN-SUFFIX,stikdebug.xyz
 DOMAIN-SUFFIX,stikstore.app
 DOMAIN-SUFFIX,stripe.com
@@ -555,7 +559,6 @@ DOMAIN-SUFFIX,twelve.tools
 DOMAIN-SUFFIX,twoyi.app
 DOMAIN-SUFFIX,ufind.best
 DOMAIN-SUFFIX,uhdnow.com
-DOMAIN-SUFFIX,unfair.so
 DOMAIN-SUFFIX,uniclipboard.app
 DOMAIN-SUFFIX,unkernel.dev
 DOMAIN-SUFFIX,uno.directory
@@ -590,7 +593,9 @@ DOMAIN-SUFFIX,wonder.so
 DOMAIN-SUFFIX,workbrew.com
 DOMAIN-SUFFIX,xcvpn.com
 DOMAIN-SUFFIX,yado.house
+DOMAIN-SUFFIX,yalqen.com
 DOMAIN-SUFFIX,yardlet.app
+DOMAIN-SUFFIX,yasarsamederol.com
 DOMAIN-SUFFIX,yetanotherbrowser.com
 DOMAIN-SUFFIX,yosei.app
 DOMAIN-SUFFIX,yoyo.org
