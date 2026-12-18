@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 600 条
-# 更新于 2026-12-18 13:29:04
+# 605 条
+# 更新于 2026-12-18 16:29:07
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -122,7 +122,6 @@ DOMAIN-SUFFIX,cquotient.com
 DOMAIN-SUFFIX,crabrowser.app
 DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,crystall1ne.dev
-DOMAIN-SUFFIX,cutefish.org
 DOMAIN-SUFFIX,cuvee.io
 DOMAIN-SUFFIX,czzyplay.com
 DOMAIN-SUFFIX,dailypings.com
@@ -135,6 +134,7 @@ DOMAIN-SUFFIX,daytona.com
 DOMAIN-SUFFIX,dco.org
 DOMAIN-SUFFIX,decrypt.day
 DOMAIN-SUFFIX,demiao.cc
+DOMAIN-SUFFIX,derremo.xyz
 DOMAIN-SUFFIX,descriptive-fly-968.convex.cloud
 DOMAIN-SUFFIX,detourbrowser.com
 DOMAIN-SUFFIX,dex.group
@@ -184,6 +184,7 @@ DOMAIN-SUFFIX,gatheon.com
 DOMAIN-SUFFIX,gazo.dev
 DOMAIN-SUFFIX,geode-sdk.org
 DOMAIN-SUFFIX,getartcraft.com
+DOMAIN-SUFFIX,geteo.app
 DOMAIN-SUFFIX,getframecho.com
 DOMAIN-SUFFIX,gethandle.fun
 DOMAIN-SUFFIX,gethoy.app
@@ -203,6 +204,7 @@ DOMAIN-SUFFIX,gh-proxy.com
 DOMAIN-SUFFIX,gifyu.com
 DOMAIN-SUFFIX,gnmobile1.com
 DOMAIN-SUFFIX,gnmobile2.com
+DOMAIN-SUFFIX,goatcounter.com
 DOMAIN-SUFFIX,goatty.xyz
 DOMAIN-SUFFIX,gost.run
 DOMAIN-SUFFIX,gpteng.co
@@ -321,6 +323,7 @@ DOMAIN-SUFFIX,mathpix.com
 DOMAIN-SUFFIX,mathworks.com
 DOMAIN-SUFFIX,max.codes
 DOMAIN-SUFFIX,maximos.work
+DOMAIN-SUFFIX,melon.surf
 DOMAIN-SUFFIX,melt-interface.com
 DOMAIN-SUFFIX,mgall.me
 DOMAIN-SUFFIX,midjourney.com
@@ -469,6 +472,7 @@ DOMAIN-SUFFIX,seeklogo.com
 DOMAIN-SUFFIX,seenlio.app
 DOMAIN-SUFFIX,sellvpn.net
 DOMAIN-SUFFIX,senumy.com
+DOMAIN-SUFFIX,servo.org
 DOMAIN-SUFFIX,sglang.io
 DOMAIN-SUFFIX,sgupd.com
 DOMAIN-SUFFIX,shazam.com
@@ -600,4 +604,5 @@ DOMAIN-SUFFIX,zen-browser.app
 DOMAIN-SUFFIX,zhaohe.org
 DOMAIN-SUFFIX,zhosix.com
 DOMAIN-SUFFIX,zigzagbrowser.com
+DOMAIN-SUFFIX,zohopublic.com
 DOMAIN-SUFFIX,zshbleaker.me
