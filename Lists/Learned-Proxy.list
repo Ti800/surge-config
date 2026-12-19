@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 617 条
-# 更新于 2026-12-19 00:01:18
+# 618 条
+# 更新于 2026-12-19 09:01:23
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -427,6 +427,7 @@ DOMAIN-SUFFIX,polymarket.com
 DOMAIN-SUFFIX,pomo.mom
 DOMAIN-SUFFIX,poppler.freedesktop.org
 DOMAIN-SUFFIX,portal.so
+DOMAIN-SUFFIX,printedwaste.com
 DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,prodregistryv2.org
 DOMAIN-SUFFIX,provenance-emu.com
