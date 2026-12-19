@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 618 条
-# 更新于 2026-12-19 09:01:23
+# 625 条
+# 更新于 2026-12-19 12:01:26
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -17,6 +17,7 @@ DOMAIN-SUFFIX,28.al
 DOMAIN-SUFFIX,2checkout.com
 DOMAIN-SUFFIX,4sqi.net
 DOMAIN-SUFFIX,778477.xyz
+DOMAIN-SUFFIX,999194.xyz
 DOMAIN-SUFFIX,ad-nex.com
 DOMAIN-SUFFIX,ad-stir.com
 DOMAIN-SUFFIX,addthis.com
@@ -79,6 +80,7 @@ DOMAIN-SUFFIX,biliplus.com
 DOMAIN-SUFFIX,binance.click
 DOMAIN-SUFFIX,binance.info
 DOMAIN-SUFFIX,binance.vision
+DOMAIN-SUFFIX,bitsflow.org
 DOMAIN-SUFFIX,blood-lang.org
 DOMAIN-SUFFIX,bodybuilding.com
 DOMAIN-SUFFIX,boringbar.app
@@ -125,6 +127,7 @@ DOMAIN-SUFFIX,cosmos.so
 DOMAIN-SUFFIX,cquotient.com
 DOMAIN-SUFFIX,crabrowser.app
 DOMAIN-SUFFIX,crisp.chat
+DOMAIN-SUFFIX,cryptocardss.com
 DOMAIN-SUFFIX,crystall1ne.dev
 DOMAIN-SUFFIX,cuvee.io
 DOMAIN-SUFFIX,czzyplay.com
@@ -163,6 +166,7 @@ DOMAIN-SUFFIX,ethena.fi
 DOMAIN-SUFFIX,ethsign.fyi
 DOMAIN-SUFFIX,example.com
 DOMAIN-SUFFIX,exe.dev
+DOMAIN-SUFFIX,expo.dev
 DOMAIN-SUFFIX,favicon.ico
 DOMAIN-SUFFIX,fazier.com
 DOMAIN-SUFFIX,feeling.company
@@ -239,6 +243,7 @@ DOMAIN-SUFFIX,iherb.com
 DOMAIN-SUFFIX,im-apps.net
 DOMAIN-SUFFIX,imetyou.top
 DOMAIN-SUFFIX,incident.io
+DOMAIN-SUFFIX,infini.money
 DOMAIN-SUFFIX,insanearts.io
 DOMAIN-SUFFIX,intrapixel.com
 DOMAIN-SUFFIX,introdb.app
@@ -340,6 +345,7 @@ DOMAIN-SUFFIX,mnaspm.com
 DOMAIN-SUFFIX,models.dev
 DOMAIN-SUFFIX,mole.fit
 DOMAIN-SUFFIX,montahd.com
+DOMAIN-SUFFIX,mozilla1.com
 DOMAIN-SUFFIX,multimodalsolutions.gr
 DOMAIN-SUFFIX,multitouch.app
 DOMAIN-SUFFIX,mushroomtrack.com
@@ -519,6 +525,7 @@ DOMAIN-SUFFIX,stikdebug.xyz
 DOMAIN-SUFFIX,stikstore.app
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,studiotv.net
+DOMAIN-SUFFIX,sumsub.com
 DOMAIN-SUFFIX,sunstill.app
 DOMAIN-SUFFIX,supadr.com
 DOMAIN-SUFFIX,supaterm.com
