@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 660 条
-# 更新于 2026-12-20 15:10:55
+# 666 条
+# 更新于 2026-12-20 18:10:59
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -43,6 +43,7 @@ DOMAIN-SUFFIX,alpo.ge
 DOMAIN-SUFFIX,altstore.io
 DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,amkaltech.com
+DOMAIN-SUFFIX,amore.computer
 DOMAIN-SUFFIX,ampaeservices.com
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,amplitude.com
@@ -73,6 +74,7 @@ DOMAIN-SUFFIX,awswaf.com
 DOMAIN-SUFFIX,axe-cli.com
 DOMAIN-SUFFIX,axept.io
 DOMAIN-SUFFIX,az2-app.lovable.app
+DOMAIN-SUFFIX,backpack.exchange
 DOMAIN-SUFFIX,banner-ad-nex.com
 DOMAIN-SUFFIX,baroncapitalgroup.com
 DOMAIN-SUFFIX,basecamp.com
@@ -140,6 +142,7 @@ DOMAIN-SUFFIX,crabrowser.app
 DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,cryptocardss.com
 DOMAIN-SUFFIX,crystall1ne.dev
+DOMAIN-SUFFIX,cseec.com
 DOMAIN-SUFFIX,cuvee.io
 DOMAIN-SUFFIX,czzyplay.com
 DOMAIN-SUFFIX,dailypings.com
@@ -257,6 +260,7 @@ DOMAIN-SUFFIX,idyoma.com
 DOMAIN-SUFFIX,ifly-emu.com
 DOMAIN-SUFFIX,igent.cc
 DOMAIN-SUFFIX,ign.com
+DOMAIN-SUFFIX,iherb.biz
 DOMAIN-SUFFIX,iherb.com
 DOMAIN-SUFFIX,im-apps.net
 DOMAIN-SUFFIX,imetyou.top
@@ -346,6 +350,7 @@ DOMAIN-SUFFIX,macstories.net
 DOMAIN-SUFFIX,macupdater.net
 DOMAIN-SUFFIX,macupper.app
 DOMAIN-SUFFIX,macupto.com
+DOMAIN-SUFFIX,madlads.com
 DOMAIN-SUFFIX,magnetitebrowser.org
 DOMAIN-SUFFIX,maisonmargiela.com
 DOMAIN-SUFFIX,manicemu.site
@@ -510,6 +515,7 @@ DOMAIN-SUFFIX,safepal.io
 DOMAIN-SUFFIX,sailmode.app
 DOMAIN-SUFFIX,sanity.io
 DOMAIN-SUFFIX,satoribrowser.com
+DOMAIN-SUFFIX,scl.so
 DOMAIN-SUFFIX,searchbrowser.app
 DOMAIN-SUFFIX,sectigo.com
 DOMAIN-SUFFIX,see.you
