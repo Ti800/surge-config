@@ -1,11 +1,10 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 659 条
-# 更新于 2026-12-21 03:11:18
+# 657 条
+# 更新于 2026-12-21 06:11:20
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
-DOMAIN,mzstatic.com
 DOMAIN,px-intl.ucweb.com
 DOMAIN,qualcomm.cn
 DOMAIN,status.moonshot.cn
@@ -53,7 +52,6 @@ DOMAIN-SUFFIX,apolloreborn.app
 DOMAIN-SUFFIX,appinn.me
 DOMAIN-SUFFIX,appinn.net
 DOMAIN-SUFFIX,appinternational.net
-DOMAIN-SUFFIX,apple.cn
 DOMAIN-SUFFIX,applech2.com
 DOMAIN-SUFFIX,appnexus.app
 DOMAIN-SUFFIX,apptesters.org
