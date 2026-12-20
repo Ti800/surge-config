@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 656 条
-# 更新于 2026-12-20 12:10:18
+# 660 条
+# 更新于 2026-12-20 15:10:55
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,1poa.org
 DOMAIN-SUFFIX,22112211.xyz
 DOMAIN-SUFFIX,28.al
 DOMAIN-SUFFIX,2checkout.com
+DOMAIN-SUFFIX,3u.com
 DOMAIN-SUFFIX,4sqi.net
 DOMAIN-SUFFIX,778477.xyz
 DOMAIN-SUFFIX,999194.xyz
@@ -67,6 +68,7 @@ DOMAIN-SUFFIX,aside.com
 DOMAIN-SUFFIX,asus.com
 DOMAIN-SUFFIX,asuswrt-merlin.net
 DOMAIN-SUFFIX,avangate.net
+DOMAIN-SUFFIX,awstrack.me
 DOMAIN-SUFFIX,awswaf.com
 DOMAIN-SUFFIX,axe-cli.com
 DOMAIN-SUFFIX,axept.io
@@ -222,7 +224,6 @@ DOMAIN-SUFFIX,geysera.com
 DOMAIN-SUFFIX,gh-proxy.com
 DOMAIN-SUFFIX,gifyu.com
 DOMAIN-SUFFIX,glassmail.app
-DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,gnmobile1.com
 DOMAIN-SUFFIX,gnmobile2.com
 DOMAIN-SUFFIX,goatcounter.com
@@ -237,6 +238,7 @@ DOMAIN-SUFFIX,hachi.im
 DOMAIN-SUFFIX,haipo.me
 DOMAIN-SUFFIX,hareime.com
 DOMAIN-SUFFIX,hark.fyi
+DOMAIN-SUFFIX,havoc.app
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,hdcmct.org
 DOMAIN-SUFFIX,hellofovea.com
@@ -260,6 +262,7 @@ DOMAIN-SUFFIX,im-apps.net
 DOMAIN-SUFFIX,imetyou.top
 DOMAIN-SUFFIX,incident.io
 DOMAIN-SUFFIX,infini.money
+DOMAIN-SUFFIX,influ2.com
 DOMAIN-SUFFIX,insanearts.io
 DOMAIN-SUFFIX,intrapixel.com
 DOMAIN-SUFFIX,introdb.app
@@ -298,6 +301,7 @@ DOMAIN-SUFFIX,launchit.fast
 DOMAIN-SUFFIX,launchleague.xyz
 DOMAIN-SUFFIX,launchosapp.com
 DOMAIN-SUFFIX,layers-r2.com
+DOMAIN-SUFFIX,lcsignx.com
 DOMAIN-SUFFIX,lemonsqueezy-mail.com
 DOMAIN-SUFFIX,lemonsqueezy.com
 DOMAIN-SUFFIX,lenovo.com
@@ -469,7 +473,6 @@ DOMAIN-SUFFIX,psprices.com
 DOMAIN-SUFFIX,ptpimg.me
 DOMAIN-SUFFIX,ptscreens.com
 DOMAIN-SUFFIX,pulseagent.io
-DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,qt.io
 DOMAIN-SUFFIX,quaily.com
 DOMAIN-SUFFIX,quailymail.com
@@ -626,6 +629,7 @@ DOMAIN-SUFFIX,vane.so
 DOMAIN-SUFFIX,verc.download
 DOMAIN-SUFFIX,version-tracker.app
 DOMAIN-SUFFIX,vibe.gives
+DOMAIN-SUFFIX,visualwebsiteoptimizer.com
 DOMAIN-SUFFIX,vmpal.com
 DOMAIN-SUFFIX,voidlinux.org
 DOMAIN-SUFFIX,wake-ly.app
