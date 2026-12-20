@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 635 条
-# 更新于 2026-12-19 15:01:32
+# 644 条
+# 更新于 2026-12-20 09:09:24
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -12,6 +12,7 @@ DOMAIN,status.moonshot.cn
 DOMAIN,www.xfangfang.cn
 DOMAIN-SUFFIX,101play.cc
 DOMAIN-SUFFIX,111666.best
+DOMAIN-SUFFIX,1poa.org
 DOMAIN-SUFFIX,22112211.xyz
 DOMAIN-SUFFIX,28.al
 DOMAIN-SUFFIX,2checkout.com
@@ -65,6 +66,7 @@ DOMAIN-SUFFIX,aryan.am
 DOMAIN-SUFFIX,ashunar0.dev
 DOMAIN-SUFFIX,aside.com
 DOMAIN-SUFFIX,asus.com
+DOMAIN-SUFFIX,asuswrt-merlin.net
 DOMAIN-SUFFIX,avangate.net
 DOMAIN-SUFFIX,awswaf.com
 DOMAIN-SUFFIX,axe-cli.com
@@ -97,7 +99,10 @@ DOMAIN-SUFFIX,browsewithnook.com
 DOMAIN-SUFFIX,bsbsb.top
 DOMAIN-SUFFIX,buymeacoffee.com
 DOMAIN-SUFFIX,byearc.com
+DOMAIN-SUFFIX,bytepluscdn.com
+DOMAIN-SUFFIX,byteplusvod.com
 DOMAIN-SUFFIX,caffeine-app.net
+DOMAIN-SUFFIX,cardwiki.net
 DOMAIN-SUFFIX,casement.win
 DOMAIN-SUFFIX,casino.org
 DOMAIN-SUFFIX,ccporg.org
@@ -119,7 +124,6 @@ DOMAIN-SUFFIX,cnouyi.pizza
 DOMAIN-SUFFIX,codewithbeto.dev
 DOMAIN-SUFFIX,colliepwa.dev
 DOMAIN-SUFFIX,colossus.com
-DOMAIN-SUFFIX,com.cdn.cloudflare.net
 DOMAIN-SUFFIX,commune.build
 DOMAIN-SUFFIX,comodoca.com
 DOMAIN-SUFFIX,compassbrowser.org
@@ -127,6 +131,7 @@ DOMAIN-SUFFIX,confiant-integrations.net
 DOMAIN-SUFFIX,contrailbrowser.com
 DOMAIN-SUFFIX,cookiebot.com
 DOMAIN-SUFFIX,cookielaw.org
+DOMAIN-SUFFIX,cookieyes.com
 DOMAIN-SUFFIX,cosmos.so
 DOMAIN-SUFFIX,cquotient.com
 DOMAIN-SUFFIX,crabrowser.app
@@ -156,6 +161,7 @@ DOMAIN-SUFFIX,dodopayments.com
 DOMAIN-SUFFIX,dominicrodemer.com
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,drooop.app
+DOMAIN-SUFFIX,dtcpay.com
 DOMAIN-SUFFIX,dudu.wtf
 DOMAIN-SUFFIX,duoupdater.app
 DOMAIN-SUFFIX,dusk.bot
@@ -169,8 +175,8 @@ DOMAIN-SUFFIX,er-api.com
 DOMAIN-SUFFIX,ethena.fi
 DOMAIN-SUFFIX,ethsign.fyi
 DOMAIN-SUFFIX,example.com
-DOMAIN-SUFFIX,exe.dev
 DOMAIN-SUFFIX,expo.dev
+DOMAIN-SUFFIX,fankai.me
 DOMAIN-SUFFIX,favicon.ico
 DOMAIN-SUFFIX,fazier.com
 DOMAIN-SUFFIX,feeling.company
@@ -199,7 +205,6 @@ DOMAIN-SUFFIX,geode-sdk.org
 DOMAIN-SUFFIX,getartcraft.com
 DOMAIN-SUFFIX,geteo.app
 DOMAIN-SUFFIX,getframecho.com
-DOMAIN-SUFFIX,gethandle.fun
 DOMAIN-SUFFIX,gethoy.app
 DOMAIN-SUFFIX,geticonjar.com
 DOMAIN-SUFFIX,getleads.io
@@ -216,6 +221,7 @@ DOMAIN-SUFFIX,getzeus.app
 DOMAIN-SUFFIX,geysera.com
 DOMAIN-SUFFIX,gh-proxy.com
 DOMAIN-SUFFIX,gifyu.com
+DOMAIN-SUFFIX,glassmail.app
 DOMAIN-SUFFIX,gnmobile1.com
 DOMAIN-SUFFIX,gnmobile2.com
 DOMAIN-SUFFIX,goatcounter.com
@@ -235,6 +241,7 @@ DOMAIN-SUFFIX,hdcmct.org
 DOMAIN-SUFFIX,hellofovea.com
 DOMAIN-SUFFIX,hellokaton.me
 DOMAIN-SUFFIX,heyiris.io
+DOMAIN-SUFFIX,hf-mirror.com
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,holdmylid.app
 DOMAIN-SUFFIX,hooosberg.com
@@ -281,6 +288,7 @@ DOMAIN-SUFFIX,kiiku.io
 DOMAIN-SUFFIX,kkweb.io
 DOMAIN-SUFFIX,klaviyomail.com
 DOMAIN-SUFFIX,klclick.com
+DOMAIN-SUFFIX,koe.li
 DOMAIN-SUFFIX,labadena.com
 DOMAIN-SUFFIX,ladybird.org
 DOMAIN-SUFFIX,launchit.fast
@@ -308,6 +316,7 @@ DOMAIN-SUFFIX,linkcube.org
 DOMAIN-SUFFIX,linkcubejc.shop
 DOMAIN-SUFFIX,linuxcontainers.org
 DOMAIN-SUFFIX,lmsqueezy.com
+DOMAIN-SUFFIX,lovoxapp.com
 DOMAIN-SUFFIX,lucasyoung.com
 DOMAIN-SUFFIX,luckystar.chat
 DOMAIN-SUFFIX,lumabrowser.dev
@@ -451,6 +460,7 @@ DOMAIN-SUFFIX,proxyman.com
 DOMAIN-SUFFIX,psprices.com
 DOMAIN-SUFFIX,ptpimg.me
 DOMAIN-SUFFIX,ptscreens.com
+DOMAIN-SUFFIX,pulseagent.io
 DOMAIN-SUFFIX,qt.io
 DOMAIN-SUFFIX,quaily.com
 DOMAIN-SUFFIX,quailymail.com
@@ -460,7 +470,6 @@ DOMAIN-SUFFIX,racknerd.com
 DOMAIN-SUFFIX,raidforums.com
 DOMAIN-SUFFIX,ralt.com
 DOMAIN-SUFFIX,ray.so
-DOMAIN-SUFFIX,raycast.com
 DOMAIN-SUFFIX,razegrowth.com
 DOMAIN-SUFFIX,realmme.org
 DOMAIN-SUFFIX,reddithelp.com
@@ -520,7 +529,6 @@ DOMAIN-SUFFIX,socure.io
 DOMAIN-SUFFIX,solvedexile.com
 DOMAIN-SUFFIX,sony.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
-DOMAIN-SUFFIX,soon.day
 DOMAIN-SUFFIX,sp-trk.com
 DOMAIN-SUFFIX,spottedinprod.com
 DOMAIN-SUFFIX,springermedicine.com
@@ -565,6 +573,7 @@ DOMAIN-SUFFIX,theintrodb.org
 DOMAIN-SUFFIX,thesungod.xyz
 DOMAIN-SUFFIX,thisisask.com
 DOMAIN-SUFFIX,tierhive.com
+DOMAIN-SUFFIX,tobsnssdk.com
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,toolrain.com
 DOMAIN-SUFFIX,tryalcove.com
@@ -581,6 +590,7 @@ DOMAIN-SUFFIX,tw93.fun
 DOMAIN-SUFFIX,tweedbrowser.com
 DOMAIN-SUFFIX,twelve.tools
 DOMAIN-SUFFIX,twoyi.app
+DOMAIN-SUFFIX,ubi.li
 DOMAIN-SUFFIX,ufind.best
 DOMAIN-SUFFIX,uhdnow.com
 DOMAIN-SUFFIX,uniclipboard.app
@@ -591,7 +601,6 @@ DOMAIN-SUFFIX,untitledcharts.com
 DOMAIN-SUFFIX,up.computer
 DOMAIN-SUFFIX,updatest.app
 DOMAIN-SUFFIX,upnexttv.app
-DOMAIN-SUFFIX,uscardforum.com
 DOMAIN-SUFFIX,use.surf
 DOMAIN-SUFFIX,usemono.dev
 DOMAIN-SUFFIX,usescarlet.com
@@ -609,6 +618,7 @@ DOMAIN-SUFFIX,voidlinux.org
 DOMAIN-SUFFIX,wake-ly.app
 DOMAIN-SUFFIX,wakebee.app
 DOMAIN-SUFFIX,walletconnect.com
+DOMAIN-SUFFIX,webullfintech.com
 DOMAIN-SUFFIX,winklingo.com
 DOMAIN-SUFFIX,wired.business
 DOMAIN-SUFFIX,wise.com
@@ -633,6 +643,5 @@ DOMAIN-SUFFIX,zellij.dev
 DOMAIN-SUFFIX,zen-browser.app
 DOMAIN-SUFFIX,zhaohe.org
 DOMAIN-SUFFIX,zhosix.com
-DOMAIN-SUFFIX,zigzagbrowser.com
 DOMAIN-SUFFIX,zohopublic.com
 DOMAIN-SUFFIX,zshbleaker.me
