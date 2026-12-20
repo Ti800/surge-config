@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 672 条
-# 更新于 2026-12-20 21:11:04
+# 662 条
+# 更新于 2026-12-21 00:11:15
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -73,7 +73,6 @@ DOMAIN-SUFFIX,avanderlee.com
 DOMAIN-SUFFIX,avangate.net
 DOMAIN-SUFFIX,awstrack.me
 DOMAIN-SUFFIX,awswaf.com
-DOMAIN-SUFFIX,axe-cli.com
 DOMAIN-SUFFIX,axept.io
 DOMAIN-SUFFIX,az2-app.lovable.app
 DOMAIN-SUFFIX,backpack.exchange
@@ -138,7 +137,6 @@ DOMAIN-SUFFIX,contrailbrowser.com
 DOMAIN-SUFFIX,cookielaw.org
 DOMAIN-SUFFIX,cookieyes.com
 DOMAIN-SUFFIX,cosmos.so
-DOMAIN-SUFFIX,cquotient.com
 DOMAIN-SUFFIX,crabrowser.app
 DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,cryptocardss.com
@@ -166,7 +164,6 @@ DOMAIN-SUFFIX,dnse4.com
 DOMAIN-SUFFIX,dodopayments.com
 DOMAIN-SUFFIX,dominicrodemer.com
 DOMAIN-SUFFIX,doubleclick.net
-DOMAIN-SUFFIX,drooop.app
 DOMAIN-SUFFIX,dtcpay.com
 DOMAIN-SUFFIX,dudu.wtf
 DOMAIN-SUFFIX,duoupdater.app
@@ -221,7 +218,6 @@ DOMAIN-SUFFIX,getrocketapp.io
 DOMAIN-SUFFIX,getsill.app
 DOMAIN-SUFFIX,gettapmac.com
 DOMAIN-SUFFIX,getutm.app
-DOMAIN-SUFFIX,getwarmly.com
 DOMAIN-SUFFIX,getzeus.app
 DOMAIN-SUFFIX,geysera.com
 DOMAIN-SUFFIX,gh-proxy.com
@@ -354,7 +350,6 @@ DOMAIN-SUFFIX,macupper.app
 DOMAIN-SUFFIX,macupto.com
 DOMAIN-SUFFIX,madlads.com
 DOMAIN-SUFFIX,magnetitebrowser.org
-DOMAIN-SUFFIX,maisonmargiela.com
 DOMAIN-SUFFIX,manicemu.site
 DOMAIN-SUFFIX,mapgenie.io
 DOMAIN-SUFFIX,mariadb.com
@@ -452,7 +447,6 @@ DOMAIN-SUFFIX,pequalnp.com
 DOMAIN-SUFFIX,pharosbrowser.com
 DOMAIN-SUFFIX,phibrowser.com
 DOMAIN-SUFFIX,photon.codes
-DOMAIN-SUFFIX,pi-gpui.dev
 DOMAIN-SUFFIX,pi-kit.dev
 DOMAIN-SUFFIX,picgo.net
 DOMAIN-SUFFIX,pickmacapps.store
@@ -494,7 +488,6 @@ DOMAIN-SUFFIX,realmme.org
 DOMAIN-SUFFIX,reddithelp.com
 DOMAIN-SUFFIX,replaypoker.com
 DOMAIN-SUFFIX,researchrabbitapp.com
-DOMAIN-SUFFIX,revyl.com
 DOMAIN-SUFFIX,rexnow.app
 DOMAIN-SUFFIX,rexpluginmarketplace.com
 DOMAIN-SUFFIX,rit3zh.dev
@@ -555,8 +548,6 @@ DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 DOMAIN-SUFFIX,sp-trk.com
 DOMAIN-SUFFIX,sparkdev.me
 DOMAIN-SUFFIX,spottedinprod.com
-DOMAIN-SUFFIX,springermedicine.com
-DOMAIN-SUFFIX,springernature.app
 DOMAIN-SUFFIX,stack-forge.cloud
 DOMAIN-SUFFIX,startupfa.me
 DOMAIN-SUFFIX,startway.io
@@ -604,7 +595,6 @@ DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,toolrain.com
 DOMAIN-SUFFIX,tryalcove.com
 DOMAIN-SUFFIX,trycanape.com
-DOMAIN-SUFFIX,trygravity.com
 DOMAIN-SUFFIX,tryklack.com
 DOMAIN-SUFFIX,trymacapps.com
 DOMAIN-SUFFIX,tryportal.app
