@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 685 条
-# 更新于 2026-12-22 17:54:53
+# 678 条
+# 更新于 2026-12-22 20:54:57
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -100,8 +100,6 @@ DOMAIN-SUFFIX,bodybuilding.com
 DOMAIN-SUFFIX,boringbar.app
 DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,brandfast.dev
-DOMAIN-SUFFIX,brandfetch.io
-DOMAIN-SUFFIX,brew.sh
 DOMAIN-SUFFIX,browsa.app
 DOMAIN-SUFFIX,browser-intake-datadoghq.com
 DOMAIN-SUFFIX,browsewithnook.com
@@ -344,7 +342,6 @@ DOMAIN-SUFFIX,lumen.ax
 DOMAIN-SUFFIX,lunbrowser.com
 DOMAIN-SUFFIX,lxapp3.shop
 DOMAIN-SUFFIX,m-team.io
-DOMAIN-SUFFIX,mac-native-games.com
 DOMAIN-SUFFIX,macappindex.com
 DOMAIN-SUFFIX,macbartender.com
 DOMAIN-SUFFIX,macbb.org
@@ -410,7 +407,6 @@ DOMAIN-SUFFIX,nodeway.app
 DOMAIN-SUFFIX,noembed.com
 DOMAIN-SUFFIX,nor.ma
 DOMAIN-SUFFIX,notchy.dev
-DOMAIN-SUFFIX,npmjs.org
 DOMAIN-SUFFIX,nr-data.net
 DOMAIN-SUFFIX,nsh.dev
 DOMAIN-SUFFIX,nswpure.com
@@ -436,7 +432,6 @@ DOMAIN-SUFFIX,operit.app
 DOMAIN-SUFFIX,orabrowser.com
 DOMAIN-SUFFIX,orbit.co
 DOMAIN-SUFFIX,orbitmy.co
-DOMAIN-SUFFIX,orcid.org
 DOMAIN-SUFFIX,organiccity.org
 DOMAIN-SUFFIX,oromac.app
 DOMAIN-SUFFIX,osano.com
@@ -498,6 +493,7 @@ DOMAIN-SUFFIX,raidforums.com
 DOMAIN-SUFFIX,ralt.com
 DOMAIN-SUFFIX,ray.so
 DOMAIN-SUFFIX,razegrowth.com
+DOMAIN-SUFFIX,re0.me
 DOMAIN-SUFFIX,realmme.org
 DOMAIN-SUFFIX,reddithelp.com
 DOMAIN-SUFFIX,replaypoker.com
@@ -598,7 +594,6 @@ DOMAIN-SUFFIX,taurine.app
 DOMAIN-SUFFIX,tbrand.co
 DOMAIN-SUFFIX,tddworks.com
 DOMAIN-SUFFIX,techflowpost.com
-DOMAIN-SUFFIX,telegram.org
 DOMAIN-SUFFIX,telemetrydeck.com
 DOMAIN-SUFFIX,tellme.tokyo
 DOMAIN-SUFFIX,temu3code.com
@@ -624,7 +619,6 @@ DOMAIN-SUFFIX,turbo0.com
 DOMAIN-SUFFIX,tvmaze.com
 DOMAIN-SUFFIX,tw93.fun
 DOMAIN-SUFFIX,tweedbrowser.com
-DOMAIN-SUFFIX,twimg.com
 DOMAIN-SUFFIX,twoyi.app
 DOMAIN-SUFFIX,ubi.li
 DOMAIN-SUFFIX,ucard.observer
@@ -637,7 +631,6 @@ DOMAIN-SUFFIX,unpeel.com
 DOMAIN-SUFFIX,untitledcharts.com
 DOMAIN-SUFFIX,up.computer
 DOMAIN-SUFFIX,updatest.app
-DOMAIN-SUFFIX,upnexttv.app
 DOMAIN-SUFFIX,use.surf
 DOMAIN-SUFFIX,usemono.dev
 DOMAIN-SUFFIX,usergems.com
