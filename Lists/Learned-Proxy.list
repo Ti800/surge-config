@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 673 条
-# 更新于 2026-12-23 21:01:10
+# 674 条
+# 更新于 2026-12-24 01:01:53
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -10,7 +10,6 @@ DOMAIN,px-intl.ucweb.com
 DOMAIN,qualcomm.cn
 DOMAIN,status.moonshot.cn
 DOMAIN,www.xfangfang.cn
-DOMAIN-SUFFIX,101play.cc
 DOMAIN-SUFFIX,111666.best
 DOMAIN-SUFFIX,1poa.org
 DOMAIN-SUFFIX,2020713.xyz
@@ -45,6 +44,7 @@ DOMAIN-SUFFIX,altstore.io
 DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,amkaltech.com
 DOMAIN-SUFFIX,amore.computer
+DOMAIN-SUFFIX,ampaeservices.com
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,angelakismax.com
@@ -55,7 +55,6 @@ DOMAIN-SUFFIX,appinn.me
 DOMAIN-SUFFIX,appinn.net
 DOMAIN-SUFFIX,appinternational.net
 DOMAIN-SUFFIX,apple.cn
-DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,applech2.com
 DOMAIN-SUFFIX,appnexus.app
 DOMAIN-SUFFIX,apptesters.org
@@ -175,12 +174,12 @@ DOMAIN-SUFFIX,ethena.fi
 DOMAIN-SUFFIX,ethsign.fyi
 DOMAIN-SUFFIX,example.com
 DOMAIN-SUFFIX,expo.dev
+DOMAIN-SUFFIX,familyui.com
 DOMAIN-SUFFIX,fankai.me
 DOMAIN-SUFFIX,favicon.ico
 DOMAIN-SUFFIX,fazier.com
 DOMAIN-SUFFIX,feeling.company
 DOMAIN-SUFFIX,fehey.com
-DOMAIN-SUFFIX,ferrochart.com
 DOMAIN-SUFFIX,fibo.page
 DOMAIN-SUFFIX,firnbrowser.com
 DOMAIN-SUFFIX,fitbit.com
@@ -289,7 +288,6 @@ DOMAIN-SUFFIX,keka.io
 DOMAIN-SUFFIX,kepigame.com
 DOMAIN-SUFFIX,kernelkeepers.com
 DOMAIN-SUFFIX,khronos.org
-DOMAIN-SUFFIX,khua.app
 DOMAIN-SUFFIX,kiiku.io
 DOMAIN-SUFFIX,klaviyomail.com
 DOMAIN-SUFFIX,koe.li
@@ -442,7 +440,6 @@ DOMAIN-SUFFIX,pathofexile2.com
 DOMAIN-SUFFIX,pathofexile2tr.com
 DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,peachsim.com
-DOMAIN-SUFFIX,pequalnp.com
 DOMAIN-SUFFIX,pharosbrowser.com
 DOMAIN-SUFFIX,phibrowser.com
 DOMAIN-SUFFIX,photon.codes
@@ -473,6 +470,7 @@ DOMAIN-SUFFIX,provenance-emu.com
 DOMAIN-SUFFIX,prowl.cat
 DOMAIN-SUFFIX,proxyman.com
 DOMAIN-SUFFIX,psprices.com
+DOMAIN-SUFFIX,psycheas.top
 DOMAIN-SUFFIX,ptpimg.me
 DOMAIN-SUFFIX,ptscreens.com
 DOMAIN-SUFFIX,pulseagent.io
@@ -492,6 +490,7 @@ DOMAIN-SUFFIX,reddithelp.com
 DOMAIN-SUFFIX,replaypoker.com
 DOMAIN-SUFFIX,rerime.com
 DOMAIN-SUFFIX,researchrabbitapp.com
+DOMAIN-SUFFIX,rexia.app
 DOMAIN-SUFFIX,rexnow.app
 DOMAIN-SUFFIX,rexpluginmarketplace.com
 DOMAIN-SUFFIX,rexplugins.dev
@@ -567,6 +566,7 @@ DOMAIN-SUFFIX,stikdebug.xyz
 DOMAIN-SUFFIX,stikstore.app
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,studiotv.net
+DOMAIN-SUFFIX,subweb.s3.fr-par.scw.cloud
 DOMAIN-SUFFIX,sumsub.com
 DOMAIN-SUFFIX,sunstill.app
 DOMAIN-SUFFIX,supaterm.com
@@ -609,6 +609,8 @@ DOMAIN-SUFFIX,trylle.com
 DOMAIN-SUFFIX,trymacapps.com
 DOMAIN-SUFFIX,tryportal.app
 DOMAIN-SUFFIX,trypowermove.com
+DOMAIN-SUFFIX,ttcloud.link
+DOMAIN-SUFFIX,ttcttc.net
 DOMAIN-SUFFIX,tty7.io
 DOMAIN-SUFFIX,turbo0.com
 DOMAIN-SUFFIX,tvmaze.com
@@ -636,7 +638,6 @@ DOMAIN-SUFFIX,v2x2map.com
 DOMAIN-SUFFIX,v6labs.net
 DOMAIN-SUFFIX,valimail.com
 DOMAIN-SUFFIX,vane.so
-DOMAIN-SUFFIX,verc.download
 DOMAIN-SUFFIX,version-tracker.app
 DOMAIN-SUFFIX,vibe.gives
 DOMAIN-SUFFIX,vibe42.ai
