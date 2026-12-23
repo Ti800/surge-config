@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 679 条
-# 更新于 2026-12-23 08:58:15
+# 673 条
+# 更新于 2026-12-23 12:00:02
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -24,7 +24,6 @@ DOMAIN-SUFFIX,778477.xyz
 DOMAIN-SUFFIX,999194.xyz
 DOMAIN-SUFFIX,9niu.top
 DOMAIN-SUFFIX,a2z.com
-DOMAIN-SUFFIX,ad-nex.com
 DOMAIN-SUFFIX,ad-stir.com
 DOMAIN-SUFFIX,addthis.com
 DOMAIN-SUFFIX,adjust.com
@@ -32,7 +31,6 @@ DOMAIN-SUFFIX,adjust.world
 DOMAIN-SUFFIX,adn.cloud
 DOMAIN-SUFFIX,adobedc.net
 DOMAIN-SUFFIX,ads-twitter.com
-DOMAIN-SUFFIX,adsafeprotected.com
 DOMAIN-SUFFIX,agentkey.app
 DOMAIN-SUFFIX,aidoku.app
 DOMAIN-SUFFIX,aihubmix.com
@@ -62,6 +60,7 @@ DOMAIN-SUFFIX,applech2.com
 DOMAIN-SUFFIX,appnexus.app
 DOMAIN-SUFFIX,apptesters.org
 DOMAIN-SUFFIX,arclikes.com
+DOMAIN-SUFFIX,ardia.dev
 DOMAIN-SUFFIX,aressign.com
 DOMAIN-SUFFIX,argobrowser.com
 DOMAIN-SUFFIX,armsx2.net
@@ -70,6 +69,7 @@ DOMAIN-SUFFIX,arweave.net
 DOMAIN-SUFFIX,aryan.am
 DOMAIN-SUFFIX,ashunar0.dev
 DOMAIN-SUFFIX,aside.com
+DOMAIN-SUFFIX,aspenbrowser.com
 DOMAIN-SUFFIX,asus.com
 DOMAIN-SUFFIX,asuswrt-merlin.net
 DOMAIN-SUFFIX,avanderlee.com
@@ -79,7 +79,6 @@ DOMAIN-SUFFIX,awswaf.com
 DOMAIN-SUFFIX,axept.io
 DOMAIN-SUFFIX,az2-app.lovable.app
 DOMAIN-SUFFIX,backpack.exchange
-DOMAIN-SUFFIX,banner-ad-nex.com
 DOMAIN-SUFFIX,baroncapitalgroup.com
 DOMAIN-SUFFIX,basecamp.com
 DOMAIN-SUFFIX,basicappleguy.com
@@ -98,7 +97,6 @@ DOMAIN-SUFFIX,blood-lang.org
 DOMAIN-SUFFIX,bodybuilding.com
 DOMAIN-SUFFIX,boringbar.app
 DOMAIN-SUFFIX,branch.io
-DOMAIN-SUFFIX,brandfast.dev
 DOMAIN-SUFFIX,browsa.app
 DOMAIN-SUFFIX,browser-intake-datadoghq.com
 DOMAIN-SUFFIX,browsewithnook.com
@@ -134,7 +132,6 @@ DOMAIN-SUFFIX,colossus.com
 DOMAIN-SUFFIX,commune.build
 DOMAIN-SUFFIX,comodoca.com
 DOMAIN-SUFFIX,compassbrowser.org
-DOMAIN-SUFFIX,confiant-integrations.net
 DOMAIN-SUFFIX,contrailbrowser.com
 DOMAIN-SUFFIX,cookielaw.org
 DOMAIN-SUFFIX,cookieyes.com
@@ -261,7 +258,6 @@ DOMAIN-SUFFIX,icube-emu.com
 DOMAIN-SUFFIX,idyoma.com
 DOMAIN-SUFFIX,ifly-emu.com
 DOMAIN-SUFFIX,igent.cc
-DOMAIN-SUFFIX,ign.com
 DOMAIN-SUFFIX,iherb.biz
 DOMAIN-SUFFIX,iherb.com
 DOMAIN-SUFFIX,im-apps.net
@@ -298,7 +294,6 @@ DOMAIN-SUFFIX,kernelkeepers.com
 DOMAIN-SUFFIX,khronos.org
 DOMAIN-SUFFIX,khua.app
 DOMAIN-SUFFIX,kiiku.io
-DOMAIN-SUFFIX,kkweb.io
 DOMAIN-SUFFIX,klaviyomail.com
 DOMAIN-SUFFIX,koe.li
 DOMAIN-SUFFIX,labadena.com
@@ -355,7 +350,6 @@ DOMAIN-SUFFIX,macupto.com
 DOMAIN-SUFFIX,madlads.com
 DOMAIN-SUFFIX,magnetitebrowser.org
 DOMAIN-SUFFIX,manicemu.site
-DOMAIN-SUFFIX,mapgenie.io
 DOMAIN-SUFFIX,mariadb.com
 DOMAIN-SUFFIX,mastercard.com
 DOMAIN-SUFFIX,mathpix.com
@@ -424,7 +418,7 @@ DOMAIN-SUFFIX,onesignal.com
 DOMAIN-SUFFIX,onetrust.com
 DOMAIN-SUFFIX,onfastspring.com
 DOMAIN-SUFFIX,online-metrix.net
-DOMAIN-SUFFIX,openhunts.com
+DOMAIN-SUFFIX,openacti.com
 DOMAIN-SUFFIX,openminis.app
 DOMAIN-SUFFIX,openuptime.app
 DOMAIN-SUFFIX,operit.app
@@ -472,6 +466,7 @@ DOMAIN-SUFFIX,pomo.mom
 DOMAIN-SUFFIX,poppler.freedesktop.org
 DOMAIN-SUFFIX,portal.so
 DOMAIN-SUFFIX,postimgs.org
+DOMAIN-SUFFIX,potafree.net
 DOMAIN-SUFFIX,pragmaticsummit.com
 DOMAIN-SUFFIX,printedwaste.com
 DOMAIN-SUFFIX,privy.io
@@ -575,7 +570,6 @@ DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,studiotv.net
 DOMAIN-SUFFIX,sumsub.com
 DOMAIN-SUFFIX,sunstill.app
-DOMAIN-SUFFIX,supadr.com
 DOMAIN-SUFFIX,supaterm.com
 DOMAIN-SUFFIX,superlogical.com
 DOMAIN-SUFFIX,swiftsign.dev
@@ -587,7 +581,6 @@ DOMAIN-SUFFIX,tableplus.com
 DOMAIN-SUFFIX,tablepro.app
 DOMAIN-SUFFIX,tailremote.com
 DOMAIN-SUFFIX,tailscale.com
-DOMAIN-SUFFIX,talivia.com
 DOMAIN-SUFFIX,talos-browser.app
 DOMAIN-SUFFIX,tangled.org
 DOMAIN-SUFFIX,tapad.com
@@ -608,6 +601,7 @@ DOMAIN-SUFFIX,tierhive.com
 DOMAIN-SUFFIX,tobsnssdk.com
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,toolrain.com
+DOMAIN-SUFFIX,tr.af
 DOMAIN-SUFFIX,try-hubspot.com
 DOMAIN-SUFFIX,tryalcove.com
 DOMAIN-SUFFIX,trycanape.com
