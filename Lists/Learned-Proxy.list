@@ -1,10 +1,9 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 678 条
-# 更新于 2026-12-22 20:54:57
+# 679 条
+# 更新于 2026-12-23 08:58:15
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
-DOMAIN,gstatic.com
 DOMAIN,mobile-pushcl.np.communication.playstation.net
 DOMAIN,mzstatic.com
 DOMAIN,px-intl.ucweb.com
@@ -48,7 +47,6 @@ DOMAIN-SUFFIX,altstore.io
 DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,amkaltech.com
 DOMAIN-SUFFIX,amore.computer
-DOMAIN-SUFFIX,ampaeservices.com
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,angelakismax.com
@@ -59,6 +57,7 @@ DOMAIN-SUFFIX,appinn.me
 DOMAIN-SUFFIX,appinn.net
 DOMAIN-SUFFIX,appinternational.net
 DOMAIN-SUFFIX,apple.cn
+DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,applech2.com
 DOMAIN-SUFFIX,appnexus.app
 DOMAIN-SUFFIX,apptesters.org
@@ -157,7 +156,6 @@ DOMAIN-SUFFIX,dco.org
 DOMAIN-SUFFIX,decrypt.day
 DOMAIN-SUFFIX,demiao.cc
 DOMAIN-SUFFIX,derremo.xyz
-DOMAIN-SUFFIX,descriptive-fly-968.convex.cloud
 DOMAIN-SUFFIX,detourbrowser.com
 DOMAIN-SUFFIX,dex.group
 DOMAIN-SUFFIX,diffs.com
@@ -209,6 +207,7 @@ DOMAIN-SUFFIX,gatheon.com
 DOMAIN-SUFFIX,gazo.dev
 DOMAIN-SUFFIX,geode-sdk.org
 DOMAIN-SUFFIX,getartcraft.com
+DOMAIN-SUFFIX,getchats.app
 DOMAIN-SUFFIX,geteo.app
 DOMAIN-SUFFIX,getframecho.com
 DOMAIN-SUFFIX,gethoy.app
@@ -227,7 +226,6 @@ DOMAIN-SUFFIX,geysera.com
 DOMAIN-SUFFIX,gh-proxy.com
 DOMAIN-SUFFIX,gifyu.com
 DOMAIN-SUFFIX,glassmail.app
-DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,gnmobile1.com
 DOMAIN-SUFFIX,gnmobile2.com
 DOMAIN-SUFFIX,goatcounter.com
@@ -311,6 +309,7 @@ DOMAIN-SUFFIX,launchleague.xyz
 DOMAIN-SUFFIX,launchosapp.com
 DOMAIN-SUFFIX,layers-r2.com
 DOMAIN-SUFFIX,lcsignx.com
+DOMAIN-SUFFIX,leaseweb.com
 DOMAIN-SUFFIX,lemonsqueezy.com
 DOMAIN-SUFFIX,lenovo.com
 DOMAIN-SUFFIX,levelinfinite.com
@@ -473,6 +472,7 @@ DOMAIN-SUFFIX,pomo.mom
 DOMAIN-SUFFIX,poppler.freedesktop.org
 DOMAIN-SUFFIX,portal.so
 DOMAIN-SUFFIX,postimgs.org
+DOMAIN-SUFFIX,pragmaticsummit.com
 DOMAIN-SUFFIX,printedwaste.com
 DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,prodregistryv2.org
@@ -501,6 +501,7 @@ DOMAIN-SUFFIX,rerime.com
 DOMAIN-SUFFIX,researchrabbitapp.com
 DOMAIN-SUFFIX,rexnow.app
 DOMAIN-SUFFIX,rexpluginmarketplace.com
+DOMAIN-SUFFIX,rexplugins.dev
 DOMAIN-SUFFIX,rit3zh.dev
 DOMAIN-SUFFIX,rnxsim.com
 DOMAIN-SUFFIX,robbietilton.com
