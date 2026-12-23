@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 672 条
-# 更新于 2026-12-23 18:01:06
+# 673 条
+# 更新于 2026-12-23 21:01:10
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -155,7 +155,6 @@ DOMAIN-SUFFIX,demiao.cc
 DOMAIN-SUFFIX,derremo.xyz
 DOMAIN-SUFFIX,detourbrowser.com
 DOMAIN-SUFFIX,dex.group
-DOMAIN-SUFFIX,diffs.com
 DOMAIN-SUFFIX,digicert.com
 DOMAIN-SUFFIX,divvlaunches.com
 DOMAIN-SUFFIX,dnse4.com
@@ -406,6 +405,7 @@ DOMAIN-SUFFIX,nxbrew.net
 DOMAIN-SUFFIX,nyaterm.app
 DOMAIN-SUFFIX,oatmealdome.me
 DOMAIN-SUFFIX,officecommun.com
+DOMAIN-SUFFIX,ohdear.app
 DOMAIN-SUFFIX,okta.com
 DOMAIN-SUFFIX,omnidev.org
 DOMAIN-SUFFIX,onejailbreak.com
@@ -605,6 +605,7 @@ DOMAIN-SUFFIX,try-hubspot.com
 DOMAIN-SUFFIX,tryalcove.com
 DOMAIN-SUFFIX,trycanape.com
 DOMAIN-SUFFIX,tryklack.com
+DOMAIN-SUFFIX,trylle.com
 DOMAIN-SUFFIX,trymacapps.com
 DOMAIN-SUFFIX,tryportal.app
 DOMAIN-SUFFIX,trypowermove.com
