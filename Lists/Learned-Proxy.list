@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
 # 673 条
-# 更新于 2026-12-23 12:00:02
+# 更新于 2026-12-23 15:01:01
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -211,7 +211,6 @@ DOMAIN-SUFFIX,gethoy.app
 DOMAIN-SUFFIX,geticonjar.com
 DOMAIN-SUFFIX,getleads.io
 DOMAIN-SUFFIX,getlilo.app
-DOMAIN-SUFFIX,getmailboat.app
 DOMAIN-SUFFIX,getmatter.com
 DOMAIN-SUFFIX,getoffgridai.co
 DOMAIN-SUFFIX,getrocketapp.io
@@ -548,6 +547,7 @@ DOMAIN-SUFFIX,simocards.com
 DOMAIN-SUFFIX,simpleanalyticscdn.com
 DOMAIN-SUFFIX,sky.app
 DOMAIN-SUFFIX,slow.pics
+DOMAIN-SUFFIX,smadex.com
 DOMAIN-SUFFIX,smartappnet.net
 DOMAIN-SUFFIX,socure.io
 DOMAIN-SUFFIX,solvedexile.com
