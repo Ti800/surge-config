@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 672 条
-# 更新于 2026-12-24 10:01:59
+# 673 条
+# 更新于 2026-12-24 13:02:02
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -20,6 +20,7 @@ DOMAIN-SUFFIX,3u.com
 DOMAIN-SUFFIX,4sqi.net
 DOMAIN-SUFFIX,6sc.co
 DOMAIN-SUFFIX,778477.xyz
+DOMAIN-SUFFIX,86419753.xyz
 DOMAIN-SUFFIX,999194.xyz
 DOMAIN-SUFFIX,9niu.top
 DOMAIN-SUFFIX,a2z.com
@@ -193,7 +194,6 @@ DOMAIN-SUFFIX,freshmarkethome.com
 DOMAIN-SUFFIX,fuckdarioamodei.com
 DOMAIN-SUFFIX,fullstory.com
 DOMAIN-SUFFIX,furaffinity.app
-DOMAIN-SUFFIX,fwd.ccwu.cc
 DOMAIN-SUFFIX,gate.com
 DOMAIN-SUFFIX,gatedata.org
 DOMAIN-SUFFIX,gatheon.com
@@ -515,6 +515,7 @@ DOMAIN-SUFFIX,sailmode.app
 DOMAIN-SUFFIX,sanity.io
 DOMAIN-SUFFIX,satoribrowser.com
 DOMAIN-SUFFIX,scl.so
+DOMAIN-SUFFIX,scripting.fun
 DOMAIN-SUFFIX,searchbrowser.app
 DOMAIN-SUFFIX,sectigo.com
 DOMAIN-SUFFIX,see.you
