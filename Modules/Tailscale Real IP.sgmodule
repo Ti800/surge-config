@@ -1,0 +1,5 @@
+#!name=Tailscale Real IP
+#!desc=Return real IPs only for Tailscale control/DERP/log domains so embedded Tailscale (e.g. Rex tsnet) works under Enhanced Mode without affecting Tailscale web pages or Surge built-in Tailscale MagicDNS (*.ts.net).
+
+[General]
+always-real-ip = %APPEND% controlplane.tailscale.com, *.derp.tailscale.com, derp*.tailscale.com, log.tailscale.io
