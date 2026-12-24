@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 674 条
-# 更新于 2026-12-24 01:01:53
+# 672 条
+# 更新于 2026-12-24 10:01:59
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -87,7 +87,6 @@ DOMAIN-SUFFIX,beta.limited
 DOMAIN-SUFFIX,beui.dev
 DOMAIN-SUFFIX,bfdeals.here
 DOMAIN-SUFFIX,biliplus.com
-DOMAIN-SUFFIX,binance.click
 DOMAIN-SUFFIX,binance.info
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,bitget.com
@@ -185,7 +184,6 @@ DOMAIN-SUFFIX,firnbrowser.com
 DOMAIN-SUFFIX,fitbit.com
 DOMAIN-SUFFIX,flarestore.app
 DOMAIN-SUFFIX,flarestore.vip
-DOMAIN-SUFFIX,fluidvoice.com
 DOMAIN-SUFFIX,fmnobar.com
 DOMAIN-SUFFIX,forgejo.org
 DOMAIN-SUFFIX,fpjs.io
