@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 673 条
-# 更新于 2026-12-24 13:02:02
+# 674 条
+# 更新于 2026-12-24 16:02:07
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,globalsign.com
@@ -494,6 +494,7 @@ DOMAIN-SUFFIX,rexpluginmarketplace.com
 DOMAIN-SUFFIX,rexplugins.dev
 DOMAIN-SUFFIX,rit3zh.dev
 DOMAIN-SUFFIX,rnxsim.com
+DOMAIN-SUFFIX,roamtty.com
 DOMAIN-SUFFIX,robbietilton.com
 DOMAIN-SUFFIX,rocketsim.app
 DOMAIN-SUFFIX,romheaven.com
