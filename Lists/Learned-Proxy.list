@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 667 条
-# 更新于 2026-12-25 15:58:45
+# 670 条
+# 更新于 2026-12-25 18:58:53
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -127,6 +127,7 @@ DOMAIN-SUFFIX,clerk.com
 DOMAIN-SUFFIX,clickbrowser.app
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cloudshell.dev
+DOMAIN-SUFFIX,cloudshots.app
 DOMAIN-SUFFIX,cnlang.org
 DOMAIN-SUFFIX,cnouyi.pizza
 DOMAIN-SUFFIX,codewithbeto.dev
@@ -145,6 +146,7 @@ DOMAIN-SUFFIX,cryptocardss.com
 DOMAIN-SUFFIX,crystall1ne.dev
 DOMAIN-SUFFIX,cseec.com
 DOMAIN-SUFFIX,cuvee.io
+DOMAIN-SUFFIX,cuvii.dev
 DOMAIN-SUFFIX,czzyplay.com
 DOMAIN-SUFFIX,dailypings.com
 DOMAIN-SUFFIX,danielren.tz
@@ -322,6 +324,7 @@ DOMAIN-SUFFIX,longxiadaili.com
 DOMAIN-SUFFIX,lovoxapp.com
 DOMAIN-SUFFIX,lucasyoung.com
 DOMAIN-SUFFIX,luckystar.chat
+DOMAIN-SUFFIX,luma.com
 DOMAIN-SUFFIX,lumabrowser.dev
 DOMAIN-SUFFIX,lumen-tv.app
 DOMAIN-SUFFIX,lumen.ax
@@ -331,10 +334,10 @@ DOMAIN-SUFFIX,m-team.io
 DOMAIN-SUFFIX,macappindex.com
 DOMAIN-SUFFIX,macbartender.com
 DOMAIN-SUFFIX,macbb.org
+DOMAIN-SUFFIX,macpip.com
 DOMAIN-SUFFIX,macpowerusers.com
 DOMAIN-SUFFIX,macrumors.com
 DOMAIN-SUFFIX,macserialjunkie.com
-DOMAIN-SUFFIX,macshot.io
 DOMAIN-SUFFIX,macstories.net
 DOMAIN-SUFFIX,macupdater.net
 DOMAIN-SUFFIX,macupper.app
