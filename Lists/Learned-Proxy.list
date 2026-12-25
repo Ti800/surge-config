@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
 # 670 条
-# 更新于 2026-12-25 18:58:53
+# 更新于 2026-12-25 21:59:00
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,111666.best
 DOMAIN-SUFFIX,1poa.org
 DOMAIN-SUFFIX,2020713.xyz
 DOMAIN-SUFFIX,22112211.xyz
+DOMAIN-SUFFIX,24a.fun
 DOMAIN-SUFFIX,28.al
 DOMAIN-SUFFIX,2checkout.com
 DOMAIN-SUFFIX,3u.com
@@ -59,7 +60,6 @@ DOMAIN-SUFFIX,appinternational.net
 DOMAIN-SUFFIX,apple.cn
 DOMAIN-SUFFIX,applech2.com
 DOMAIN-SUFFIX,appmakes.io
-DOMAIN-SUFFIX,appnexus.app
 DOMAIN-SUFFIX,apptesters.org
 DOMAIN-SUFFIX,arclikes.com
 DOMAIN-SUFFIX,ardia.dev
@@ -114,10 +114,8 @@ DOMAIN-SUFFIX,casino.org
 DOMAIN-SUFFIX,ccporg.org
 DOMAIN-SUFFIX,ccrouter.best
 DOMAIN-SUFFIX,cdn-fc.com
-DOMAIN-SUFFIX,centracdn.net
 DOMAIN-SUFFIX,cercube.com
 DOMAIN-SUFFIX,chapanda.site
-DOMAIN-SUFFIX,charliemonroe.net
 DOMAIN-SUFFIX,check0ver.com
 DOMAIN-SUFFIX,checktrustworthiness.com
 DOMAIN-SUFFIX,chimera-linux.org
@@ -186,6 +184,7 @@ DOMAIN-SUFFIX,favicon.ico
 DOMAIN-SUFFIX,fazier.com
 DOMAIN-SUFFIX,feeling.company
 DOMAIN-SUFFIX,fehey.com
+DOMAIN-SUFFIX,ferryremote.com
 DOMAIN-SUFFIX,fibo.page
 DOMAIN-SUFFIX,firnbrowser.com
 DOMAIN-SUFFIX,fitbit.com
@@ -260,10 +259,12 @@ DOMAIN-SUFFIX,igent.cc
 DOMAIN-SUFFIX,iherb.biz
 DOMAIN-SUFFIX,iherb.com
 DOMAIN-SUFFIX,imetyou.top
+DOMAIN-SUFFIX,imput.net
 DOMAIN-SUFFIX,incident.io
 DOMAIN-SUFFIX,infini.money
 DOMAIN-SUFFIX,influ2.com
 DOMAIN-SUFFIX,insanearts.io
+DOMAIN-SUFFIX,intercom.help
 DOMAIN-SUFFIX,intrapixel.com
 DOMAIN-SUFFIX,introdb.app
 DOMAIN-SUFFIX,invisibleaff.com
@@ -496,7 +497,6 @@ DOMAIN-SUFFIX,rexia.app
 DOMAIN-SUFFIX,rexnow.app
 DOMAIN-SUFFIX,rexpluginmarketplace.com
 DOMAIN-SUFFIX,rexplugins.dev
-DOMAIN-SUFFIX,rit3zh.dev
 DOMAIN-SUFFIX,rnxsim.com
 DOMAIN-SUFFIX,roamtty.com
 DOMAIN-SUFFIX,robbietilton.com
@@ -641,6 +641,7 @@ DOMAIN-SUFFIX,version-tracker.app
 DOMAIN-SUFFIX,vibe.gives
 DOMAIN-SUFFIX,vibe42.ai
 DOMAIN-SUFFIX,visualwebsiteoptimizer.com
+DOMAIN-SUFFIX,vite.dev
 DOMAIN-SUFFIX,vmpal.com
 DOMAIN-SUFFIX,vneedai.com
 DOMAIN-SUFFIX,voidlinux.org
@@ -662,7 +663,6 @@ DOMAIN-SUFFIX,yosei.app
 DOMAIN-SUFFIX,yoyo.org
 DOMAIN-SUFFIX,yunxii.org
 DOMAIN-SUFFIX,yyyue.xyz
-DOMAIN-SUFFIX,zagstore.app
 DOMAIN-SUFFIX,zdz.best
 DOMAIN-SUFFIX,zeejb.com
 DOMAIN-SUFFIX,zellij.dev
