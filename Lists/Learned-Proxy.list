@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 662 条
-# 更新于 2026-12-25 09:58:30
+# 667 条
+# 更新于 2026-12-25 15:58:45
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -42,6 +42,7 @@ DOMAIN-SUFFIX,alma.now
 DOMAIN-SUFFIX,alpinelinux.org
 DOMAIN-SUFFIX,altstore.io
 DOMAIN-SUFFIX,amazon-adsystem.com
+DOMAIN-SUFFIX,amazonlinux.com
 DOMAIN-SUFFIX,amkaltech.com
 DOMAIN-SUFFIX,amore.computer
 DOMAIN-SUFFIX,ampaeservices.com
@@ -49,6 +50,7 @@ DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,angelakismax.com
 DOMAIN-SUFFIX,anywhere-proxy.com
+DOMAIN-SUFFIX,aosc.io
 DOMAIN-SUFFIX,apolloreborn.app
 DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,appinn.me
@@ -65,6 +67,7 @@ DOMAIN-SUFFIX,aressign.com
 DOMAIN-SUFFIX,argobrowser.com
 DOMAIN-SUFFIX,armsx2.net
 DOMAIN-SUFFIX,artemisbrowser.app
+DOMAIN-SUFFIX,artixlinux.org
 DOMAIN-SUFFIX,arweave.net
 DOMAIN-SUFFIX,aryan.am
 DOMAIN-SUFFIX,ashunar0.dev
@@ -117,6 +120,7 @@ DOMAIN-SUFFIX,chapanda.site
 DOMAIN-SUFFIX,charliemonroe.net
 DOMAIN-SUFFIX,check0ver.com
 DOMAIN-SUFFIX,checktrustworthiness.com
+DOMAIN-SUFFIX,chimera-linux.org
 DOMAIN-SUFFIX,ciotto.org
 DOMAIN-SUFFIX,claudeasy.com
 DOMAIN-SUFFIX,clerk.com
@@ -192,6 +196,7 @@ DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,freeai.com
 DOMAIN-SUFFIX,freshmarkethome.com
 DOMAIN-SUFFIX,fuckdarioamodei.com
+DOMAIN-SUFFIX,fullbleed.app
 DOMAIN-SUFFIX,fullstory.com
 DOMAIN-SUFFIX,furaffinity.app
 DOMAIN-SUFFIX,gate.com
@@ -380,6 +385,7 @@ DOMAIN-SUFFIX,net.coffee
 DOMAIN-SUFFIX,newtool.site
 DOMAIN-SUFFIX,nimbra.me
 DOMAIN-SUFFIX,ninja-build.org
+DOMAIN-SUFFIX,nixos.org
 DOMAIN-SUFFIX,nmnm.fun
 DOMAIN-SUFFIX,nmteam.top
 DOMAIN-SUFFIX,nodeseek.org
@@ -414,7 +420,6 @@ DOMAIN-SUFFIX,optimizely.com
 DOMAIN-SUFFIX,orabrowser.com
 DOMAIN-SUFFIX,orbit.co
 DOMAIN-SUFFIX,orbitmy.co
-DOMAIN-SUFFIX,organiccity.org
 DOMAIN-SUFFIX,osano.com
 DOMAIN-SUFFIX,osmates.com
 DOMAIN-SUFFIX,ourlegacy.com
