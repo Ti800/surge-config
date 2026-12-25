@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 657 条
-# 更新于 2026-12-25 06:58:27
+# 662 条
+# 更新于 2026-12-25 09:58:30
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -38,6 +38,7 @@ DOMAIN-SUFFIX,alcovenotch.com
 DOMAIN-SUFFIX,alfred.app
 DOMAIN-SUFFIX,alfredapp.com
 DOMAIN-SUFFIX,algolia.com
+DOMAIN-SUFFIX,alma.now
 DOMAIN-SUFFIX,alpinelinux.org
 DOMAIN-SUFFIX,altstore.io
 DOMAIN-SUFFIX,amazon-adsystem.com
@@ -79,6 +80,7 @@ DOMAIN-SUFFIX,axept.io
 DOMAIN-SUFFIX,az2-app.lovable.app
 DOMAIN-SUFFIX,backpack.exchange
 DOMAIN-SUFFIX,baroncapitalgroup.com
+DOMAIN-SUFFIX,bartender-api-proxy-frli4.ondigitalocean.app
 DOMAIN-SUFFIX,basecamp.com
 DOMAIN-SUFFIX,beambrowser.app
 DOMAIN-SUFFIX,beeg.com
@@ -160,6 +162,7 @@ DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,dtcpay.com
 DOMAIN-SUFFIX,dudu.wtf
 DOMAIN-SUFFIX,duoupdater.app
+DOMAIN-SUFFIX,echotail.net
 DOMAIN-SUFFIX,edovia.com
 DOMAIN-SUFFIX,ego.app
 DOMAIN-SUFFIX,egoist.dev
@@ -452,6 +455,7 @@ DOMAIN-SUFFIX,portal.so
 DOMAIN-SUFFIX,postimgs.org
 DOMAIN-SUFFIX,potafree.net
 DOMAIN-SUFFIX,pragmaticsummit.com
+DOMAIN-SUFFIX,prelude.dev
 DOMAIN-SUFFIX,printedwaste.com
 DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,prodregistryv2.org
@@ -620,6 +624,7 @@ DOMAIN-SUFFIX,usergems.com
 DOMAIN-SUFFIX,usescarlet.com
 DOMAIN-SUFFIX,useyuri.top
 DOMAIN-SUFFIX,v2core.com
+DOMAIN-SUFFIX,v2ex.pro
 DOMAIN-SUFFIX,v2x2map.com
 DOMAIN-SUFFIX,v6labs.net
 DOMAIN-SUFFIX,valimail.com
