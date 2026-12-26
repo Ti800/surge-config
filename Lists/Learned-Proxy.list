@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 669 条
-# 更新于 2026-12-26 14:07:00
+# 668 条
+# 更新于 2026-12-26 17:07:08
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -81,7 +81,6 @@ DOMAIN-SUFFIX,awswaf.com
 DOMAIN-SUFFIX,axept.io
 DOMAIN-SUFFIX,az2-app.lovable.app
 DOMAIN-SUFFIX,backpack.exchange
-DOMAIN-SUFFIX,baroncapitalgroup.com
 DOMAIN-SUFFIX,bartender-api-proxy-frli4.ondigitalocean.app
 DOMAIN-SUFFIX,basecamp.com
 DOMAIN-SUFFIX,beambrowser.app
