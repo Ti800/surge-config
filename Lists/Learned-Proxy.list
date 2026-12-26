@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 676 条
-# 更新于 2026-12-26 11:06:54
+# 669 条
+# 更新于 2026-12-26 14:07:00
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -49,7 +49,6 @@ DOMAIN-SUFFIX,amazonlinux.com
 DOMAIN-SUFFIX,amkaltech.com
 DOMAIN-SUFFIX,amore.computer
 DOMAIN-SUFFIX,ampaeservices.com
-DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,angelakismax.com
 DOMAIN-SUFFIX,anywhere-proxy.com
@@ -150,7 +149,6 @@ DOMAIN-SUFFIX,cuvii.dev
 DOMAIN-SUFFIX,czzyplay.com
 DOMAIN-SUFFIX,dailypings.com
 DOMAIN-SUFFIX,danielren.tz
-DOMAIN-SUFFIX,danromero.org
 DOMAIN-SUFFIX,databuddy.cc
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,dco.org
@@ -208,7 +206,6 @@ DOMAIN-SUFFIX,getartcraft.com
 DOMAIN-SUFFIX,getchats.app
 DOMAIN-SUFFIX,geteo.app
 DOMAIN-SUFFIX,getframecho.com
-DOMAIN-SUFFIX,gethoy.app
 DOMAIN-SUFFIX,getleads.io
 DOMAIN-SUFFIX,getlilo.app
 DOMAIN-SUFFIX,getmatter.com
@@ -259,7 +256,6 @@ DOMAIN-SUFFIX,iherb.biz
 DOMAIN-SUFFIX,iherb.com
 DOMAIN-SUFFIX,imetyou.top
 DOMAIN-SUFFIX,imput.net
-DOMAIN-SUFFIX,incident.io
 DOMAIN-SUFFIX,infini.money
 DOMAIN-SUFFIX,influ2.com
 DOMAIN-SUFFIX,insanearts.io
@@ -311,7 +307,6 @@ DOMAIN-SUFFIX,lg.com
 DOMAIN-SUFFIX,lgemembers.com
 DOMAIN-SUFFIX,libimobiledevice.org
 DOMAIN-SUFFIX,libretro.com
-DOMAIN-SUFFIX,licdn.com
 DOMAIN-SUFFIX,lilyemby.app
 DOMAIN-SUFFIX,lilyemby.com
 DOMAIN-SUFFIX,lilyemby.xyz
@@ -545,8 +540,6 @@ DOMAIN-SUFFIX,siftscience.com
 DOMAIN-SUFFIX,sign.lc
 DOMAIN-SUFFIX,silicaeditor.com
 DOMAIN-SUFFIX,silike.app
-DOMAIN-SUFFIX,simocards.com
-DOMAIN-SUFFIX,simpleanalyticscdn.com
 DOMAIN-SUFFIX,sink.cool
 DOMAIN-SUFFIX,sky.app
 DOMAIN-SUFFIX,slow.pics
