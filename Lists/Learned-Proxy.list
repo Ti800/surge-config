@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 668 条
-# 更新于 2026-12-26 17:07:08
+# 658 条
+# 更新于 2026-12-26 20:07:17
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -9,10 +9,8 @@ DOMAIN,px-intl.ucweb.com
 DOMAIN,qualcomm.cn
 DOMAIN,status.moonshot.cn
 DOMAIN,www.xfangfang.cn
-DOMAIN-SUFFIX,111666.best
 DOMAIN-SUFFIX,1poa.org
 DOMAIN-SUFFIX,2020713.xyz
-DOMAIN-SUFFIX,22112211.xyz
 DOMAIN-SUFFIX,24a.fun
 DOMAIN-SUFFIX,28.al
 DOMAIN-SUFFIX,2checkout.com
@@ -102,7 +100,6 @@ DOMAIN-SUFFIX,browser-intake-datadoghq.com
 DOMAIN-SUFFIX,browser-use.com
 DOMAIN-SUFFIX,browsewithnook.com
 DOMAIN-SUFFIX,bsbsb.top
-DOMAIN-SUFFIX,buymeacoffee.com
 DOMAIN-SUFFIX,byearc.com
 DOMAIN-SUFFIX,bytepluscdn.com
 DOMAIN-SUFFIX,byteplusvod.com
@@ -110,7 +107,6 @@ DOMAIN-SUFFIX,cardwiki.net
 DOMAIN-SUFFIX,carryseed.com
 DOMAIN-SUFFIX,casement.win
 DOMAIN-SUFFIX,casino.org
-DOMAIN-SUFFIX,ccporg.org
 DOMAIN-SUFFIX,ccrouter.best
 DOMAIN-SUFFIX,cdn-fc.com
 DOMAIN-SUFFIX,cercube.com
@@ -125,7 +121,6 @@ DOMAIN-SUFFIX,clickbrowser.app
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cloudshell.dev
 DOMAIN-SUFFIX,cloudshots.app
-DOMAIN-SUFFIX,cnlang.org
 DOMAIN-SUFFIX,cnouyi.pizza
 DOMAIN-SUFFIX,codewithbeto.dev
 DOMAIN-SUFFIX,colliepwa.dev
@@ -171,14 +166,12 @@ DOMAIN-SUFFIX,ego.app
 DOMAIN-SUFFIX,egoist.dev
 DOMAIN-SUFFIX,elarisbrowser.com
 DOMAIN-SUFFIX,electricui.com
-DOMAIN-SUFFIX,entrust.net
 DOMAIN-SUFFIX,er-api.com
 DOMAIN-SUFFIX,ethena.fi
 DOMAIN-SUFFIX,example.com
 DOMAIN-SUFFIX,expo.dev
 DOMAIN-SUFFIX,familyui.com
 DOMAIN-SUFFIX,fankai.me
-DOMAIN-SUFFIX,favicon.ico
 DOMAIN-SUFFIX,fazier.com
 DOMAIN-SUFFIX,feeling.company
 DOMAIN-SUFFIX,fehey.com
@@ -196,7 +189,6 @@ DOMAIN-SUFFIX,freshmarkethome.com
 DOMAIN-SUFFIX,fuckdarioamodei.com
 DOMAIN-SUFFIX,fullbleed.app
 DOMAIN-SUFFIX,fullstory.com
-DOMAIN-SUFFIX,gate.com
 DOMAIN-SUFFIX,gatedata.org
 DOMAIN-SUFFIX,gatheon.com
 DOMAIN-SUFFIX,gazo.dev
@@ -288,6 +280,7 @@ DOMAIN-SUFFIX,ketchjs.com
 DOMAIN-SUFFIX,khronos.org
 DOMAIN-SUFFIX,kiiku.io
 DOMAIN-SUFFIX,klaviyomail.com
+DOMAIN-SUFFIX,klclick.com
 DOMAIN-SUFFIX,koe.li
 DOMAIN-SUFFIX,labadena.com
 DOMAIN-SUFFIX,ladybird.org
@@ -388,7 +381,6 @@ DOMAIN-SUFFIX,ninja-build.org
 DOMAIN-SUFFIX,nixos.org
 DOMAIN-SUFFIX,nmnm.fun
 DOMAIN-SUFFIX,nmteam.top
-DOMAIN-SUFFIX,nodeseek.org
 DOMAIN-SUFFIX,nodeway.app
 DOMAIN-SUFFIX,noembed.com
 DOMAIN-SUFFIX,nor.ma
@@ -466,7 +458,6 @@ DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,prodregistryv2.org
 DOMAIN-SUFFIX,provenance-emu.com
 DOMAIN-SUFFIX,prowl.cat
-DOMAIN-SUFFIX,proxyman.com
 DOMAIN-SUFFIX,psprices.com
 DOMAIN-SUFFIX,psycheas.top
 DOMAIN-SUFFIX,ptpimg.me
@@ -544,7 +535,6 @@ DOMAIN-SUFFIX,sky.app
 DOMAIN-SUFFIX,slow.pics
 DOMAIN-SUFFIX,smadex.com
 DOMAIN-SUFFIX,smartappnet.net
-DOMAIN-SUFFIX,socure.io
 DOMAIN-SUFFIX,solvedexile.com
 DOMAIN-SUFFIX,sony.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
