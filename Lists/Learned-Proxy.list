@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 670 条
-# 更新于 2026-12-26 08:06:51
+# 676 条
+# 更新于 2026-12-26 11:06:54
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -32,6 +32,7 @@ DOMAIN-SUFFIX,adobedc.net
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,agent-browser.dev
 DOMAIN-SUFFIX,agentkey.app
+DOMAIN-SUFFIX,agentmobile.run
 DOMAIN-SUFFIX,aidoku.app
 DOMAIN-SUFFIX,aihubmix.com
 DOMAIN-SUFFIX,airpackapp.com
@@ -108,6 +109,7 @@ DOMAIN-SUFFIX,byearc.com
 DOMAIN-SUFFIX,bytepluscdn.com
 DOMAIN-SUFFIX,byteplusvod.com
 DOMAIN-SUFFIX,cardwiki.net
+DOMAIN-SUFFIX,carryseed.com
 DOMAIN-SUFFIX,casement.win
 DOMAIN-SUFFIX,casino.org
 DOMAIN-SUFFIX,ccporg.org
@@ -166,6 +168,7 @@ DOMAIN-SUFFIX,dtcpay.com
 DOMAIN-SUFFIX,dudu.wtf
 DOMAIN-SUFFIX,duoupdater.app
 DOMAIN-SUFFIX,echotail.net
+DOMAIN-SUFFIX,ecohash.com
 DOMAIN-SUFFIX,edovia.com
 DOMAIN-SUFFIX,ego.app
 DOMAIN-SUFFIX,egoist.dev
@@ -206,7 +209,6 @@ DOMAIN-SUFFIX,getchats.app
 DOMAIN-SUFFIX,geteo.app
 DOMAIN-SUFFIX,getframecho.com
 DOMAIN-SUFFIX,gethoy.app
-DOMAIN-SUFFIX,geticonjar.com
 DOMAIN-SUFFIX,getleads.io
 DOMAIN-SUFFIX,getlilo.app
 DOMAIN-SUFFIX,getmatter.com
@@ -267,9 +269,11 @@ DOMAIN-SUFFIX,introdb.app
 DOMAIN-SUFFIX,invisibleaff.com
 DOMAIN-SUFFIX,ipify.org
 DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,iroh.computer
 DOMAIN-SUFFIX,irosig.io
 DOMAIN-SUFFIX,isafepal.com
 DOMAIN-SUFFIX,ish.app
+DOMAIN-SUFFIX,izadoesdev.com
 DOMAIN-SUFFIX,jarin.me
 DOMAIN-SUFFIX,jep-asset.akamaized.net
 DOMAIN-SUFFIX,jiegan.xyz
@@ -312,7 +316,6 @@ DOMAIN-SUFFIX,lilyemby.app
 DOMAIN-SUFFIX,lilyemby.com
 DOMAIN-SUFFIX,lilyemby.xyz
 DOMAIN-SUFFIX,limare.app
-DOMAIN-SUFFIX,link.com
 DOMAIN-SUFFIX,linkcube.dev
 DOMAIN-SUFFIX,linkcube.org
 DOMAIN-SUFFIX,linkcubejc.shop
@@ -344,7 +347,6 @@ DOMAIN-SUFFIX,madlads.com
 DOMAIN-SUFFIX,magnetitebrowser.org
 DOMAIN-SUFFIX,manicemu.site
 DOMAIN-SUFFIX,mariadb.com
-DOMAIN-SUFFIX,mastercard.com
 DOMAIN-SUFFIX,mathpix.com
 DOMAIN-SUFFIX,mathworks.com
 DOMAIN-SUFFIX,max.codes
@@ -408,15 +410,14 @@ DOMAIN-SUFFIX,officecommun.com
 DOMAIN-SUFFIX,ohdear.app
 DOMAIN-SUFFIX,okta.com
 DOMAIN-SUFFIX,onejailbreak.com
-DOMAIN-SUFFIX,onelink.me
 DOMAIN-SUFFIX,onemorethink.dev
 DOMAIN-SUFFIX,oneoh.cloud
-DOMAIN-SUFFIX,onesignal.com
 DOMAIN-SUFFIX,onetrust.com
 DOMAIN-SUFFIX,onfastspring.com
 DOMAIN-SUFFIX,online-metrix.net
 DOMAIN-SUFFIX,openacti.com
 DOMAIN-SUFFIX,openminis.app
+DOMAIN-SUFFIX,opentui.com
 DOMAIN-SUFFIX,openuptime.app
 DOMAIN-SUFFIX,operit.app
 DOMAIN-SUFFIX,optimizely.com
@@ -530,6 +531,7 @@ DOMAIN-SUFFIX,sell.app
 DOMAIN-SUFFIX,sellvpn.net
 DOMAIN-SUFFIX,senumy.com
 DOMAIN-SUFFIX,servo.org
+DOMAIN-SUFFIX,sesame-gpt-6-astra.deed.page
 DOMAIN-SUFFIX,sglang.io
 DOMAIN-SUFFIX,sgupd.com
 DOMAIN-SUFFIX,shazam.com
@@ -541,9 +543,11 @@ DOMAIN-SUFFIX,sidegiants.com
 DOMAIN-SUFFIX,sidestore.io
 DOMAIN-SUFFIX,siftscience.com
 DOMAIN-SUFFIX,sign.lc
+DOMAIN-SUFFIX,silicaeditor.com
 DOMAIN-SUFFIX,silike.app
 DOMAIN-SUFFIX,simocards.com
 DOMAIN-SUFFIX,simpleanalyticscdn.com
+DOMAIN-SUFFIX,sink.cool
 DOMAIN-SUFFIX,sky.app
 DOMAIN-SUFFIX,slow.pics
 DOMAIN-SUFFIX,smadex.com
@@ -619,6 +623,7 @@ DOMAIN-SUFFIX,ubi.li
 DOMAIN-SUFFIX,ucard.observer
 DOMAIN-SUFFIX,ufind.best
 DOMAIN-SUFFIX,uhdnow.com
+DOMAIN-SUFFIX,unfold.tools
 DOMAIN-SUFFIX,uniclipboard.app
 DOMAIN-SUFFIX,unkernel.dev
 DOMAIN-SUFFIX,uno.directory
@@ -641,6 +646,7 @@ DOMAIN-SUFFIX,vane.so
 DOMAIN-SUFFIX,version-tracker.app
 DOMAIN-SUFFIX,vibe.gives
 DOMAIN-SUFFIX,vibe42.ai
+DOMAIN-SUFFIX,visa.com
 DOMAIN-SUFFIX,visualwebsiteoptimizer.com
 DOMAIN-SUFFIX,vite.dev
 DOMAIN-SUFFIX,vmpal.com
