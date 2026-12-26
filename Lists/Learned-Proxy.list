@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 658 条
-# 更新于 2026-12-26 20:07:17
+# 654 条
+# 更新于 2026-12-26 23:07:20
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -42,7 +42,6 @@ DOMAIN-SUFFIX,algolia.com
 DOMAIN-SUFFIX,alma.now
 DOMAIN-SUFFIX,alpinelinux.org
 DOMAIN-SUFFIX,altstore.io
-DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,amazonlinux.com
 DOMAIN-SUFFIX,amkaltech.com
 DOMAIN-SUFFIX,amore.computer
@@ -84,7 +83,6 @@ DOMAIN-SUFFIX,basecamp.com
 DOMAIN-SUFFIX,beambrowser.app
 DOMAIN-SUFFIX,beeg.com
 DOMAIN-SUFFIX,beta.limited
-DOMAIN-SUFFIX,beui.dev
 DOMAIN-SUFFIX,bfdeals.here
 DOMAIN-SUFFIX,biliplus.com
 DOMAIN-SUFFIX,binance.info
@@ -167,7 +165,6 @@ DOMAIN-SUFFIX,egoist.dev
 DOMAIN-SUFFIX,elarisbrowser.com
 DOMAIN-SUFFIX,electricui.com
 DOMAIN-SUFFIX,er-api.com
-DOMAIN-SUFFIX,ethena.fi
 DOMAIN-SUFFIX,example.com
 DOMAIN-SUFFIX,expo.dev
 DOMAIN-SUFFIX,familyui.com
@@ -463,6 +460,7 @@ DOMAIN-SUFFIX,psycheas.top
 DOMAIN-SUFFIX,ptpimg.me
 DOMAIN-SUFFIX,ptscreens.com
 DOMAIN-SUFFIX,pulseagent.io
+DOMAIN-SUFFIX,px86.dev
 DOMAIN-SUFFIX,qt.io
 DOMAIN-SUFFIX,quail.ink
 DOMAIN-SUFFIX,quaily.com
@@ -553,7 +551,6 @@ DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,studiotv.net
 DOMAIN-SUFFIX,subweb.s3.fr-par.scw.cloud
 DOMAIN-SUFFIX,sumsub.com
-DOMAIN-SUFFIX,sunstill.app
 DOMAIN-SUFFIX,superlogical.com
 DOMAIN-SUFFIX,swiftsign.dev
 DOMAIN-SUFFIX,swipt.io
@@ -609,7 +606,6 @@ DOMAIN-SUFFIX,unfold.tools
 DOMAIN-SUFFIX,uniclipboard.app
 DOMAIN-SUFFIX,unkernel.dev
 DOMAIN-SUFFIX,uno.directory
-DOMAIN-SUFFIX,unpeel.com
 DOMAIN-SUFFIX,untitledcharts.com
 DOMAIN-SUFFIX,up.computer
 DOMAIN-SUFFIX,updatest.app
