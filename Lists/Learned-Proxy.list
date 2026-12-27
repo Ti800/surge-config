@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 654 条
-# 更新于 2026-12-26 23:07:20
+# 647 条
+# 更新于 2026-12-27 10:32:09
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -86,8 +86,6 @@ DOMAIN-SUFFIX,beta.limited
 DOMAIN-SUFFIX,bfdeals.here
 DOMAIN-SUFFIX,biliplus.com
 DOMAIN-SUFFIX,binance.info
-DOMAIN-SUFFIX,binance.vision
-DOMAIN-SUFFIX,bitget.com
 DOMAIN-SUFFIX,bitsflow.org
 DOMAIN-SUFFIX,blood-lang.org
 DOMAIN-SUFFIX,boringbar.app
@@ -98,6 +96,7 @@ DOMAIN-SUFFIX,browser-intake-datadoghq.com
 DOMAIN-SUFFIX,browser-use.com
 DOMAIN-SUFFIX,browsewithnook.com
 DOMAIN-SUFFIX,bsbsb.top
+DOMAIN-SUFFIX,buymeacoffee.com
 DOMAIN-SUFFIX,byearc.com
 DOMAIN-SUFFIX,bytepluscdn.com
 DOMAIN-SUFFIX,byteplusvod.com
@@ -105,7 +104,6 @@ DOMAIN-SUFFIX,cardwiki.net
 DOMAIN-SUFFIX,carryseed.com
 DOMAIN-SUFFIX,casement.win
 DOMAIN-SUFFIX,casino.org
-DOMAIN-SUFFIX,ccrouter.best
 DOMAIN-SUFFIX,cdn-fc.com
 DOMAIN-SUFFIX,cercube.com
 DOMAIN-SUFFIX,chapanda.site
@@ -262,6 +260,7 @@ DOMAIN-SUFFIX,jarin.me
 DOMAIN-SUFFIX,jep-asset.akamaized.net
 DOMAIN-SUFFIX,jiegan.xyz
 DOMAIN-SUFFIX,jio.com
+DOMAIN-SUFFIX,jivosite.com
 DOMAIN-SUFFIX,jkcoxson.com
 DOMAIN-SUFFIX,joybook.com
 DOMAIN-SUFFIX,joycezhang.io
@@ -289,11 +288,7 @@ DOMAIN-SUFFIX,layers-r2.com
 DOMAIN-SUFFIX,lcsignx.com
 DOMAIN-SUFFIX,leaseweb.com
 DOMAIN-SUFFIX,lemonsqueezy.com
-DOMAIN-SUFFIX,lenovo.com
-DOMAIN-SUFFIX,levelinfinite.com
 DOMAIN-SUFFIX,leyifan.com
-DOMAIN-SUFFIX,lg.com
-DOMAIN-SUFFIX,lgemembers.com
 DOMAIN-SUFFIX,libimobiledevice.org
 DOMAIN-SUFFIX,libretro.com
 DOMAIN-SUFFIX,lilyemby.app
@@ -318,11 +313,10 @@ DOMAIN-SUFFIX,lxapp3.shop
 DOMAIN-SUFFIX,m-team.io
 DOMAIN-SUFFIX,macappindex.com
 DOMAIN-SUFFIX,macbartender.com
-DOMAIN-SUFFIX,macbb.org
+DOMAIN-SUFFIX,macmirroring.com
 DOMAIN-SUFFIX,macpip.com
 DOMAIN-SUFFIX,macpowerusers.com
 DOMAIN-SUFFIX,macrumors.com
-DOMAIN-SUFFIX,macserialjunkie.com
 DOMAIN-SUFFIX,macstories.net
 DOMAIN-SUFFIX,macupdater.net
 DOMAIN-SUFFIX,macupper.app
@@ -331,8 +325,6 @@ DOMAIN-SUFFIX,madlads.com
 DOMAIN-SUFFIX,magnetitebrowser.org
 DOMAIN-SUFFIX,manicemu.site
 DOMAIN-SUFFIX,mariadb.com
-DOMAIN-SUFFIX,mathpix.com
-DOMAIN-SUFFIX,mathworks.com
 DOMAIN-SUFFIX,max.codes
 DOMAIN-SUFFIX,maximos.work
 DOMAIN-SUFFIX,mcl.io
@@ -344,6 +336,7 @@ DOMAIN-SUFFIX,melon.surf
 DOMAIN-SUFFIX,melt-interface.com
 DOMAIN-SUFFIX,meshpay.com
 DOMAIN-SUFFIX,meshpayments.com
+DOMAIN-SUFFIX,meshy.land
 DOMAIN-SUFFIX,methodred.net
 DOMAIN-SUFFIX,mexc.co
 DOMAIN-SUFFIX,mgall.me
@@ -363,8 +356,6 @@ DOMAIN-SUFFIX,multitouch.app
 DOMAIN-SUFFIX,mushroomtrack.com
 DOMAIN-SUFFIX,mvalpay.com
 DOMAIN-SUFFIX,mygo.run
-DOMAIN-SUFFIX,myprotein.cn
-DOMAIN-SUFFIX,myunidays.com
 DOMAIN-SUFFIX,mzxya.com
 DOMAIN-SUFFIX,n2ray.dev
 DOMAIN-SUFFIX,nabzclan.vip
@@ -579,6 +570,7 @@ DOMAIN-SUFFIX,thesungod.xyz
 DOMAIN-SUFFIX,thisisask.com
 DOMAIN-SUFFIX,tierhive.com
 DOMAIN-SUFFIX,tobsnssdk.com
+DOMAIN-SUFFIX,token2049.com
 DOMAIN-SUFFIX,toolrain.com
 DOMAIN-SUFFIX,tr.af
 DOMAIN-SUFFIX,trendshift.io
@@ -630,6 +622,7 @@ DOMAIN-SUFFIX,vite.dev
 DOMAIN-SUFFIX,vmpal.com
 DOMAIN-SUFFIX,vneedai.com
 DOMAIN-SUFFIX,voidlinux.org
+DOMAIN-SUFFIX,vpnvpn.com
 DOMAIN-SUFFIX,vsco.co
 DOMAIN-SUFFIX,walletconnect.com
 DOMAIN-SUFFIX,webullfintech.com
