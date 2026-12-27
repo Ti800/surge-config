@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 676 条
-# 更新于 2026-12-27 22:33:36
+# 678 条
+# 更新于 2026-12-28 01:33:57
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -24,6 +24,7 @@ DOMAIN-SUFFIX,86419753.xyz
 DOMAIN-SUFFIX,999194.xyz
 DOMAIN-SUFFIX,9niu.top
 DOMAIN-SUFFIX,a2z.com
+DOMAIN-SUFFIX,aaddrick.com
 DOMAIN-SUFFIX,addthis.com
 DOMAIN-SUFFIX,adjust.com
 DOMAIN-SUFFIX,adn.cloud
@@ -145,6 +146,7 @@ DOMAIN-SUFFIX,databuddy.cc
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,dco.org
 DOMAIN-SUFFIX,decrypt.day
+DOMAIN-SUFFIX,deepakness.com
 DOMAIN-SUFFIX,default.com
 DOMAIN-SUFFIX,derremo.xyz
 DOMAIN-SUFFIX,detourbrowser.com
@@ -242,7 +244,6 @@ DOMAIN-SUFFIX,iconify.design
 DOMAIN-SUFFIX,icube-emu.com
 DOMAIN-SUFFIX,idyoma.com
 DOMAIN-SUFFIX,ifly-emu.com
-DOMAIN-SUFFIX,igent.cc
 DOMAIN-SUFFIX,iherb.biz
 DOMAIN-SUFFIX,iherb.com
 DOMAIN-SUFFIX,imetyou.top
@@ -388,6 +389,7 @@ DOMAIN-SUFFIX,nodeway.app
 DOMAIN-SUFFIX,noembed.com
 DOMAIN-SUFFIX,nor.ma
 DOMAIN-SUFFIX,notchy.dev
+DOMAIN-SUFFIX,nowa.im
 DOMAIN-SUFFIX,nr-data.net
 DOMAIN-SUFFIX,nsh.dev
 DOMAIN-SUFFIX,nswpure.com
