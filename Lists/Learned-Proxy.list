@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 651 条
-# 更新于 2026-12-27 13:33:03
+# 645 条
+# 更新于 2026-12-27 16:33:20
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -24,7 +24,6 @@ DOMAIN-SUFFIX,9niu.top
 DOMAIN-SUFFIX,a2z.com
 DOMAIN-SUFFIX,addthis.com
 DOMAIN-SUFFIX,adjust.com
-DOMAIN-SUFFIX,adjust.world
 DOMAIN-SUFFIX,adn.cloud
 DOMAIN-SUFFIX,adobedc.net
 DOMAIN-SUFFIX,ads-twitter.com
@@ -33,7 +32,6 @@ DOMAIN-SUFFIX,agentkey.app
 DOMAIN-SUFFIX,agentmobile.run
 DOMAIN-SUFFIX,aidoku.app
 DOMAIN-SUFFIX,aihubmix.com
-DOMAIN-SUFFIX,airpackapp.com
 DOMAIN-SUFFIX,akalan.dev
 DOMAIN-SUFFIX,alcovenotch.com
 DOMAIN-SUFFIX,alfred.app
@@ -182,11 +180,9 @@ DOMAIN-SUFFIX,font.im
 DOMAIN-SUFFIX,forgejo.org
 DOMAIN-SUFFIX,fpjs.io
 DOMAIN-SUFFIX,freeai.com
-DOMAIN-SUFFIX,freshmarkethome.com
 DOMAIN-SUFFIX,fuckdarioamodei.com
 DOMAIN-SUFFIX,fullbleed.app
 DOMAIN-SUFFIX,fullstory.com
-DOMAIN-SUFFIX,gatedata.org
 DOMAIN-SUFFIX,gatheon.com
 DOMAIN-SUFFIX,gazo.dev
 DOMAIN-SUFFIX,geode-sdk.org
@@ -491,6 +487,7 @@ DOMAIN-SUFFIX,rootmy.tv
 DOMAIN-SUFFIX,rscode.app
 DOMAIN-SUFFIX,rust-lang.org
 DOMAIN-SUFFIX,ryuksign.com
+DOMAIN-SUFFIX,ryusaksun.com
 DOMAIN-SUFFIX,s2arm.com
 DOMAIN-SUFFIX,saasbison.com
 DOMAIN-SUFFIX,saasfame.com
@@ -527,7 +524,6 @@ DOMAIN-SUFFIX,sink.cool
 DOMAIN-SUFFIX,sky.app
 DOMAIN-SUFFIX,slow.pics
 DOMAIN-SUFFIX,smadex.com
-DOMAIN-SUFFIX,smartappnet.net
 DOMAIN-SUFFIX,solvedexile.com
 DOMAIN-SUFFIX,sony.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
@@ -537,13 +533,11 @@ DOMAIN-SUFFIX,springernature.app
 DOMAIN-SUFFIX,stack-forge.cloud
 DOMAIN-SUFFIX,startupfa.me
 DOMAIN-SUFFIX,startway.io
-DOMAIN-SUFFIX,staticimgs.com
 DOMAIN-SUFFIX,steampowered.com
 DOMAIN-SUFFIX,stencil.so
 DOMAIN-SUFFIX,stikdebug.xyz
 DOMAIN-SUFFIX,stikstore.app
 DOMAIN-SUFFIX,stripe.com
-DOMAIN-SUFFIX,studiotv.net
 DOMAIN-SUFFIX,subweb.s3.fr-par.scw.cloud
 DOMAIN-SUFFIX,sumsub.com
 DOMAIN-SUFFIX,superlogical.com
