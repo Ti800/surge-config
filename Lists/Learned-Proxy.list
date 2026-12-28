@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 684 条
-# 更新于 2026-12-28 22:34:38
+# 688 条
+# 更新于 2026-12-29 01:34:43
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -60,6 +60,7 @@ DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,appinn.me
 DOMAIN-SUFFIX,appinn.net
 DOMAIN-SUFFIX,appinternational.net
+DOMAIN-SUFFIX,apple.cn
 DOMAIN-SUFFIX,applech2.com
 DOMAIN-SUFFIX,appmakes.io
 DOMAIN-SUFFIX,arclikes.com
@@ -240,6 +241,7 @@ DOMAIN-SUFFIX,herdr.dev
 DOMAIN-SUFFIX,heyiris.io
 DOMAIN-SUFFIX,hf-mirror.com
 DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,himetrica.com
 DOMAIN-SUFFIX,hotjar.com
 DOMAIN-SUFFIX,hs-growth-metrics.com
 DOMAIN-SUFFIX,hsappstatic.net
@@ -278,6 +280,7 @@ DOMAIN-SUFFIX,jkcoxson.com
 DOMAIN-SUFFIX,joybook.com
 DOMAIN-SUFFIX,joycezhang.io
 DOMAIN-SUFFIX,jquery.com
+DOMAIN-SUFFIX,jsq88.net
 DOMAIN-SUFFIX,juniperphoton.dev
 DOMAIN-SUFFIX,kalosbrowser.com
 DOMAIN-SUFFIX,kaylees.site
@@ -288,6 +291,7 @@ DOMAIN-SUFFIX,ketchcdn.com
 DOMAIN-SUFFIX,ketchjs.com
 DOMAIN-SUFFIX,khronos.org
 DOMAIN-SUFFIX,kiiku.io
+DOMAIN-SUFFIX,kjv.cards
 DOMAIN-SUFFIX,klaviyo.com
 DOMAIN-SUFFIX,klaviyomail.com
 DOMAIN-SUFFIX,klclick.com
@@ -325,7 +329,6 @@ DOMAIN-SUFFIX,lucasyoung.com
 DOMAIN-SUFFIX,luckystar.chat
 DOMAIN-SUFFIX,luma.com
 DOMAIN-SUFFIX,lumabrowser.dev
-DOMAIN-SUFFIX,lumen-tv.app
 DOMAIN-SUFFIX,lunbrowser.com
 DOMAIN-SUFFIX,lxapp3.shop
 DOMAIN-SUFFIX,m-team.io
@@ -496,6 +499,7 @@ DOMAIN-SUFFIX,racknerd.com
 DOMAIN-SUFFIX,radius-as-a-service.com
 DOMAIN-SUFFIX,raidforums.com
 DOMAIN-SUFFIX,ralt.com
+DOMAIN-SUFFIX,rankagents.app
 DOMAIN-SUFFIX,ray.so
 DOMAIN-SUFFIX,razegrowth.com
 DOMAIN-SUFFIX,re0.me
@@ -518,7 +522,6 @@ DOMAIN-SUFFIX,romsns.com
 DOMAIN-SUFFIX,ronniewong.cc
 DOMAIN-SUFFIX,roostmail.app
 DOMAIN-SUFFIX,rootfree.bid
-DOMAIN-SUFFIX,rootmy.tv
 DOMAIN-SUFFIX,rscode.app
 DOMAIN-SUFFIX,rust-lang.org
 DOMAIN-SUFFIX,ryuksign.com
@@ -627,6 +630,7 @@ DOMAIN-SUFFIX,ubi.li
 DOMAIN-SUFFIX,ucard.observer
 DOMAIN-SUFFIX,ufind.best
 DOMAIN-SUFFIX,uhdnow.com
+DOMAIN-SUFFIX,umivpn.com
 DOMAIN-SUFFIX,understand-anything.com
 DOMAIN-SUFFIX,unfold.tools
 DOMAIN-SUFFIX,uniclipboard.app
