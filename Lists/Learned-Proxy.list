@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 676 条
-# 更新于 2026-12-28 10:34:22
+# 674 条
+# 更新于 2026-12-28 13:34:27
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -140,6 +140,7 @@ DOMAIN-SUFFIX,cue-pad.com
 DOMAIN-SUFFIX,cuvee.io
 DOMAIN-SUFFIX,cuvii.dev
 DOMAIN-SUFFIX,czzyplay.com
+DOMAIN-SUFFIX,dactyl.fly
 DOMAIN-SUFFIX,dailypings.com
 DOMAIN-SUFFIX,danielren.tz
 DOMAIN-SUFFIX,databuddy.cc
@@ -344,7 +345,6 @@ DOMAIN-SUFFIX,mdpi.com
 DOMAIN-SUFFIX,meetdun.com
 DOMAIN-SUFFIX,meiguo.app
 DOMAIN-SUFFIX,melon.surf
-DOMAIN-SUFFIX,melt-interface.com
 DOMAIN-SUFFIX,meshpay.com
 DOMAIN-SUFFIX,meshpayments.com
 DOMAIN-SUFFIX,meshy.land
@@ -394,7 +394,6 @@ DOMAIN-SUFFIX,nsh.dev
 DOMAIN-SUFFIX,nswpure.com
 DOMAIN-SUFFIX,nswtl.info
 DOMAIN-SUFFIX,nxbrew.net
-DOMAIN-SUFFIX,nyaterm.app
 DOMAIN-SUFFIX,oaichat.cc
 DOMAIN-SUFFIX,oatmealdome.me
 DOMAIN-SUFFIX,officecommun.com
@@ -584,7 +583,6 @@ DOMAIN-SUFFIX,tddworks.com
 DOMAIN-SUFFIX,techflowpost.com
 DOMAIN-SUFFIX,telemetrydeck.com
 DOMAIN-SUFFIX,tellme.tokyo
-DOMAIN-SUFFIX,temu3code.com
 DOMAIN-SUFFIX,terminal-browser.com
 DOMAIN-SUFFIX,ternbrowser.com
 DOMAIN-SUFFIX,thebookof42.com
