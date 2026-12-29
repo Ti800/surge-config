@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 688 条
-# 更新于 2026-12-29 22:35:12
+# 690 条
+# 更新于 2026-12-30 01:35:15
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -175,6 +175,7 @@ DOMAIN-SUFFIX,egoist.dev
 DOMAIN-SUFFIX,elarisbrowser.com
 DOMAIN-SUFFIX,electricui.com
 DOMAIN-SUFFIX,er-api.com
+DOMAIN-SUFFIX,etzee.io
 DOMAIN-SUFFIX,evanlong.me
 DOMAIN-SUFFIX,example.com
 DOMAIN-SUFFIX,expo.dev
@@ -484,6 +485,7 @@ DOMAIN-SUFFIX,propfirmwise.com
 DOMAIN-SUFFIX,protznet.online
 DOMAIN-SUFFIX,provenance-emu.com
 DOMAIN-SUFFIX,prowl.cat
+DOMAIN-SUFFIX,proxyon.io
 DOMAIN-SUFFIX,psprices.com
 DOMAIN-SUFFIX,psycheas.top
 DOMAIN-SUFFIX,ptpimg.me
