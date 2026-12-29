@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 689 条
-# 更新于 2026-12-29 10:35:02
+# 691 条
+# 更新于 2026-12-29 13:35:06
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -127,6 +127,7 @@ DOMAIN-SUFFIX,cloudshell.dev
 DOMAIN-SUFFIX,cloudshots.app
 DOMAIN-SUFFIX,cnouyi.pizza
 DOMAIN-SUFFIX,codewithbeto.dev
+DOMAIN-SUFFIX,codex-resets.com
 DOMAIN-SUFFIX,colliepwa.dev
 DOMAIN-SUFFIX,colossus.com
 DOMAIN-SUFFIX,commune.build
@@ -291,6 +292,7 @@ DOMAIN-SUFFIX,kernelkeepers.com
 DOMAIN-SUFFIX,ketchcdn.com
 DOMAIN-SUFFIX,ketchjs.com
 DOMAIN-SUFFIX,khronos.org
+DOMAIN-SUFFIX,kianai.cloud.run
 DOMAIN-SUFFIX,kiiku.io
 DOMAIN-SUFFIX,kjv.cards
 DOMAIN-SUFFIX,klaviyo.com
