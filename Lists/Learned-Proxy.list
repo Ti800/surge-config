@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 692 条
-# 更新于 2026-12-30 10:35:19
+# 695 条
+# 更新于 2026-12-30 13:36:55
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -50,6 +50,7 @@ DOMAIN-SUFFIX,altstore.io
 DOMAIN-SUFFIX,amazonlinux.com
 DOMAIN-SUFFIX,amkaltech.com
 DOMAIN-SUFFIX,amore.computer
+DOMAIN-SUFFIX,ampaeservices.com
 DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,angelakismax.com
 DOMAIN-SUFFIX,anywhere-proxy.com
@@ -148,6 +149,7 @@ DOMAIN-SUFFIX,czzyplay.com
 DOMAIN-SUFFIX,dactyl.fly
 DOMAIN-SUFFIX,dailypings.com
 DOMAIN-SUFFIX,danielren.tz
+DOMAIN-SUFFIX,databricks.com
 DOMAIN-SUFFIX,databuddy.cc
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,dco.org
@@ -221,6 +223,7 @@ DOMAIN-SUFFIX,getzeus.app
 DOMAIN-SUFFIX,geysera.com
 DOMAIN-SUFFIX,gh-proxy.com
 DOMAIN-SUFFIX,gifyu.com
+DOMAIN-SUFFIX,girlazo.com
 DOMAIN-SUFFIX,glassmail.app
 DOMAIN-SUFFIX,gnmobile1.com
 DOMAIN-SUFFIX,gnmobile2.com
