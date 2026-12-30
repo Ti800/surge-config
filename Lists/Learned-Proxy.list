@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 697 条
-# 更新于 2026-12-30 19:37:38
+# 704 条
+# 更新于 2026-12-30 22:37:44
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -59,7 +59,6 @@ DOMAIN-SUFFIX,apolloreborn.app
 DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,appinn.me
 DOMAIN-SUFFIX,appinn.net
-DOMAIN-SUFFIX,appinternational.net
 DOMAIN-SUFFIX,apple-music-free-3-months.deed.page
 DOMAIN-SUFFIX,apple.cn
 DOMAIN-SUFFIX,applech2.com
@@ -90,6 +89,7 @@ DOMAIN-SUFFIX,beambrowser.app
 DOMAIN-SUFFIX,beeg.com
 DOMAIN-SUFFIX,benji.org
 DOMAIN-SUFFIX,beta.limited
+DOMAIN-SUFFIX,betterstack.com
 DOMAIN-SUFFIX,bfdeals.here
 DOMAIN-SUFFIX,binance.info
 DOMAIN-SUFFIX,bitsflow.org
@@ -125,6 +125,7 @@ DOMAIN-SUFFIX,clickbrowser.app
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cloudshell.dev
 DOMAIN-SUFFIX,cloudshots.app
+DOMAIN-SUFFIX,cmake.org
 DOMAIN-SUFFIX,cnouyi.pizza
 DOMAIN-SUFFIX,codewithbeto.dev
 DOMAIN-SUFFIX,codex-resets.com
@@ -224,6 +225,7 @@ DOMAIN-SUFFIX,geysera.com
 DOMAIN-SUFFIX,gh-proxy.com
 DOMAIN-SUFFIX,gifyu.com
 DOMAIN-SUFFIX,girlazo.com
+DOMAIN-SUFFIX,gitlab.freedesktop.org
 DOMAIN-SUFFIX,glassmail.app
 DOMAIN-SUFFIX,gnmobile1.com
 DOMAIN-SUFFIX,gnmobile2.com
@@ -248,6 +250,7 @@ DOMAIN-SUFFIX,heyiris.io
 DOMAIN-SUFFIX,hf-mirror.com
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,himetrica.com
+DOMAIN-SUFFIX,hol.org
 DOMAIN-SUFFIX,hotjar.com
 DOMAIN-SUFFIX,hs-growth-metrics.com
 DOMAIN-SUFFIX,hsappstatic.net
@@ -365,6 +368,7 @@ DOMAIN-SUFFIX,meiguo.app
 DOMAIN-SUFFIX,melon.surf
 DOMAIN-SUFFIX,meshpay.com
 DOMAIN-SUFFIX,meshpayments.com
+DOMAIN-SUFFIX,meshy.art
 DOMAIN-SUFFIX,meshy.land
 DOMAIN-SUFFIX,methodred.net
 DOMAIN-SUFFIX,mexc.co
@@ -376,6 +380,7 @@ DOMAIN-SUFFIX,miniharness.online
 DOMAIN-SUFFIX,minpeter.com
 DOMAIN-SUFFIX,minttr.com
 DOMAIN-SUFFIX,mjsj.top
+DOMAIN-SUFFIX,mnaspm.com
 DOMAIN-SUFFIX,modelcontextprotocol.io
 DOMAIN-SUFFIX,models.dev
 DOMAIN-SUFFIX,mole.fit
@@ -457,6 +462,7 @@ DOMAIN-SUFFIX,pathofexile2tr.com
 DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,peachcomic.com
 DOMAIN-SUFFIX,peachsim.com
+DOMAIN-SUFFIX,peakpassvpn.com
 DOMAIN-SUFFIX,pennant.dev
 DOMAIN-SUFFIX,pharosbrowser.com
 DOMAIN-SUFFIX,phibrowser.com
@@ -601,6 +607,7 @@ DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,talos-browser.app
 DOMAIN-SUFFIX,tangled.org
 DOMAIN-SUFFIX,tapad.com
+DOMAIN-SUFFIX,tapioni.com
 DOMAIN-SUFFIX,taurine.app
 DOMAIN-SUFFIX,tavily.com
 DOMAIN-SUFFIX,tddworks.com
