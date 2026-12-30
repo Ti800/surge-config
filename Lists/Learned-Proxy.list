@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 690 条
-# 更新于 2026-12-30 01:35:15
+# 692 条
+# 更新于 2026-12-30 10:35:19
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -50,7 +50,6 @@ DOMAIN-SUFFIX,altstore.io
 DOMAIN-SUFFIX,amazonlinux.com
 DOMAIN-SUFFIX,amkaltech.com
 DOMAIN-SUFFIX,amore.computer
-DOMAIN-SUFFIX,ampaeservices.com
 DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,angelakismax.com
 DOMAIN-SUFFIX,anywhere-proxy.com
@@ -274,6 +273,7 @@ DOMAIN-SUFFIX,iroh.computer
 DOMAIN-SUFFIX,irosig.io
 DOMAIN-SUFFIX,isafepal.com
 DOMAIN-SUFFIX,ish.app
+DOMAIN-SUFFIX,itslevii.dev
 DOMAIN-SUFFIX,izadoesdev.com
 DOMAIN-SUFFIX,jep-asset.akamaized.net
 DOMAIN-SUFFIX,jiegan.xyz
@@ -334,6 +334,7 @@ DOMAIN-SUFFIX,luckystar.chat
 DOMAIN-SUFFIX,luma.com
 DOMAIN-SUFFIX,lumabrowser.dev
 DOMAIN-SUFFIX,lunbrowser.com
+DOMAIN-SUFFIX,luozichen.pythonanywhere.com
 DOMAIN-SUFFIX,lxapp3.shop
 DOMAIN-SUFFIX,m-team.io
 DOMAIN-SUFFIX,macappindex.com
@@ -437,6 +438,7 @@ DOMAIN-SUFFIX,osmates.com
 DOMAIN-SUFFIX,ourlegacy.com
 DOMAIN-SUFFIX,ourlegacy.work
 DOMAIN-SUFFIX,owngoal.dev
+DOMAIN-SUFFIX,oxdev.net
 DOMAIN-SUFFIX,oxyism.com
 DOMAIN-SUFFIX,paddle.com
 DOMAIN-SUFFIX,paddleapi.com
