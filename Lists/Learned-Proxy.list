@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 703 条
-# 更新于 2026-12-31 01:38:01
+# 705 条
+# 更新于 2026-12-31 07:38:07
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -195,6 +195,7 @@ DOMAIN-SUFFIX,flarestore.app
 DOMAIN-SUFFIX,flarestore.vip
 DOMAIN-SUFFIX,flimtrim.com
 DOMAIN-SUFFIX,fmnobar.com
+DOMAIN-SUFFIX,fnspeed.cloud
 DOMAIN-SUFFIX,font.im
 DOMAIN-SUFFIX,forgejo.org
 DOMAIN-SUFFIX,fpjs.io
@@ -702,5 +703,6 @@ DOMAIN-SUFFIX,zeejb.com
 DOMAIN-SUFFIX,zellij.dev
 DOMAIN-SUFFIX,zen-browser.app
 DOMAIN-SUFFIX,zhosix.com
+DOMAIN-SUFFIX,zoho.com
 DOMAIN-SUFFIX,zohopublic.com
 DOMAIN-SUFFIX,zshbleaker.me
