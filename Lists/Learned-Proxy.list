@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 704 条
-# 更新于 2026-12-30 22:37:44
+# 703 条
+# 更新于 2026-12-31 01:38:01
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -649,7 +649,6 @@ DOMAIN-SUFFIX,uhdnow.com
 DOMAIN-SUFFIX,umivpn.com
 DOMAIN-SUFFIX,understand-anything.com
 DOMAIN-SUFFIX,unfold.tools
-DOMAIN-SUFFIX,uniclipboard.app
 DOMAIN-SUFFIX,unkernel.dev
 DOMAIN-SUFFIX,uno.directory
 DOMAIN-SUFFIX,untitledcharts.com
