@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 705 条
-# 更新于 2026-12-31 07:38:07
+# 704 条
+# 更新于 2026-12-31 10:38:10
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -129,6 +129,7 @@ DOMAIN-SUFFIX,cmake.org
 DOMAIN-SUFFIX,cnouyi.pizza
 DOMAIN-SUFFIX,codewithbeto.dev
 DOMAIN-SUFFIX,codex-resets.com
+DOMAIN-SUFFIX,codync.dev
 DOMAIN-SUFFIX,colliepwa.dev
 DOMAIN-SUFFIX,colossus.com
 DOMAIN-SUFFIX,commune.build
@@ -258,7 +259,6 @@ DOMAIN-SUFFIX,hsappstatic.net
 DOMAIN-SUFFIX,hubapi.com
 DOMAIN-SUFFIX,hubspot.com
 DOMAIN-SUFFIX,huzzler.so
-DOMAIN-SUFFIX,hypercritical.co
 DOMAIN-SUFFIX,iconify.design
 DOMAIN-SUFFIX,icube-emu.com
 DOMAIN-SUFFIX,idyoma.com
@@ -650,7 +650,6 @@ DOMAIN-SUFFIX,uhdnow.com
 DOMAIN-SUFFIX,umivpn.com
 DOMAIN-SUFFIX,understand-anything.com
 DOMAIN-SUFFIX,unfold.tools
-DOMAIN-SUFFIX,unkernel.dev
 DOMAIN-SUFFIX,uno.directory
 DOMAIN-SUFFIX,untitledcharts.com
 DOMAIN-SUFFIX,up.computer
