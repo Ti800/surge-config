@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 704 条
-# 更新于 2026-12-31 10:38:10
+# 705 条
+# 更新于 2027-01-01 05:10:58
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -26,7 +26,6 @@ DOMAIN-SUFFIX,9niu.top
 DOMAIN-SUFFIX,a2z.com
 DOMAIN-SUFFIX,aaddrick.com
 DOMAIN-SUFFIX,addthis.com
-DOMAIN-SUFFIX,adjust.com
 DOMAIN-SUFFIX,adn.cloud
 DOMAIN-SUFFIX,adobedc.net
 DOMAIN-SUFFIX,ads-twitter.com
@@ -35,7 +34,6 @@ DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,agentkey.app
 DOMAIN-SUFFIX,agentmobile.run
 DOMAIN-SUFFIX,aidoku.app
-DOMAIN-SUFFIX,aihubmix.com
 DOMAIN-SUFFIX,akalan.dev
 DOMAIN-SUFFIX,akr.moe
 DOMAIN-SUFFIX,alcovenotch.com
@@ -51,7 +49,6 @@ DOMAIN-SUFFIX,amazonlinux.com
 DOMAIN-SUFFIX,amkaltech.com
 DOMAIN-SUFFIX,amore.computer
 DOMAIN-SUFFIX,ampaeservices.com
-DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,angelakismax.com
 DOMAIN-SUFFIX,anywhere-proxy.com
 DOMAIN-SUFFIX,aosc.io
@@ -80,7 +77,6 @@ DOMAIN-SUFFIX,avanderlee.com
 DOMAIN-SUFFIX,avangate.net
 DOMAIN-SUFFIX,awstrack.me
 DOMAIN-SUFFIX,awswaf.com
-DOMAIN-SUFFIX,axept.io
 DOMAIN-SUFFIX,az2-app.lovable.app
 DOMAIN-SUFFIX,backpack.exchange
 DOMAIN-SUFFIX,bartender-api-proxy-frli4.ondigitalocean.app
@@ -88,7 +84,6 @@ DOMAIN-SUFFIX,basecamp.com
 DOMAIN-SUFFIX,beambrowser.app
 DOMAIN-SUFFIX,beeg.com
 DOMAIN-SUFFIX,benji.org
-DOMAIN-SUFFIX,beta.limited
 DOMAIN-SUFFIX,betterstack.com
 DOMAIN-SUFFIX,bfdeals.here
 DOMAIN-SUFFIX,binance.info
@@ -97,6 +92,7 @@ DOMAIN-SUFFIX,blood-lang.org
 DOMAIN-SUFFIX,boringbar.app
 DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,brandfetch.io
+DOMAIN-SUFFIX,broker-spread.com
 DOMAIN-SUFFIX,browsa.app
 DOMAIN-SUFFIX,browser-intake-datadoghq.com
 DOMAIN-SUFFIX,browser-use.com
@@ -131,7 +127,6 @@ DOMAIN-SUFFIX,codewithbeto.dev
 DOMAIN-SUFFIX,codex-resets.com
 DOMAIN-SUFFIX,codync.dev
 DOMAIN-SUFFIX,colliepwa.dev
-DOMAIN-SUFFIX,colossus.com
 DOMAIN-SUFFIX,commune.build
 DOMAIN-SUFFIX,comodoca.com
 DOMAIN-SUFFIX,compassbrowser.org
@@ -199,6 +194,7 @@ DOMAIN-SUFFIX,fmnobar.com
 DOMAIN-SUFFIX,fnspeed.cloud
 DOMAIN-SUFFIX,font.im
 DOMAIN-SUFFIX,forgejo.org
+DOMAIN-SUFFIX,forgeoftraders.com
 DOMAIN-SUFFIX,fpjs.io
 DOMAIN-SUFFIX,freeai.com
 DOMAIN-SUFFIX,frontierharness.com
@@ -210,14 +206,13 @@ DOMAIN-SUFFIX,fullstory.com
 DOMAIN-SUFFIX,gatheon.com
 DOMAIN-SUFFIX,gazo.dev
 DOMAIN-SUFFIX,geode-sdk.org
-DOMAIN-SUFFIX,getartcraft.com
+DOMAIN-SUFFIX,getbb.app
 DOMAIN-SUFFIX,getchats.app
 DOMAIN-SUFFIX,geteo.app
 DOMAIN-SUFFIX,getframecho.com
 DOMAIN-SUFFIX,getleads.io
 DOMAIN-SUFFIX,getlilo.app
 DOMAIN-SUFFIX,getmatter.com
-DOMAIN-SUFFIX,getoffgridai.co
 DOMAIN-SUFFIX,getpocketcontrol.com
 DOMAIN-SUFFIX,getrocketapp.io
 DOMAIN-SUFFIX,getsill.app
@@ -240,6 +235,7 @@ DOMAIN-SUFFIX,grizzlysms.com
 DOMAIN-SUFFIX,grlife.app
 DOMAIN-SUFFIX,gvqi.top
 DOMAIN-SUFFIX,hachi.im
+DOMAIN-SUFFIX,hackios.me
 DOMAIN-SUFFIX,haipo.me
 DOMAIN-SUFFIX,hareime.com
 DOMAIN-SUFFIX,hark.fyi
@@ -261,8 +257,6 @@ DOMAIN-SUFFIX,hubspot.com
 DOMAIN-SUFFIX,huzzler.so
 DOMAIN-SUFFIX,iconify.design
 DOMAIN-SUFFIX,icube-emu.com
-DOMAIN-SUFFIX,idyoma.com
-DOMAIN-SUFFIX,ifly-emu.com
 DOMAIN-SUFFIX,iherb.biz
 DOMAIN-SUFFIX,iherb.com
 DOMAIN-SUFFIX,imetyou.top
@@ -385,6 +379,7 @@ DOMAIN-SUFFIX,mnaspm.com
 DOMAIN-SUFFIX,modelcontextprotocol.io
 DOMAIN-SUFFIX,models.dev
 DOMAIN-SUFFIX,mole.fit
+DOMAIN-SUFFIX,morphglass.app
 DOMAIN-SUFFIX,mozilla1.com
 DOMAIN-SUFFIX,multimodalsolutions.gr
 DOMAIN-SUFFIX,multitouch.app
@@ -412,6 +407,7 @@ DOMAIN-SUFFIX,noembed.com
 DOMAIN-SUFFIX,nor.ma
 DOMAIN-SUFFIX,nordace.com
 DOMAIN-SUFFIX,notchy.dev
+DOMAIN-SUFFIX,nothing-but-rockpaperscissors.com
 DOMAIN-SUFFIX,nowa.im
 DOMAIN-SUFFIX,nr-data.net
 DOMAIN-SUFFIX,nsh.dev
@@ -476,6 +472,7 @@ DOMAIN-SUFFIX,pickle.com
 DOMAIN-SUFFIX,pickmacapps.store
 DOMAIN-SUFFIX,pixhost.cc
 DOMAIN-SUFFIX,pixpix.com
+DOMAIN-SUFFIX,plausible.io
 DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,playstationemail.com
 DOMAIN-SUFFIX,plyr.io
@@ -494,16 +491,19 @@ DOMAIN-SUFFIX,prelude.dev
 DOMAIN-SUFFIX,printedwaste.com
 DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,prodregistryv2.org
+DOMAIN-SUFFIX,promptwatch.com
 DOMAIN-SUFFIX,propfirmwise.com
 DOMAIN-SUFFIX,protznet.online
 DOMAIN-SUFFIX,provenance-emu.com
 DOMAIN-SUFFIX,prowl.cat
+DOMAIN-SUFFIX,proxy-cheap.com
 DOMAIN-SUFFIX,proxyon.io
 DOMAIN-SUFFIX,psprices.com
 DOMAIN-SUFFIX,psycheas.top
 DOMAIN-SUFFIX,ptpimg.me
 DOMAIN-SUFFIX,ptscreens.com
 DOMAIN-SUFFIX,pulseagent.io
+DOMAIN-SUFFIX,pushpushgo.com
 DOMAIN-SUFFIX,pvs-studio.com
 DOMAIN-SUFFIX,px86.dev
 DOMAIN-SUFFIX,qt.io
@@ -534,7 +534,6 @@ DOMAIN-SUFFIX,rexpluginmarketplace.com
 DOMAIN-SUFFIX,rexplugins.dev
 DOMAIN-SUFFIX,rnxsim.com
 DOMAIN-SUFFIX,roamtty.com
-DOMAIN-SUFFIX,robbietilton.com
 DOMAIN-SUFFIX,rocketsim.app
 DOMAIN-SUFFIX,romsns.com
 DOMAIN-SUFFIX,ronniewong.cc
@@ -547,6 +546,7 @@ DOMAIN-SUFFIX,ryusaksun.com
 DOMAIN-SUFFIX,s2arm.com
 DOMAIN-SUFFIX,saasbison.com
 DOMAIN-SUFFIX,saasfame.com
+DOMAIN-SUFFIX,saasgate.xyz
 DOMAIN-SUFFIX,safepal.com
 DOMAIN-SUFFIX,safepal.io
 DOMAIN-SUFFIX,sanity.io
@@ -601,6 +601,7 @@ DOMAIN-SUFFIX,swiftsign.dev
 DOMAIN-SUFFIX,swipt.io
 DOMAIN-SUFFIX,switch-roms.io
 DOMAIN-SUFFIX,systembionic.com
+DOMAIN-SUFFIX,t3.codes
 DOMAIN-SUFFIX,tableplus.com
 DOMAIN-SUFFIX,tablepro.app
 DOMAIN-SUFFIX,tailremote.com
