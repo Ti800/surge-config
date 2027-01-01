@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 768 条
-# 更新于 2027-01-01 20:12:19
+# 767 条
+# 更新于 2027-01-01 23:12:33
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -349,7 +349,6 @@ DOMAIN-SUFFIX,launchit.fast
 DOMAIN-SUFFIX,launchleague.xyz
 DOMAIN-SUFFIX,launchosapp.com
 DOMAIN-SUFFIX,launchvotes.com
-DOMAIN-SUFFIX,layers-r2.com
 DOMAIN-SUFFIX,lcsignx.com
 DOMAIN-SUFFIX,ldcstore.com
 DOMAIN-SUFFIX,ldspro.qzz.io
