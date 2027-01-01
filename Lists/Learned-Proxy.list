@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 714 条
-# 更新于 2027-01-01 11:11:55
+# 717 条
+# 更新于 2027-01-01 14:12:04
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -34,6 +34,7 @@ DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,agentkey.app
 DOMAIN-SUFFIX,agentmobile.run
 DOMAIN-SUFFIX,aidoku.app
+DOMAIN-SUFFIX,aircue.dev
 DOMAIN-SUFFIX,akalan.dev
 DOMAIN-SUFFIX,akr.moe
 DOMAIN-SUFFIX,alcovenotch.com
@@ -263,6 +264,7 @@ DOMAIN-SUFFIX,iconify.design
 DOMAIN-SUFFIX,icube-emu.com
 DOMAIN-SUFFIX,iherb.biz
 DOMAIN-SUFFIX,iherb.com
+DOMAIN-SUFFIX,iloader.app
 DOMAIN-SUFFIX,imetyou.top
 DOMAIN-SUFFIX,imgdd.com
 DOMAIN-SUFFIX,imput.net
@@ -379,6 +381,7 @@ DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,miniharness.online
 DOMAIN-SUFFIX,minpeter.com
 DOMAIN-SUFFIX,minttr.com
+DOMAIN-SUFFIX,mira.pro
 DOMAIN-SUFFIX,mjsj.top
 DOMAIN-SUFFIX,mnaspm.com
 DOMAIN-SUFFIX,modelcontextprotocol.io
@@ -414,6 +417,7 @@ DOMAIN-SUFFIX,nordace.com
 DOMAIN-SUFFIX,notchy.dev
 DOMAIN-SUFFIX,nothing-but-rockpaperscissors.com
 DOMAIN-SUFFIX,nowa.im
+DOMAIN-SUFFIX,nowledge.co
 DOMAIN-SUFFIX,nr-data.net
 DOMAIN-SUFFIX,nsh.dev
 DOMAIN-SUFFIX,nswpure.com
@@ -517,7 +521,6 @@ DOMAIN-SUFFIX,quail.ink
 DOMAIN-SUFFIX,quaily.com
 DOMAIN-SUFFIX,quailymail.com
 DOMAIN-SUFFIX,quaise.com
-DOMAIN-SUFFIX,quikk.com
 DOMAIN-SUFFIX,quobrowser.com
 DOMAIN-SUFFIX,racknerd.com
 DOMAIN-SUFFIX,radius-as-a-service.com
