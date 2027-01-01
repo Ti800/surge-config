@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 767 条
-# 更新于 2027-01-01 23:12:33
+# 768 条
+# 更新于 2027-01-02 02:12:44
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -568,6 +568,7 @@ DOMAIN-SUFFIX,quobrowser.com
 DOMAIN-SUFFIX,racknerd.com
 DOMAIN-SUFFIX,radius-as-a-service.com
 DOMAIN-SUFFIX,raidforums.com
+DOMAIN-SUFFIX,railway.app
 DOMAIN-SUFFIX,ralt.com
 DOMAIN-SUFFIX,rankagents.app
 DOMAIN-SUFFIX,ray.so
