@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 705 条
-# 更新于 2027-01-01 05:10:58
+# 714 条
+# 更新于 2027-01-01 11:11:55
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -44,12 +44,14 @@ DOMAIN-SUFFIX,alistair.cloud
 DOMAIN-SUFFIX,allsum.io
 DOMAIN-SUFFIX,alma.now
 DOMAIN-SUFFIX,alpinelinux.org
+DOMAIN-SUFFIX,alternativeto.net
 DOMAIN-SUFFIX,altstore.io
 DOMAIN-SUFFIX,amazonlinux.com
 DOMAIN-SUFFIX,amkaltech.com
 DOMAIN-SUFFIX,amore.computer
 DOMAIN-SUFFIX,ampaeservices.com
 DOMAIN-SUFFIX,angelakismax.com
+DOMAIN-SUFFIX,antseed.com
 DOMAIN-SUFFIX,anywhere-proxy.com
 DOMAIN-SUFFIX,aosc.io
 DOMAIN-SUFFIX,apolloreborn.app
@@ -203,6 +205,7 @@ DOMAIN-SUFFIX,fuckdarioamodei.com
 DOMAIN-SUFFIX,fujixweekly.com
 DOMAIN-SUFFIX,fullbleed.app
 DOMAIN-SUFFIX,fullstory.com
+DOMAIN-SUFFIX,fundingtraders.com
 DOMAIN-SUFFIX,gatheon.com
 DOMAIN-SUFFIX,gazo.dev
 DOMAIN-SUFFIX,geode-sdk.org
@@ -213,6 +216,7 @@ DOMAIN-SUFFIX,getframecho.com
 DOMAIN-SUFFIX,getleads.io
 DOMAIN-SUFFIX,getlilo.app
 DOMAIN-SUFFIX,getmatter.com
+DOMAIN-SUFFIX,getopenclip.app
 DOMAIN-SUFFIX,getpocketcontrol.com
 DOMAIN-SUFFIX,getrocketapp.io
 DOMAIN-SUFFIX,getsill.app
@@ -350,6 +354,7 @@ DOMAIN-SUFFIX,macupdater.net
 DOMAIN-SUFFIX,macupper.app
 DOMAIN-SUFFIX,macupto.com
 DOMAIN-SUFFIX,madlads.com
+DOMAIN-SUFFIX,maestri.dev
 DOMAIN-SUFFIX,magnetitebrowser.org
 DOMAIN-SUFFIX,manicemu.site
 DOMAIN-SUFFIX,mariadb.com
@@ -449,6 +454,7 @@ DOMAIN-SUFFIX,oxyism.com
 DOMAIN-SUFFIX,paddle.com
 DOMAIN-SUFFIX,paddleapi.com
 DOMAIN-SUFFIX,pandada.app
+DOMAIN-SUFFIX,panecord.app
 DOMAIN-SUFFIX,parallelbutler.app
 DOMAIN-SUFFIX,parcse.com
 DOMAIN-SUFFIX,parkweb.co
@@ -549,6 +555,7 @@ DOMAIN-SUFFIX,saasfame.com
 DOMAIN-SUFFIX,saasgate.xyz
 DOMAIN-SUFFIX,safepal.com
 DOMAIN-SUFFIX,safepal.io
+DOMAIN-SUFFIX,sakuracord.app
 DOMAIN-SUFFIX,sanity.io
 DOMAIN-SUFFIX,satoribrowser.com
 DOMAIN-SUFFIX,scl.so
@@ -621,6 +628,7 @@ DOMAIN-SUFFIX,ternbrowser.com
 DOMAIN-SUFFIX,thebookof42.com
 DOMAIN-SUFFIX,thebrowser.app
 DOMAIN-SUFFIX,theintrodb.org
+DOMAIN-SUFFIX,themaestri.app
 DOMAIN-SUFFIX,thesungod.xyz
 DOMAIN-SUFFIX,thisisask.com
 DOMAIN-SUFFIX,tierhive.com
@@ -690,6 +698,7 @@ DOMAIN-SUFFIX,wonder.so
 DOMAIN-SUFFIX,workbrew.com
 DOMAIN-SUFFIX,yado.house
 DOMAIN-SUFFIX,yalqen.com
+DOMAIN-SUFFIX,yapfast.com
 DOMAIN-SUFFIX,yardlet.app
 DOMAIN-SUFFIX,yasarsamederol.com
 DOMAIN-SUFFIX,ycombinator.com
