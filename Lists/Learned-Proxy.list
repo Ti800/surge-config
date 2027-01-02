@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 768 条
-# 更新于 2027-01-02 02:12:44
+# 771 条
+# 更新于 2027-01-02 14:13:13
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -393,6 +393,7 @@ DOMAIN-SUFFIX,maestri.dev
 DOMAIN-SUFFIX,magnetitebrowser.org
 DOMAIN-SUFFIX,manicemu.site
 DOMAIN-SUFFIX,mariadb.com
+DOMAIN-SUFFIX,mattrothenberg.com
 DOMAIN-SUFFIX,max.codes
 DOMAIN-SUFFIX,maximos.work
 DOMAIN-SUFFIX,mcl.io
@@ -663,6 +664,7 @@ DOMAIN-SUFFIX,systembionic.com
 DOMAIN-SUFFIX,t3.codes
 DOMAIN-SUFFIX,tableplus.com
 DOMAIN-SUFFIX,tablepro.app
+DOMAIN-SUFFIX,taco.click
 DOMAIN-SUFFIX,tailremote.com
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,talos-browser.app
@@ -718,6 +720,7 @@ DOMAIN-SUFFIX,uno.directory
 DOMAIN-SUFFIX,untitledcharts.com
 DOMAIN-SUFFIX,up.computer
 DOMAIN-SUFFIX,updatest.app
+DOMAIN-SUFFIX,usaginest.com
 DOMAIN-SUFFIX,use.surf
 DOMAIN-SUFFIX,usemono.dev
 DOMAIN-SUFFIX,usergems.com
