@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 773 条
-# 更新于 2027-01-02 20:13:30
+# 776 条
+# 更新于 2027-01-02 23:13:34
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -98,7 +98,6 @@ DOMAIN-SUFFIX,beambrowser.app
 DOMAIN-SUFFIX,beeg.com
 DOMAIN-SUFFIX,benji.org
 DOMAIN-SUFFIX,betterstack.com
-DOMAIN-SUFFIX,bfdeals.here
 DOMAIN-SUFFIX,binance.info
 DOMAIN-SUFFIX,bitsflow.org
 DOMAIN-SUFFIX,blood-lang.org
@@ -144,6 +143,7 @@ DOMAIN-SUFFIX,colliepwa.dev
 DOMAIN-SUFFIX,commune.build
 DOMAIN-SUFFIX,comodoca.com
 DOMAIN-SUFFIX,compassbrowser.org
+DOMAIN-SUFFIX,context.dev
 DOMAIN-SUFFIX,contrailbrowser.com
 DOMAIN-SUFFIX,cookiebot.com
 DOMAIN-SUFFIX,cookielaw.org
@@ -151,6 +151,7 @@ DOMAIN-SUFFIX,cookieyes.com
 DOMAIN-SUFFIX,cootlogix.com
 DOMAIN-SUFFIX,crabrowser.app
 DOMAIN-SUFFIX,craftofexile.com
+DOMAIN-SUFFIX,creativecommons.org
 DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,criteo.com
 DOMAIN-SUFFIX,criteo.net
@@ -176,7 +177,6 @@ DOMAIN-SUFFIX,demdex.net
 DOMAIN-SUFFIX,derremo.xyz
 DOMAIN-SUFFIX,desireforwealth.com
 DOMAIN-SUFFIX,detourbrowser.com
-DOMAIN-SUFFIX,dex.group
 DOMAIN-SUFFIX,digicert.com
 DOMAIN-SUFFIX,diumx.com
 DOMAIN-SUFFIX,divvlaunches.com
@@ -269,7 +269,6 @@ DOMAIN-SUFFIX,gpteng.co
 DOMAIN-SUFFIX,gpui-kit.com
 DOMAIN-SUFFIX,grizzlysms.com
 DOMAIN-SUFFIX,grlife.app
-DOMAIN-SUFFIX,gvqi.top
 DOMAIN-SUFFIX,hachi.im
 DOMAIN-SUFFIX,hackios.me
 DOMAIN-SUFFIX,haipo.me
@@ -318,9 +317,7 @@ DOMAIN-SUFFIX,isafepal.com
 DOMAIN-SUFFIX,ish.app
 DOMAIN-SUFFIX,itslevii.dev
 DOMAIN-SUFFIX,izadoesdev.com
-DOMAIN-SUFFIX,jep-asset.akamaized.net
 DOMAIN-SUFFIX,jiegan.xyz
-DOMAIN-SUFFIX,jio.com
 DOMAIN-SUFFIX,jivosite.com
 DOMAIN-SUFFIX,jkcoxson.com
 DOMAIN-SUFFIX,joybook.com
@@ -474,6 +471,7 @@ DOMAIN-SUFFIX,onetrust.com
 DOMAIN-SUFFIX,onfastspring.com
 DOMAIN-SUFFIX,online-metrix.net
 DOMAIN-SUFFIX,openacti.com
+DOMAIN-SUFFIX,openarcbrowser.app
 DOMAIN-SUFFIX,openminis.app
 DOMAIN-SUFFIX,openscale.so
 DOMAIN-SUFFIX,opentui.com
@@ -485,6 +483,7 @@ DOMAIN-SUFFIX,optimizely.com
 DOMAIN-SUFFIX,orabrowser.com
 DOMAIN-SUFFIX,orbit.co
 DOMAIN-SUFFIX,orbitmy.co
+DOMAIN-SUFFIX,orbwise.org
 DOMAIN-SUFFIX,osano.com
 DOMAIN-SUFFIX,oskargroth.com
 DOMAIN-SUFFIX,osmates.com
@@ -527,6 +526,7 @@ DOMAIN-SUFFIX,plyr.io
 DOMAIN-SUFFIX,pocketbase-production-3523.up.railway.app
 DOMAIN-SUFFIX,pocpoe2.com
 DOMAIN-SUFFIX,poe.ninja
+DOMAIN-SUFFIX,poe2.ninja
 DOMAIN-SUFFIX,poe2budget.com
 DOMAIN-SUFFIX,poe2wiki.net
 DOMAIN-SUFFIX,poecdn.com
@@ -703,6 +703,7 @@ DOMAIN-SUFFIX,trycanape.com
 DOMAIN-SUFFIX,tryklack.com
 DOMAIN-SUFFIX,trylle.com
 DOMAIN-SUFFIX,trymacapps.com
+DOMAIN-SUFFIX,tryopenlens.site
 DOMAIN-SUFFIX,ttcloud.link
 DOMAIN-SUFFIX,ttcttc.net
 DOMAIN-SUFFIX,tty7.io
@@ -731,12 +732,14 @@ DOMAIN-SUFFIX,userled.io
 DOMAIN-SUFFIX,userledclient.io
 DOMAIN-SUFFIX,usertrust.com
 DOMAIN-SUFFIX,usescarlet.com
+DOMAIN-SUFFIX,usetroupe.dev
 DOMAIN-SUFFIX,useyuri.top
 DOMAIN-SUFFIX,v2core.com
 DOMAIN-SUFFIX,v2ex.pro
 DOMAIN-SUFFIX,v2x2map.com
 DOMAIN-SUFFIX,v6labs.net
 DOMAIN-SUFFIX,valimail.com
+DOMAIN-SUFFIX,vamp.build
 DOMAIN-SUFFIX,vane.so
 DOMAIN-SUFFIX,version-tracker.app
 DOMAIN-SUFFIX,vibe.gives
