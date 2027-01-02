@@ -1,6 +1,6 @@
 # Surge 自学习规则（proxy），由 ~/surge-rules-learner/learner.py 生成，勿手改
-# 772 条
-# 更新于 2027-01-02 17:13:23
+# 773 条
+# 更新于 2027-01-02 20:13:30
 DOMAIN,commerce.api.np.km.playstation.net
 DOMAIN,eventcom.api.np.km.playstation.net
 DOMAIN,mobile-pushcl.np.communication.playstation.net
@@ -55,6 +55,7 @@ DOMAIN-SUFFIX,alma.now
 DOMAIN-SUFFIX,alpinelinux.org
 DOMAIN-SUFFIX,alternativeto.net
 DOMAIN-SUFFIX,altstore.io
+DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,amazonlinux.com
 DOMAIN-SUFFIX,amkaltech.com
 DOMAIN-SUFFIX,amore.computer
@@ -211,6 +212,7 @@ DOMAIN-SUFFIX,factorio.com
 DOMAIN-SUFFIX,familyui.com
 DOMAIN-SUFFIX,fankai.me
 DOMAIN-SUFFIX,fazier.com
+DOMAIN-SUFFIX,fcapp.run
 DOMAIN-SUFFIX,feeling.company
 DOMAIN-SUFFIX,fehey.com
 DOMAIN-SUFFIX,ferryremote.com
@@ -547,7 +549,6 @@ DOMAIN-SUFFIX,promptwatch.com
 DOMAIN-SUFFIX,propfirmwise.com
 DOMAIN-SUFFIX,protznet.online
 DOMAIN-SUFFIX,provenance-emu.com
-DOMAIN-SUFFIX,prowl.cat
 DOMAIN-SUFFIX,proxy-cheap.com
 DOMAIN-SUFFIX,proxyon.io
 DOMAIN-SUFFIX,prreqcroab.icu
@@ -709,6 +710,7 @@ DOMAIN-SUFFIX,turbo0.com
 DOMAIN-SUFFIX,tvmaze.com
 DOMAIN-SUFFIX,tw93.fun
 DOMAIN-SUFFIX,tweedbrowser.com
+DOMAIN-SUFFIX,twitchdrops.app
 DOMAIN-SUFFIX,twoyi.app
 DOMAIN-SUFFIX,ubi.li
 DOMAIN-SUFFIX,ucard.observer
@@ -744,7 +746,6 @@ DOMAIN-SUFFIX,visualwebsiteoptimizer.com
 DOMAIN-SUFFIX,vite.dev
 DOMAIN-SUFFIX,vmpal.com
 DOMAIN-SUFFIX,vneedai.com
-DOMAIN-SUFFIX,voidlinux.org
 DOMAIN-SUFFIX,vpnvpn.com
 DOMAIN-SUFFIX,vsco.co
 DOMAIN-SUFFIX,walletconnect.com
